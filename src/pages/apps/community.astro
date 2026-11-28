@@ -4,9 +4,9 @@ import Catalog from '../../components/Catalog.astro';
 import { getApps } from '../../lib/catalog';
 const items = (await getApps()).filter((i) => i.data.source === 'community');
 ---
-<Base title="Community" nav="apps" description="Third-party apps and games tested on the N79.">
+<Base title="Community" nav="apps" description="Third-party apps and games tested on S60 3rd Edition phones.">
   <div class="wrap">
-    <div class="page-head"><h1><span class="hl">Community</span></h1><p>Third-party apps and games tested on the N79.</p></div>
+    <div class="page-head"><h1><span class="hl">Community</span></h1><p>Third-party apps and games tested on S60 3rd Edition phones.</p></div>
     <Catalog items={items} filters={false} current="community" group={true} />
   </div>
 </Base>

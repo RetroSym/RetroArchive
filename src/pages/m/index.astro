@@ -8,7 +8,7 @@ const games = apps.filter((a) => a.data.kind === 'game');
 const rest = apps.filter((a) => a.data.kind === 'app' && a.data.source !== 'mine');
 ---
 <Lite title="RetroArchive">
-<p>Apps and games for the Nokia N79.</p>
+<p>Apps and games for S60 3rd Edition phones.</p>
 <h2>My Apps ({mine.length})</h2>
 <ul>{mine.map((a) => <li><a href={url(`/m/apps/${a.slug}/`)}>{a.data.name}</a>{a.version && ` ${a.version}`}</li>)}</ul>
 <h2>Menu</h2>

@@ -7,7 +7,7 @@ export async function GET(context: APIContext) {
   const news = await getNews();
   return rss({
     title: 'RetroArchive',
-    description: 'News from RetroArchive: software for the N79 era.',
+    description: 'News from RetroArchive: software for S60 3rd Edition phones.',
     site: context.site!,
     items: news.map((n) => ({ title: n.data.title, pubDate: n.data.date, description: n.data.summary, link: url(`/news/${n.id}/`) })),
   });

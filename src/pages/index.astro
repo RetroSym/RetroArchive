@@ -10,7 +10,6 @@ const featured = [...apps, ...sdks].filter((i) => i.data.featured);
 const featApps = apps.filter((i) => i.data.featured).slice(0, 6);
 const latest = [...apps].sort(byAdded).slice(0, 6);
 const nGames = apps.filter((a) => a.data.kind === 'game').length;
-import Spin360 from '../components/Spin360.astro';
 ---
 <Base nav="">
   <div class="wrap">
@@ -38,7 +37,7 @@ import Spin360 from '../components/Spin360.astro';
       <article class="scard blue">
         <div class="count">{nGames} entries</div>
         <h2>Games</h2>
-        <p>Symbian and Java ME games, tested on the N79's 240×320 screen where we can.</p>
+        <p>Symbian and Java ME games, tested on 240×320 S60 phones where we can.</p>
         <a class="btn btn-outline btn-outline-w" href={url('/apps/games/')}>Games</a>
       </article>
       <article class="scard char">
@@ -59,20 +58,23 @@ import Spin360 from '../components/Spin360.astro';
       </section>
     )}
 
-    <section class="sec" aria-label="The phone">
-      <div class="sec-head"><h2>The phone</h2><a href={url('/devices/n79/')}>Specs and notes →</a></div>
-      <div class="phone-sec">
-        <Spin360 dir="devices/n79-360" alt="Nokia N79, 360 degree view" />
-        <div><p>Every app here was tested on a real Nokia N79: a candybar with a 240×320 screen, running S60 3rd Edition FP2.</p><p>Drag the phone to turn it all the way round.</p></div>
+    <section class="sec" aria-label="Supported phones">
+      <div class="sec-head"><h2>Phones it runs on</h2></div>
+      <div class="cards3 two">
+        <article class="scard tan">
+          <div class="count">S60 3rd Edition FP2 · Symbian 9.3</div>
+          <h2>Nokia N79</h2>
+          <p>The main test phone. 240×320, 5 MP camera with dual LED flash. Every app here is built for it.</p>
+          <a class="btn btn-outline" href={url('/devices/n79/')}>Specs and notes</a>
+        </article>
+        <article class="scard blue">
+          <div class="count">S60 3rd Edition FP1 · Symbian 9.2</div>
+          <h2>Nokia N82</h2>
+          <p>The older edition. Same screen, xenon flash. My apps install here too; the LED torch needs FP2.</p>
+          <a class="btn btn-outline btn-outline-w" href={url('/devices/n82/')}>Specs and notes</a>
+        </article>
       </div>
-    </section>
-
-    <section class="sec" aria-label="The N82">
-      <div class="sec-head"><h2>The N82</h2><a href={url('/devices/n82/')}>Specs and notes →</a></div>
-      <div class="phone-sec">
-        <Spin360 dir="devices/n82-360" alt="Nokia N82, 360 degree view" creditText={'Real 360° photos of the Nokia N82 by <a href="https://www.gsmarena.com/nokia_n82-pictures-2177.php" rel="noopener">GSMArena</a>. Their spin unit is silver; mine is the black one.'} />
-        <div><p>The other phone on the desk: a black Nokia N82, the Nseries with a 5 MP Carl Zeiss camera and a xenon flash.</p><p>It runs S60 3rd Edition FP1, one edition older than the N79, so it needs the FP1 SDK to build for it.</p></div>
-      </div>
+      <p class="phones-note">Anything built for S60 3rd Edition (N95, E71, 6120 and others) should install the same way.</p>
     </section>
 
     <section class="sec">

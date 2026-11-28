@@ -1,7 +1,7 @@
 ---
 title: Hello, RetroArchive
 date: 2026-11-22
-summary: RetroArchive is a catalog of Symbian S60 and Java ME software that runs on the Nokia N79, with my three apps and the tools to build them.
+summary: RetroArchive is a catalog of Symbian S60 and Java ME software that runs on S60 3rd Edition phones (Nokia N79, N82), with my three apps and the tools to build them.
 ---
 
 RetroArchive is a catalog of software for the **Nokia N79** and other S60 3rd Edition phones. It lists apps and games for Symbian (.sis, PyS60) and Java ME (.jar and .jad), together with the SDKs and tools needed to install and build them.
