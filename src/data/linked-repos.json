@@ -321,5 +321,29 @@
       "RetroArchive:src/data/opensource.json",
       "symbian-s60v3-toolchain:README.md"
     ]
+  },
+  {
+    "repo": "manojanasuri16/RetroStore",
+    "kind": "app",
+    "linksTo": [
+      "s60-http-relay",
+      "site:https://manojanasuri16.github.io/RetroArchive/"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/content/apps/retrostore.yaml",
+      "s60-http-relay:README.md"
+    ]
+  },
+  {
+    "repo": "manojanasuri16/s60-http-relay",
+    "kind": "library",
+    "linksTo": [
+      "RetroStore"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/content/apps/retrostore.yaml",
+      "RetroArchive:src/data/opensource.json",
+      "RetroStore:README.md"
+    ]
   }
 ]

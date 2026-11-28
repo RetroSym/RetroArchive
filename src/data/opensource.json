@@ -234,6 +234,27 @@
           "text": "rscfix does not work on a stock phone: it needs an unlocked phone (Open4All). Other phones untested."
         }
       ]
+    },
+    {
+      "name": "s60-http-relay",
+      "repo": "manojanasuri16/s60-http-relay",
+      "tagline": "Plain-HTTP relay and Python 2.2 client for phones without modern HTTPS",
+      "purpose": "A small allow-listed relay (Python 3, standard library) that serves HTTPS content over plain HTTP, plus httpc.py, a blocking HTTP/1.0 client with progress and cancel for Python for S60 1.4.5. Extracted from RetroStore.",
+      "language": "Python 3 (relay), Python 2.2 (client)",
+      "license": "MIT",
+      "usedBy": [
+        "retrostore"
+      ],
+      "status": [
+        {
+          "level": "pc",
+          "text": "Tested on a PC against the real relay and a local server (python2 tests/test_httpc.py)."
+        },
+        {
+          "level": "none",
+          "text": "Not run on a phone on its own; no TLS and no integrity check beyond the download size."
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-11-28T16:51:50.728Z",
+    "fetched": "2026-11-28T17:00:57.060Z",
     "latest": {
       "tag": "v1.2.2",
       "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
@@ -90,7 +90,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-11-28T16:51:51.844Z",
+    "fetched": "2026-11-28T17:00:58.548Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -138,7 +138,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-11-28T16:51:51.087Z",
+    "fetched": "2026-11-28T17:00:57.826Z",
     "latest": {
       "tag": "v0.19.3",
       "name": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving",
@@ -226,7 +226,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-11-28T16:51:51.456Z",
+    "fetched": "2026-11-28T17:00:58.181Z",
     "latest": {
       "tag": "v1.4.0",
       "name": "RetroTorch 1.4.0 — S60 3rd Edition FP1 (Nokia N82)",
@@ -275,6 +275,40 @@
         "published": "2026-11-21T23:33:26Z",
         "body": "First release of RetroTorch, a torch app for the Nokia N79 and other S60 3rd Edition phones. Needs Python for S60 1.4.5.\n\n**Downloads**\n- `RetroTorch.sis`: installs to phone memory. Use this one if you're unsure.\n- `RetroTorch-card.sis`: installs to the memory card, plus a 2 KB launcher in phone memory.\n- `SHA256SUMS.txt`: checksums.\n\n**What's in it**\n- **LED torch** as the default light: the camera's dual LED as a steady torch, plus strobe, SOS, Morse and beacon. The app opens straight into it.\n- **Screen light** in 10 colours with brightness, and effects (police, rainbow, candle, disco and more).\n- **Flash bursts**, **keypad light**, the N79's **extra light**, and **all lights** at once.\n- Auto-off timer, Morse messages, Hardware info.\n- **Crash guard:** hardware that makes the app close is switched off at the next start, with a message. *Options → Retry all hardware* turns it back on.\n\n**Not yet confirmed on a phone**\n- **LED torch:** the screen, keypad and extra lights work on an N79. The LED's first setup tries 9 ways to keep it lit, and which one works on the N79 isn't known yet. Answer \"YES\" only when the LED is really on.\n- **`RetroTorch-card.sis`:** a plain memory-card install of a Python for S60 app never starts on the N79. This package adds a launcher in phone memory to work around that, but the workaround hasn't been tested on a phone yet.\n",
         "url": "https://github.com/manojanasuri16/RetroTorch/releases/tag/v1.2.0"
+      }
+    ]
+  },
+  "manojanasuri16/RetroStore": {
+    "fetched": "2026-11-28T17:00:57.427Z",
+    "latest": {
+      "tag": "v0.2.0",
+      "name": "RetroStore 0.2.0",
+      "published": "2026-11-28T16:59:05Z",
+      "body": "First release. App store for the RetroArchive catalogue on S60 3rd Edition phones (FP1 and FP2: N79, N82 and more). Lists apps and games, downloads to the memory card and opens the installer; marks updates and updates itself. Needs Python for S60 1.4.5 and a RetroStore relay (relay/relay.py) reachable over plain HTTP. PC-tested only so far; not yet run on a phone.",
+      "url": "https://github.com/manojanasuri16/RetroStore/releases/tag/v0.2.0",
+      "assets": [
+        {
+          "name": "RetroStore.sis",
+          "url": "https://github.com/manojanasuri16/RetroStore/releases/download/v0.2.0/RetroStore.sis",
+          "size": 12332,
+          "downloads": 0,
+          "sha256": "603664a24e0873a181c610edc8d770021b8f2386444ddefee5c393190b70b3f9"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroStore/releases/download/v0.2.0/SHA256SUMS.txt",
+          "size": 81,
+          "downloads": 0,
+          "sha256": "159c75294bb8e8601ddf670f6cb502d245bebaad8286b938f89147be30691952"
+        }
+      ]
+    },
+    "history": [
+      {
+        "tag": "v0.2.0",
+        "published": "2026-11-28T16:59:05Z",
+        "body": "First release. App store for the RetroArchive catalogue on S60 3rd Edition phones (FP1 and FP2: N79, N82 and more). Lists apps and games, downloads to the memory card and opens the installer; marks updates and updates itself. Needs Python for S60 1.4.5 and a RetroStore relay (relay/relay.py) reachable over plain HTTP. PC-tested only so far; not yet run on a phone.",
+        "url": "https://github.com/manojanasuri16/RetroStore/releases/tag/v0.2.0"
       }
     ]
   }
