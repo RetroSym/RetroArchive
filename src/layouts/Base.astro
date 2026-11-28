@@ -3,8 +3,8 @@ import '../styles/global.css';
 import { url } from '../lib/url';
 import { totalDownloads } from '../lib/catalog';
 interface Props { title?: string; description?: string; nav?: string; noindex?: boolean; }
-const { title, description = 'Software for the Nokia N79 era: Symbian S60v3 and Java ME apps, games, SDKs and guides.', nav = '', noindex = false } = Astro.props;
-const full = title ? `${title} · RetroArchive` : 'RetroArchive · Software for the N79 era';
+const { title, description = 'Software for S60 3rd Edition phones (Nokia N79, N82 and more): Symbian S60v3 and Java ME apps, games, SDKs and guides.', nav = '', noindex = false } = Astro.props;
+const full = title ? `${title} · RetroArchive` : 'RetroArchive · Software for S60 3rd Edition phones';
 const links = [
   ['apps', '/apps/', 'Apps'], ['games', '/apps/games/', 'Games'], ['sdks', '/sdks/', 'SDKs'], ['opensource', '/opensource/', 'Open source'],
   ['guides', '/guides/', 'Guides'], ['about', '/about/', 'About'],

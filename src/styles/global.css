@@ -110,6 +110,8 @@ main { padding-bottom: 56px; }
 .hero-cta { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 1.6rem; }
 @media (max-width: 860px) { .hero { grid-template-columns: 1fr; gap: 36px; padding: 32px 0 24px; } }
 
+a.poster { display: block; text-decoration: none; transition: transform .12s; }
+a.poster:hover { transform: translate(-2px,-2px); }
 .poster { background: #9a9a96; border: 1px solid var(--ink); padding: 16px; box-shadow: 12px 12px 0 #000; max-width: 460px; margin-left: auto; width: 100%; }
 .poster svg { display: block; width: 100%; height: auto; }
 @media (max-width: 860px) { .poster { margin: 0 12px 0 0; box-shadow: 10px 10px 0 #000; } }
