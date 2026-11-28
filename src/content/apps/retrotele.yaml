@@ -8,8 +8,8 @@ category: messaging
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: manojanasuri16/RetroTele
-version: 0.16.2
-released: 2026-11-24
+version: 0.19.3
+released: 2026-11-27
 added: 2026-11-22
 featured: true
 icon: retrotele/icon.png
@@ -36,9 +36,11 @@ knownIssues:
   - 'The other person''s video above 240x480 waits until their app steps down.'
   - 'Video needs call library 2.7.7 (Settings > Call version).'
   - 'If call audio ever stays silent, restart the phone (the Nokia VoIP audio service can get stuck).'
-  - 'No secret chats, and no file or video download.'
-  - 'No playback of GIFs or animated stickers. Stickers show as their emoji.'
-  - 'Voice messages use Opus/OGG, which the N79 cannot decode yet.'
+  - 'No secret chats.'
+  - 'No playback of GIFs or animated stickers in the app. Stickers show as their emoji; a GIF or movie can be saved and opened with the phone''s own player.'
+  - 'Voice messages use Opus/OGG, which the N79 cannot decode yet; they can be saved, and Play hands the file to the phone''s player.'
+  - 'Voice notes and round video notes are sent from a recording that is already on the phone: Python for S60 1.4.5 has no microphone recording API, so record with the phone''s Recorder first.'
+  - 'Reactions, typing, presence and the new saving layout in 0.19.3 still need a run on the phone; the app logs every reaction, typing and focus event to `E:\retrotele_log.txt`.'
   - 'Needs a hacked phone: the call helpers use MultimediaDD, ReadDeviceData and WriteDeviceData, which a self-signed package cannot get on a stock phone.'
   - 'Two-step verification takes about an hour on the phone unless the PC helper is used.'
 description: |
@@ -51,12 +53,18 @@ description: |
   ### Features
 
   - Telegram-style look: blue header, round avatars, unread badges, online dots, chat bubbles and read ticks.
-  - Tabs for **All, Unread, Personal, Groups, Channels**, your own Telegram folders, **Archived** and **Contacts**.
+  - Tabs in Telegram for Android's order: **All**, your own folders, then **Unread, Personal, Groups, Channels** and **Contacts**. **Archived** is the first row of All, with the number of chats and an unread badge; Select opens the archived list.
   - Log in with your phone number and the code Telegram sends you, including the two-step verification password.
+  - Search your chats, vote in polls and press bot buttons.
   - Read chats and load older messages by scrolling up. Replies, forwards and media show as labels.
+  - **Reactions**: select a message > React, scroll the emoji strip with left/right and press Select; the last slot removes your reaction. The chips under the bubble appear at once and update live.
+  - **Typing indicator** both ways: the other person's typing shows in the chat header and in the chat list row, with labels for recording audio or video and sending files. Message times use the phone's own time zone.
+  - **Copy text** from the message menu, then Paste it in the message box.
   - Write messages, reply to a message, **edit**, **delete** (for you or for everyone) and **forward**.
   - **Pictures** show a preview in the chat, and can be viewed full screen.
   - **Music and audio files** (MP3, M4A, AAC, AMR, WAV) can be played with a play/pause button and a position bar.
+  - **Save any file** (videos, documents, GIFs, voice notes) with progress, a big-file warning and resume. Saves keep the sender's file name and are grouped in `media\Pictures`, `media\Videos`, `media\Sounds` and `media\Files`; a file that is already there is not downloaded again. *Save picture (original)* fetches the largest size of a photo. Saved files open with the phone's own viewer or player.
+  - **Send files** (one or many, with captions) and send a recording or clip already on the phone as a **voice note** or a **round video note**.
   - **Emoji** are drawn as pictures, because the phone's fonts have none.
   - Live incoming messages with a pop-up banner, read receipts and online status.
   - Search chats and contacts, or open any @username.
