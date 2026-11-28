@@ -29,6 +29,7 @@ installNotes:
   - 'If "Certificate expired" appears while installing Python, set the phone date to 2009, install, then set the date back.'
   - 'On the other device, open LocalSend, go to Settings, and turn **Encryption off**. Keep LocalSend open on the same Wi-Fi.'
 knownIssues:
+  - 'Runs on all of S60 3rd Edition (FP1 and FP2): the package depends on S60 3rd Edition as a whole, so it installs on the N82 as well as the N79. Tested on an N79 only. A few FP1 firmwares give Python no tab bar; see the README for the workaround.'
   - 'Releases 1.0.0 to 1.1.1 offered a combined package with Python for S60 included. Replacing it could remove Python, and then no Python app opens. Remove RetroSend and Python in App. mgr., then install Python and RetroSend again.'
   - 'The other device must have LocalSend **encryption off**. Require PIN must also be off.'
   - 'Finding a new LocalSend device takes about 12 seconds. If it is not found, use Scan again or Enter IP address.'
@@ -39,7 +40,7 @@ knownIssues:
 description: |
   > **Works on stock phones** (self-signed, only user-grantable capabilities, verified from the built files; tested on a hacked N79 only). A hacked phone ([Easy Hack Kit](/sdks/easyhackkit/), RomPatcher+ with Open4All rp+) is needed only to install on a different drive than Python for S60.
 
-  **RetroSend** sends and receives files between an **old Nokia phone** (S60 3rd Edition: N79, N82, N95, E71, 6120 and others) and the [LocalSend](https://localsend.org) app on Android, iPhone, Windows, macOS or Linux, over Wi-Fi.
+  **RetroSend** sends and receives files between an **old Nokia phone** (S60 3rd Edition, FP1 and FP2: N79, N82, N95, E71, 6120 and others) and the [LocalSend](https://localsend.org) app on Android, iPhone, Windows, macOS or Linux, over Wi-Fi.
 
   RetroSend speaks the LocalSend v2 protocol, so the other device just runs the normal LocalSend app. No cable, no Bluetooth pairing and no PC in between.
 
