@@ -1,13 +1,14 @@
 import type { APIContext } from 'astro';
 import { getApps } from '../lib/catalog';
+import { url } from '../lib/url';
 
 // Plain-text catalogue for the RetroStore phone app (PyS60 has no JSON module).
-// Line 1: "RETROSTORE 1 <build date>". Then one app per line, 11 TAB-separated
+// Line 1: "RETROSTORE 1 <build date>". Then one app per line, 12 TAB-separated
 // fields: kind, slug, name, version, size, sha256, ext, source, platform,
-// tagline, https download URL. TAB and newline never occur inside a field.
+// tagline, https download URL, https icon URL (may be empty; 256 px PNG). TAB and newline never occur inside a field.
 const clean = (s: unknown) => String(s ?? '').replace(/[\t\r\n]+/g, ' ').trim();
 
-export async function GET(_ctx: APIContext) {
+export async function GET(ctx: APIContext) {
   const apps = await getApps();
   const lines: string[] = [];
   for (const a of apps) {
@@ -16,6 +17,7 @@ export async function GET(_ctx: APIContext) {
     lines.push([
       a.data.kind, a.slug, a.data.name, a.version ?? '', f.size ?? '', f.sha256 ?? '', f.kind,
       a.data.source, a.data.platform, a.data.tagline ?? '', f.url,
+      a.data.icon ? new URL(url(`/media/${a.data.icon}`), ctx.site!).href : '',
     ].map(clean).join('\t'));
   }
   const head = `RETROSTORE 1 ${new Date().toISOString().slice(0, 10)}`;
