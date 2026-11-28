@@ -1,5 +1,5 @@
 name: Symbian S60v3 toolchain
-tagline: Build native Symbian and PyS60 .pyd modules on modern Linux for the N79 (S60 3rd Edition FP2)
+tagline: "Build native Symbian and PyS60 .pyd modules on modern Linux for the N79 (FP2) and the N82 (FP1)"
 kind: toolchain
 hostOs: [linux]
 author: Manoj Anasuri
@@ -16,13 +16,13 @@ links:
 guide: build-native-on-linux
 rehostable: true
 description: |
-  A working **Symbian C++ toolchain for S60 3rd Edition Feature Pack 2** (S60 3.2, Symbian OS 9.3, e.g. the **Nokia N79**), set up to run on modern x86_64 Linux. It can build:
+  A working **Symbian C++ toolchain for S60 3rd Edition** (Feature Pack 2: S60 3.2, Symbian OS 9.3, e.g. the **Nokia N79**; and Feature Pack 1: S60 3.1, Symbian OS 9.2, e.g. the **Nokia N82**), set up to run on modern x86_64 Linux. It can build:
 
   - native Symbian DLLs and EXEs (GCCE, `armv5` / `gcce urel`)
   - native **Python for S60 1.4.5** extension modules (`.pyd`), the main reason it exists
 
   The archives are from 2005 to 2010 and are hard to find now. The repository keeps the original archives in its release, with checksums, and a script that turns them into a toolchain. It also includes the fixes that old code needs to build on current systems. Everything installs inside the repository folder.
 
-  Only FP2 is covered for now. FP1 phones such as the N82 need the FP1 SDK.
+  Two SDKs install side by side and share one compiler: `s60_32/` for FP2 (`env.sh`, the default) and `s60_31/` for FP1 (`env-fp1.sh`, optional). Build against FP1 when one binary has to run on both phones. The [FP1 SDK](/sdks/s60-3-1-sdk/) is checked with a `.pyd` that contains C code, a plain EXE and an FP1 camera module.
 
-  Credits are listed in the repository's `SOURCES.md`. Components are listed separately in this archive: GnuPoc, CodeSourcery GCCE, the Nokia S60 3rd FP2 SDK, the FP2 API Plug-In Pack, Python for S60 1.4.5 and ensymble.
+  Credits are listed in the repository's `SOURCES.md`. Components are listed separately in this archive: GnuPoc, CodeSourcery GCCE, the Nokia S60 3rd FP2 and FP1 SDKs, the FP2 API Plug-In Pack, Python for S60 1.4.5 and ensymble.

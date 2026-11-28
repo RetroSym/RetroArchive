@@ -1,12 +1,12 @@
 ---
 title: Build native Symbian code on Linux
-summary: Set up the S60 3rd Edition FP2 toolchain on Linux and build a native PyS60 .pyd module for the N79.
+summary: Set up the S60 3rd Edition toolchain (FP2 and FP1) on Linux and build a native PyS60 .pyd module for the N79 and N82.
 order: 6
 tags: [toolchain, developer, linux, pyd, sis]
 updated: 2026-11-22
 ---
 
-This guide sets up a Symbian C++ toolchain for **S60 3rd Edition FP2** (the N79) on modern Linux, using the [Symbian S60v3 toolchain](/sdks/symbian-s60v3-toolchain/). It can build native Symbian DLLs and the `.pyd` modules that Python for S60 apps load. It is for FP2 only. FP1 phones such as the N82 need the FP1 SDK.
+This guide sets up a Symbian C++ toolchain for **S60 3rd Edition FP2** (the N79) on modern Linux, using the [Symbian S60v3 toolchain](/sdks/symbian-s60v3-toolchain/). It can build native Symbian DLLs and the `.pyd` modules that Python for S60 apps load. It installs the FP2 SDK for the N79 and, by default, the FP1 SDK (`s60_31/`) for phones such as the N82: run `. ./env.sh` for FP2 or `. ./env-fp1.sh` for FP1. Build against FP1 when one binary must run on both; `WITH_FP1=0 sh setup.sh` skips it.
 
 The toolchain is the one that RetroTorch and RetroTele use.
 

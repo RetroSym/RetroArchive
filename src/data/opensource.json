@@ -80,8 +80,8 @@
     {
       "name": "symbian-s60v3-toolchain",
       "repo": "manojanasuri16/symbian-s60v3-toolchain",
-      "tagline": "Symbian C++ toolchain for S60 3rd Edition FP2 on modern Linux",
-      "purpose": "GnuPoc, GCCE 3.4.3, the S60 3.2 SDK and the PyS60 1.4.5 SDK plug-in, set up by one script, to build native Symbian programs and PyS60 .pyd modules on a current x86_64 Linux. The original archives are kept in its Releases.",
+      "tagline": "Symbian C++ toolchain for S60 3rd Edition (FP2 and FP1) on modern Linux",
+      "purpose": "GnuPoc, GCCE 3.4.3, the S60 3.2 (FP2) SDK, an optional S60 3.1 (FP1) SDK and the PyS60 1.4.5 SDK plug-in, set up by one script, to build native Symbian programs and PyS60 .pyd modules on a current x86_64 Linux. The original archives are kept in its Releases.",
       "language": "Shell scripts",
       "license": "MIT for the scripts and docs; the bundled third-party archives keep their own licences",
       "usedBy": [

@@ -137,7 +137,9 @@
       "symbian-s60v3-media-notes:README.md",
       "symbian-torch-pyd:README.md",
       "symbian-torch-pyd:docs/PACKAGING.md",
-      "telegram-call-engine-c:README.md"
+      "telegram-call-engine-c:README.md",
+      "RetroArchive:src/content/sdks/s60-3-1-sdk.yaml",
+      "RetroArchive:src/content/devices/n82.yaml"
     ]
   },
   {
@@ -289,7 +291,8 @@
       "RetroArchive:src/content/apps/super-mario-bros.yaml",
       "RetroArchive:src/content/sdks/easyhackkit.yaml",
       "RetroArchive:src/content/sdks/s60-3-2-sdk.yaml",
-      "RetroArchive:src/content/sdks/s60-fp2-api-plugin-pack.yaml"
+      "RetroArchive:src/content/sdks/s60-fp2-api-plugin-pack.yaml",
+      "RetroArchive:src/content/sdks/s60-3-1-sdk.yaml"
     ]
   },
   {

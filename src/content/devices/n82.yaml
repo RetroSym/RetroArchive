@@ -137,7 +137,7 @@ specsSource:
 notes: |
   The N82 is the black, xenon-flash Nseries: a candybar with a keypad, a 240x320 screen and a camera that still holds up against phones of its year. It runs S60 3rd Edition **FP1** (S60 3.1) on Symbian OS 9.2, which is one edition older than the N79's FP2.
 
-  **Building.** FP1 and FP2 are not interchangeable. The [S60 3.2 SDK](/sdks/s60-3-2-sdk/) and the [S60v3 toolchain](/sdks/symbian-s60v3-toolchain/) on this site target FP2, so they build for the N79 and not for the N82. An FP1 phone needs the S60 3rd Edition FP1 SDK instead; the [build guide](/guides/build-native-on-linux/) explains the same setup with the FP2 packages swapped for FP1.
+  **Building.** FP1 and FP2 are not interchangeable. The [S60 3rd Edition FP1 SDK](/sdks/s60-3-1-sdk/) is the one for the N82, and the [S60v3 toolchain](/sdks/symbian-s60v3-toolchain/) installs it as a second `EPOCROOT` (`env-fp1.sh`) next to the FP2 SDK. A binary that compiles against FP1 only uses APIs that the N79 has too, so one build can serve both phones. The [build guide](/guides/build-native-on-linux/) walks through it.
 
   **Python.** Python for S60 1.4.5 is the S60 3rd Edition runtime and covers FP1 as well; the [install guide](/guides/install-pys60/) walks through it on the N79, and the steps on the phone are the same.
 
