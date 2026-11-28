@@ -100,6 +100,29 @@
       ]
     },
     {
+      "name": "symbian-dev-kit",
+      "repo": "manojanasuri16/symbian-dev-kit",
+      "tagline": "Let an AI coding agent set up and use the Symbian S60 toolchain for you",
+      "purpose": "AGENTS.md, a portable agent skill, a 5-minute setup guide and build templates. Clone it, start Claude Code (or Codex, Cursor, Gemini CLI), say \"set up the Symbian toolchain\", and the agent installs the toolchain repo, builds the hello example and knows the signing, UID and packaging pitfalls.",
+      "language": "Markdown and shell scripts",
+      "license": "MIT",
+      "usedBy": [
+        "retrotorch",
+        "retrotele",
+        "retrosend"
+      ],
+      "status": [
+        {
+          "level": "pc",
+          "text": "The build and packaging templates are generalised from the scripts that build RetroTorch and RetroSend. The full AI-guided setup on a fresh machine has not been run yet."
+        },
+        {
+          "level": "none",
+          "text": "Linux (x86_64) only for now. Windows has not been tried; WSL2 might work but is untested."
+        }
+      ]
+    },
+    {
       "name": "symbian-unlock-guide",
       "repo": "manojanasuri16/symbian-unlock-guide",
       "tagline": "Step-by-step guide to unlocking Symbian phones with EasyHackKit 2.0",

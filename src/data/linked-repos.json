@@ -118,6 +118,7 @@
       "opus-symbian-s60",
       "pys60-toolbox",
       "site:https://manojanasuri16.github.io/RetroArchive/",
+      "symbian-dev-kit",
       "symbian-s60v3-media-notes",
       "symbian-torch-pyd",
       "telegram-call-engine-c"
@@ -125,8 +126,10 @@
     "linkedFrom": [
       "RetroArchive:src/content/apps/retrotele.yaml",
       "RetroArchive:src/content/apps/retrotorch.yaml",
+      "RetroArchive:src/content/devices/n82.yaml",
       "RetroArchive:src/content/guides/build-native-on-linux.md",
       "RetroArchive:src/content/sdks/pys60-runtime.yaml",
+      "RetroArchive:src/content/sdks/s60-3-1-sdk.yaml",
       "RetroArchive:src/content/sdks/symbian-s60v3-toolchain.yaml",
       "RetroSend:README.md",
       "RetroTorch:README.md",
@@ -134,12 +137,11 @@
       "mtproto-py22:README.md",
       "opus-symbian-s60:README.md",
       "pys60-toolbox:README.md",
+      "symbian-dev-kit:README.md",
       "symbian-s60v3-media-notes:README.md",
       "symbian-torch-pyd:README.md",
       "symbian-torch-pyd:docs/PACKAGING.md",
-      "telegram-call-engine-c:README.md",
-      "RetroArchive:src/content/sdks/s60-3-1-sdk.yaml",
-      "RetroArchive:src/content/devices/n82.yaml"
+      "telegram-call-engine-c:README.md"
     ]
   },
   {
@@ -307,6 +309,17 @@
       "RetroArchive:src/content/apps/opera-mini.yaml",
       "RetroArchive:src/content/apps/snake-iii.yaml",
       "RetroArchive:src/content/sdks/pys60-runtime.yaml"
+    ]
+  },
+  {
+    "repo": "manojanasuri16/symbian-dev-kit",
+    "kind": "library",
+    "linksTo": [
+      "symbian-s60v3-toolchain"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/data/opensource.json",
+      "symbian-s60v3-toolchain:README.md"
     ]
   }
 ]
