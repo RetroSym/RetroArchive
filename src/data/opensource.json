@@ -114,7 +114,7 @@
       "status": [
         {
           "level": "pc",
-          "text": "The build and packaging templates are generalised from the scripts that build RetroTorch and RetroSend. The full AI-guided setup on a fresh machine has not been run yet."
+          "text": "The build and packaging templates are generalised from the scripts that build RetroTorch and RetroSend. A fresh clone sets up the PyS60 tools and builds the hello-pys60 example into a .sis. The toolchain download and full AI-guided setup have not been re-run on a clean machine."
         },
         {
           "level": "none",
