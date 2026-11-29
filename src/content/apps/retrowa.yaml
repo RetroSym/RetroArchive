@@ -9,7 +9,7 @@ category: messaging
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: manojanasuri16/RetroWA
-version: 0.3.0
+version: 0.4.0
 released: 2026-11-29
 added: 2026-11-29
 featured: true
@@ -17,7 +17,7 @@ icon: retrowa/icon.png
 screenshots: [retrowa/1.png, retrowa/2.png, retrowa/3.png, retrowa/4.png, retrowa/5.png, retrowa/6.png, retrowa/7.png]
 requires: [pys60-runtime]
 signing: self-signed
-capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment, Location]
+capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment]
 status: partial
 installNotes:
   - '**Needs a relay first.** Run [retrowa-relay](https://github.com/manojanasuri16/retrowa-relay) on a PC or server (Node.js, plus ffmpeg and ImageMagick for voice notes, stickers and video), then link it to your WhatsApp account once by QR code or pairing code.'
@@ -43,6 +43,7 @@ description: |
 
   - Chat list with a title bar and search, filter chips **All, Unread, Favourites, Groups**, an **Archived** row, and bottom tabs **Chats, Updates, Calls**.
   - WhatsApp-style message bubbles and input bar.
+  - Simple standard S60 keys: left softkey Options, right softkey Back, Select on a message for its actions; short menus with More.
   - Emoji drawn as pictures.
   - Replies with quotes, reactions, edit, delete, forward, star and message info.
   - Photos from the gallery or camera, voice notes (record and play), stickers, videos (176x144 3GP), documents, locations and contact cards.

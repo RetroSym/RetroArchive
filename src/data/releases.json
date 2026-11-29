@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-11-29T11:37:00.158Z",
+    "fetched": "2026-11-29T11:37:55.204Z",
     "latest": {
       "tag": "v1.2.2",
       "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
@@ -90,7 +90,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-11-29T11:37:00.427Z",
+    "fetched": "2026-11-29T11:37:55.477Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -138,7 +138,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-11-29T11:37:00.286Z",
+    "fetched": "2026-11-29T11:37:55.352Z",
     "latest": {
       "tag": "v0.19.3",
       "name": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving",
@@ -226,7 +226,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-11-29T11:37:00.327Z",
+    "fetched": "2026-11-29T11:37:55.394Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -278,7 +278,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-11-29T11:37:00.201Z",
+    "fetched": "2026-11-29T11:37:55.244Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -318,31 +318,37 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-11-29T11:37:00.384Z",
+    "fetched": "2026-11-29T11:37:55.433Z",
     "latest": {
-      "tag": "v0.3.0",
-      "name": "RetroWA 0.3.0: looks like WhatsApp",
-      "published": "2026-11-29T06:38:41Z",
-      "body": "RetroWA now looks and moves like WhatsApp on Android, in dark by default (light theme in Settings).\n\nWhat changed:\n- Chat list: \"WhatsApp\" title bar with camera and menu icons, search bar, filter chips (All, Unread, Favourites, Groups), an Archived row with its count, a green new-chat button, and bottom tabs for Chats, Updates (Status) and Calls. The old RetroTele-style folder tabs are gone.\n- Conversations: tailed green and grey bubbles with the time and ticks inside, date pills, reply quotes, reactions, a dark wallpaper, and an input bar with emoji, attach, camera and a green mic/send button.\n- Lists, menus and settings use WhatsApp-style dark rows.\n- Keys: 1 / 3 / 9 switch the bottom tabs, 0 starts a new chat, 7 takes a photo, * searches, # opens chat options. The README has the full table.\n\nIMPORTANT: the app UID changed to 0xE7A3D5F2 (earlier builds clashed with other apps). Uninstall any older RetroWA before installing this one.\n\nStill true: needs your own relay (https://github.com/manojanasuri16/retrowa-relay), no WhatsApp calls, unofficial client so accounts can be banned (use a spare number). This version is only tested on a PC so far, not yet on a phone.\n",
-      "url": "https://github.com/manojanasuri16/RetroWA/releases/tag/v0.3.0",
+      "tag": "v0.4.0",
+      "name": "RetroWA 0.4.0: simpler navigation",
+      "published": "2026-11-29T11:37:24Z",
+      "body": "Simpler, standard S60 navigation.\n\n- Left softkey is always Options, right softkey is always Back (Exit only on the chat list).\n- Chat list: Up/Down to move, Select to open, Left/Right for the filter chips. Updates and Calls are in Options.\n- In a chat: Select on a message opens a short list (the media action first, then Reply, React, Copy, Forward, Delete, More). Select on the message bar, or any number key, writes a message.\n- Every menu has at most 6 items; the rest is under More, and only things that work right now are shown.\n- Back always returns to exactly where you were.\n- Safer: a failing action no longer freezes the app (it is logged and you land back on the chat list), double key presses do not send twice, and screens show Loading... instead of going blank.\n- Removed things that were never reliable on the phone: sending a GPS location, opening links in the browser (now Copy link), calling a shared contact, the camera shortcut on the chat list, and all number/star/hash shortcuts.\n\nUID stays 0xE7A3D5F2 (same as 0.3.0, so it installs over it). Not yet tested on a phone. Needs your own relay (https://github.com/manojanasuri16/retrowa-relay); unofficial client, accounts can be banned.\n",
+      "url": "https://github.com/manojanasuri16/RetroWA/releases/tag/v0.4.0",
       "assets": [
         {
           "name": "RetroWA.sis",
-          "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.3.0/RetroWA.sis",
-          "size": 690592,
-          "downloads": 2,
-          "sha256": "30503f79d724283b60b4e4e6b4301f4e01ce8cb94f6cc9ae61d72dc76da73674"
+          "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.4.0/RetroWA.sis",
+          "size": 691320,
+          "downloads": 0,
+          "sha256": "d6ce63d73e65ddab02d8e09b6576bf40ccac7aac4aebf8b9ef1d614dfb8e5205"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.3.0/SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.4.0/SHA256SUMS.txt",
           "size": 78,
-          "downloads": 1,
-          "sha256": "1f515963480536c9872da247c53a56aefb86b66c2516e2cb9fba939e83bac6c6"
+          "downloads": 0,
+          "sha256": "2e9134f18179e25d92c3f2bd95f23f6798e296421e006b22da7e70c7d9c75602"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v0.4.0",
+        "published": "2026-11-29T11:37:24Z",
+        "body": "Simpler, standard S60 navigation.\n\n- Left softkey is always Options, right softkey is always Back (Exit only on the chat list).\n- Chat list: Up/Down to move, Select to open, Left/Right for the filter chips. Updates and Calls are in Options.\n- In a chat: Select on a message opens a short list (the media action first, then Reply, React, Copy, Forward, Delete, More). Select on the message bar, or any number key, writes a message.\n- Every menu has at most 6 items; the rest is under More, and only things that work right now are shown.\n- Back always returns to exactly where you were.\n- Safer: a failing action no longer freezes the app (it is logged and you land back on the chat list), double key presses do not send twice, and screens show Loading... instead of going blank.\n- Removed things that were never reliable on the phone: sending a GPS location, opening links in the browser (now Copy link), calling a shared contact, the camera shortcut on the chat list, and all number/star/hash shortcuts.\n\nUID stays 0xE7A3D5F2 (same as 0.3.0, so it installs over it). Not yet tested on a phone. Needs your own relay (https://github.com/manojanasuri16/retrowa-relay); unofficial client, accounts can be banned.\n",
+        "url": "https://github.com/manojanasuri16/RetroWA/releases/tag/v0.4.0"
+      },
       {
         "tag": "v0.3.0",
         "published": "2026-11-29T06:38:41Z",
@@ -358,7 +364,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-11-29T11:37:00.243Z",
+    "fetched": "2026-11-29T11:37:55.283Z",
     "latest": {
       "tag": "v1.1.0",
       "name": "RetroSync 1.1.0: Android server and native Nokia app",
@@ -431,7 +437,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-11-29T11:37:00.108Z",
+    "fetched": "2026-11-29T11:37:55.159Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
