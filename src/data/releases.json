@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-11-29T06:39:25.122Z",
+    "fetched": "2026-11-29T07:38:33.402Z",
     "latest": {
       "tag": "v1.2.2",
       "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
@@ -19,14 +19,14 @@
           "name": "RetroSend-1.2.2-S60v3.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.2/RetroSend-1.2.2-S60v3.sis",
           "size": 52372,
-          "downloads": 4,
+          "downloads": 5,
           "sha256": "37eb173608f1c95b93dd230493658c9b6097c658ed4b53e3a73236e5cfb7b07e"
         },
         {
           "name": "retrosend-1.2.2.py",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.2/retrosend-1.2.2.py",
           "size": 159149,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "1b4f24fa64d8d9f59160b688a73230b74aa54246ce8d2a9bca2022eb65e85b72"
         },
         {
@@ -90,7 +90,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-11-29T06:39:25.360Z",
+    "fetched": "2026-11-29T07:38:35.553Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -138,7 +138,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-11-29T06:39:25.245Z",
+    "fetched": "2026-11-29T07:38:34.491Z",
     "latest": {
       "tag": "v0.19.3",
       "name": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving",
@@ -226,7 +226,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-11-29T06:39:25.284Z",
+    "fetched": "2026-11-29T07:38:34.857Z",
     "latest": {
       "tag": "v1.4.0",
       "name": "RetroTorch 1.4.0 — S60 3rd Edition FP1 (Nokia N82)",
@@ -279,7 +279,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-11-29T06:39:25.162Z",
+    "fetched": "2026-11-29T07:38:33.743Z",
     "latest": {
       "tag": "v0.2.0",
       "name": "RetroStore 0.2.0",
@@ -313,7 +313,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-11-29T06:39:25.321Z",
+    "fetched": "2026-11-29T07:38:35.193Z",
     "latest": {
       "tag": "v0.3.0",
       "name": "RetroWA 0.3.0: looks like WhatsApp",
@@ -325,14 +325,14 @@
           "name": "RetroWA.sis",
           "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.3.0/RetroWA.sis",
           "size": 690592,
-          "downloads": 0,
+          "downloads": 2,
           "sha256": "30503f79d724283b60b4e4e6b4301f4e01ce8cb94f6cc9ae61d72dc76da73674"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.3.0/SHA256SUMS.txt",
           "size": 78,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "1f515963480536c9872da247c53a56aefb86b66c2516e2cb9fba939e83bac6c6"
         }
       ]
@@ -353,7 +353,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-11-29T06:39:25.204Z",
+    "fetched": "2026-11-29T07:38:34.109Z",
     "latest": {
       "tag": "v1.1.0",
       "name": "RetroSync 1.1.0: Android server and native Nokia app",
@@ -365,7 +365,7 @@
           "name": "RetroSync-1.0.5.sis",
           "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-1.0.5.sis",
           "size": 110920,
-          "downloads": 1,
+          "downloads": 4,
           "sha256": "15db5767d67b1899cc61446a3c3e75e478049748052b6e757d08149a27529424"
         },
         {
@@ -422,6 +422,40 @@
         "published": "2026-11-28T14:06:54Z",
         "body": "First release: two-way folder sync between an S60 3rd Edition Nokia phone and a computer over Wi-Fi.\n\n**Phone (N79, N82, N95, E71, 6120 and other S60 3rd Edition phones):**\n- `PythonForS60_1_4_5_3rdEd.sis` — Nokia's Python runtime, install once\n- `RetroSync.sis` — the app (24 KB, self-signed, installs on a stock phone)\n\n**Computer:** one Python 3 file, `pc/retrosyncd.py` in the repository — no dependencies.\n\nWhat it does: syncs whole folders both ways, keeps both versions when a file changed on both sides, moves deletions to a trash folder instead of removing them, resumes interrupted transfers, and can sync on an interval while the app is open. Point it at a folder Syncthing already syncs and the phone's files join your Syncthing mesh.\n\nNot yet run on a phone — the packaging is built and the protocol is covered by 29 end-to-end tests against the real server, but the first on-device run is still to be reported. Errors appear on screen and in `E:\\retrosync_log.txt`.",
         "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  "manojanasuri16/RetroCamKey": {
+    "fetched": "2026-11-29T07:38:32.971Z",
+    "latest": {
+      "tag": "v0.1.0",
+      "name": "RetroCamKey 0.1.0: multimedia key as camera key",
+      "published": "2026-11-29T07:09:56Z",
+      "body": "First release. Use the multimedia key of the N79 as a camera key: tap to focus, hold (about 0.6 s) to shoot.\n\n- Works only while Camera is in front (switchable), hold time adjustable\n- Tested on the Nokia N79; built for the N82 (FP1) but not tested there yet\n- Needs Open4All (rp+) for the SwEvent capability\n",
+      "url": "https://github.com/manojanasuri16/RetroCamKey/releases/tag/v0.1.0",
+      "assets": [
+        {
+          "name": "RetroCamKey.sis",
+          "url": "https://github.com/manojanasuri16/RetroCamKey/releases/download/v0.1.0/RetroCamKey.sis",
+          "size": 13452,
+          "downloads": 1,
+          "sha256": "cc0a3563765ab08356a9a8961a18831653d836a15cb7a97aaa434863045a5511"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroCamKey/releases/download/v0.1.0/SHA256SUMS.txt",
+          "size": 82,
+          "downloads": 1,
+          "sha256": "68e68bcb215bbca0091472f01e85ede8db9f12d63579f55c3de19e42245181fd"
+        }
+      ]
+    },
+    "history": [
+      {
+        "tag": "v0.1.0",
+        "published": "2026-11-29T07:09:56Z",
+        "body": "First release. Use the multimedia key of the N79 as a camera key: tap to focus, hold (about 0.6 s) to shoot.\n\n- Works only while Camera is in front (switchable), hold time adjustable\n- Tested on the Nokia N79; built for the N82 (FP1) but not tested there yet\n- Needs Open4All (rp+) for the SwEvent capability\n",
+        "url": "https://github.com/manojanasuri16/RetroCamKey/releases/tag/v0.1.0"
       }
     ]
   }

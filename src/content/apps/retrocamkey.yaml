@@ -1,0 +1,40 @@
+name: RetroCamKey
+tagline: 'Use the multimedia key as a camera key: tap to focus, hold to shoot (N79, N82)'
+summary: 'Turns the multimedia key into a second camera key: tap focuses, hold takes the picture. Needs an unlocked phone (Open4All). Tested on the N79 only; N82 not tested yet.'
+kind: app
+source: mine
+platform: symbian
+runtime: native
+category: utility
+author: Manoj Anasuri
+authorUrl: https://github.com/manojanasuri16
+license: MIT
+repo: manojanasuri16/RetroCamKey
+version: 0.1.0
+released: 2026-11-29
+added: 2026-11-29
+featured: true
+icon: retrocamkey/icon.png
+signing: self-signed
+capabilities: [SwEvent]
+tested:
+  - device: n79
+    status: partial
+    notes: 'On a Nokia N79 the app detects the Camera app, captures the multimedia key and sends the focus and shutter key events (confirmed in its own log). The camera fires its flash or assist light in the dark when focusing; that is the camera''s own behaviour.'
+installNotes:
+  - '**Needs an unlocked phone:** the app uses the SwEvent capability, so [Easy Hack Kit](/sdks/easyhackkit/) with **Open4All rp+** must be applied. Without it the install fails with "access not granted".'
+  - 'Set *Software installation* to **All** and *Online certificate check* to **Off** in App. mgr. > Options > Settings.'
+  - 'Install **RetroCamKey.sis**, open the app, then open the Camera app and use the multimedia key. Options let you change the hold time, switch the Camera-only rule off, and test focus and shutter.'
+knownIssues:
+  - '**Nokia N82 (FP1):** built against the FP1 SDK but not tested on a real N82. Its multimedia and camera key codes may differ from the N79.'
+  - 'The key codes (multimedia `0xBA`, camera `0xE2` and `0xE3`) were measured on an N79 and are not in the SDK headers.'
+  - 'The stock multimedia menu may still open on some phones, because that key can be handled below the window server.'
+  - 'The Camera app UID is not confirmed; the app also matches the window caption. Use *Use last app as Camera* if it does not activate.'
+description: |
+  **RetroCamKey** turns the **multimedia key** of the Nokia N79 into a second camera key. The real camera key keeps working as before.
+
+  - **Tap** the multimedia key to focus (a half press of the camera key).
+  - **Hold** it for about 0.6 s to take the picture (adjustable from 300 to 1500 ms).
+  - By default it only works while the Camera app is in front, so the key behaves normally everywhere else.
+
+  It is a small native app: it captures the key with the window server and sends the camera key events. The key codes were measured on a real N79 with a key-code tester. Source and notes are on [GitHub](https://github.com/manojanasuri16/RetroCamKey).
