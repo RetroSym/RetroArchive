@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-11-29T06:09:45.664Z",
+    "fetched": "2026-11-29T06:32:50.883Z",
     "latest": {
       "tag": "v1.2.2",
       "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
@@ -90,7 +90,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-11-29T06:09:45.875Z",
+    "fetched": "2026-11-29T06:32:53.081Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -138,7 +138,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-11-29T06:09:45.773Z",
+    "fetched": "2026-11-29T06:32:51.976Z",
     "latest": {
       "tag": "v0.19.3",
       "name": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving",
@@ -226,7 +226,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-11-29T06:09:45.809Z",
+    "fetched": "2026-11-29T06:32:52.332Z",
     "latest": {
       "tag": "v1.4.0",
       "name": "RetroTorch 1.4.0 — S60 3rd Edition FP1 (Nokia N82)",
@@ -279,7 +279,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-11-29T06:09:45.701Z",
+    "fetched": "2026-11-29T06:32:51.272Z",
     "latest": {
       "tag": "v0.2.0",
       "name": "RetroStore 0.2.0",
@@ -313,7 +313,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-11-29T06:09:45.842Z",
+    "fetched": "2026-11-29T06:32:52.725Z",
     "latest": {
       "tag": "v0.2.1",
       "name": "RetroWA 0.2.1: WhatsApp for the N79 and N82",
@@ -325,14 +325,14 @@
           "name": "RetroWA.sis",
           "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.2.1/RetroWA.sis",
           "size": 501552,
-          "downloads": 0,
+          "downloads": 2,
           "sha256": "ba564d5accc037c56820f4ee743db3f5c3d94ef166a2e736302bdc47ffbc3cc5"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.2.1/SHA256SUMS.txt",
           "size": 78,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "c51bc2285a28c4952174b9753b65d1a91e15f26a2e7d8779fe2f35eb88347505"
         }
       ]
@@ -347,7 +347,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-11-29T06:09:45.737Z",
+    "fetched": "2026-11-29T06:32:51.623Z",
     "latest": {
       "tag": "v1.1.0",
       "name": "RetroSync 1.1.0: Android server and native Nokia app",
@@ -359,14 +359,14 @@
           "name": "RetroSync-1.0.5.sis",
           "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-1.0.5.sis",
           "size": 110920,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "15db5767d67b1899cc61446a3c3e75e478049748052b6e757d08149a27529424"
         },
         {
           "name": "RetroSync-Android-1.0.3.apk",
           "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-Android-1.0.3.apk",
           "size": 1199787,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "a2b377b2c78f922399cb9434f0e75a8e4c41ddc24c6336102bb73a9b2d409025"
         },
         {
@@ -387,7 +387,7 @@
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/SHA256SUMS.txt",
           "size": 353,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "80a791adbc5209dbea7fe87eb01d66a6bb477f9b1f4587685741f1d7d946a587"
         }
       ]

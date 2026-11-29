@@ -31,6 +31,8 @@ const apps = defineCollection({
     repo: z.string().optional(),
     homepage: z.string().optional(),
     version: z.coerce.string().optional(),
+    // version the RetroStore phone app shows when the release tag names a whole project (e.g. v1.1.0) but the installable file has its own number
+    catalogVersion: z.coerce.string().optional(),
     released: z.coerce.date().optional(),
     added: z.coerce.date(),
     featured: z.boolean().default(false),

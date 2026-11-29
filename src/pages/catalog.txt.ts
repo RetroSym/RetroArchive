@@ -16,7 +16,7 @@ export async function GET(ctx: APIContext) {
     const f = a.files.find((x) => ['sisx', 'sis', 'jar'].includes(x.kind));
     if (!f || !f.url) continue;
     lines.push([
-      a.data.kind, a.slug, a.data.name, a.version ?? '', f.size ?? '', f.sha256 ?? '', f.kind,
+      a.data.kind, a.slug, a.data.name, a.data.catalogVersion ?? a.version ?? '', f.size ?? '', f.sha256 ?? '', f.kind,
       a.data.source, a.data.platform, a.data.tagline ?? '', f.url,
       a.data.icon ? new URL(url(`/media/${a.data.icon}`), ctx.site!).href : '', a.data.summary,
     ].map(clean).join('\t'));
