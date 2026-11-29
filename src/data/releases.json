@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-11-29T18:04:01.256Z",
+    "fetched": "2026-11-29T18:09:04.182Z",
     "latest": {
       "tag": "v1.2.2",
       "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
@@ -90,7 +90,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-11-29T18:04:01.601Z",
+    "fetched": "2026-11-29T18:09:06.737Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -138,7 +138,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-11-29T18:04:01.376Z",
+    "fetched": "2026-11-29T18:09:05.275Z",
     "latest": {
       "tag": "v0.19.3",
       "name": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving",
@@ -226,7 +226,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-11-29T18:04:01.416Z",
+    "fetched": "2026-11-29T18:09:05.643Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -278,7 +278,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-11-29T18:04:01.296Z",
+    "fetched": "2026-11-29T18:09:04.547Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -318,7 +318,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-11-29T18:04:01.455Z",
+    "fetched": "2026-11-29T18:09:05.985Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -364,7 +364,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-11-29T18:04:01.336Z",
+    "fetched": "2026-11-29T18:09:04.903Z",
     "latest": {
       "tag": "v1.1.0",
       "name": "RetroSync 1.1.0: Android server and native Nokia app",
@@ -437,7 +437,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-11-29T18:04:01.212Z",
+    "fetched": "2026-11-29T18:09:03.769Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -471,45 +471,51 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-11-29T18:04:01.561Z",
+    "fetched": "2026-11-29T18:09:06.342Z",
     "latest": {
-      "tag": "v0.4.2",
-      "name": "v0.4.2",
-      "published": "2026-11-29T18:00:35Z",
-      "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/commits/v0.4.2",
-      "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.4.2",
+      "tag": "v0.4.3",
+      "name": "v0.4.3",
+      "published": "2026-11-29T18:08:23Z",
+      "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.4.2...v0.4.3",
+      "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.4.3",
       "assets": [
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.4.2/SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.4.3/SHA256SUMS.txt",
           "size": 271,
           "downloads": 0,
-          "sha256": "7308f7bd93ea3cbc98457dbb3b53a05ed5a06f6b214034e203e9ea27d00b55ef"
+          "sha256": "dadb9a58c9ce788747ceccc704e4cd57bbd254de00fc9e6182ab4d9691717f57"
         },
         {
-          "name": "symbiolink-0.4.2-py3-none-any.whl",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.4.2/symbiolink-0.4.2-py3-none-any.whl",
-          "size": 68767,
+          "name": "symbiolink-0.4.3-py3-none-any.whl",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.4.3/symbiolink-0.4.3-py3-none-any.whl",
+          "size": 68853,
           "downloads": 0,
-          "sha256": "ae41add5fd25dd5ea404dceeac083929d705036792c877fb28c490a03b94bd48"
+          "sha256": "8c92390b36678e5f2d5d34ad8b05cca87791a8963839b0b52287bcaa5fda78f7"
         },
         {
-          "name": "symbiolink-0.4.2.tar.gz",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.4.2/symbiolink-0.4.2.tar.gz",
-          "size": 92029,
+          "name": "symbiolink-0.4.3.tar.gz",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.4.3/symbiolink-0.4.3.tar.gz",
+          "size": 92421,
           "downloads": 0,
-          "sha256": "187fa91dd2a744a1734c1b15767841da2eb5c573efbb781e5e8c0cfd6fe17dcf"
+          "sha256": "31ab507e42d6e159d5f248fe246ba488addbd57f339420fa56ad108bd1b7d08b"
         },
         {
           "name": "SymbioLink.sis",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.4.2/SymbioLink.sis",
-          "size": 40212,
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.4.3/SymbioLink.sis",
+          "size": 40304,
           "downloads": 0,
-          "sha256": "00146228b3952f858b42db5a1474454f7e239e1725edc1a683571ca792913656"
+          "sha256": "25d257cd7a807dfbe1d476de6970ec10c3c0c86b051bc336901757f25dec29d1"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v0.4.3",
+        "published": "2026-11-29T18:08:23Z",
+        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.4.2...v0.4.3",
+        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.4.3"
+      },
       {
         "tag": "v0.4.2",
         "published": "2026-11-29T18:00:35Z",
