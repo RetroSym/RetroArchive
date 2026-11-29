@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-11-29T07:38:33.402Z",
+    "fetched": "2026-11-29T11:32:51.458Z",
     "latest": {
       "tag": "v1.2.2",
       "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
@@ -90,7 +90,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-11-29T07:38:35.553Z",
+    "fetched": "2026-11-29T11:32:53.666Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -102,21 +102,21 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 2,
+          "downloads": 3,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 2,
+          "downloads": 3,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
-          "downloads": 4,
+          "downloads": 5,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
@@ -138,7 +138,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-11-29T07:38:34.491Z",
+    "fetched": "2026-11-29T11:32:52.566Z",
     "latest": {
       "tag": "v0.19.3",
       "name": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving",
@@ -150,7 +150,7 @@
           "name": "RetroTele.sis",
           "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.19.3/RetroTele.sis",
           "size": 2124764,
-          "downloads": 6,
+          "downloads": 7,
           "sha256": "116abb591309cb4c883b9a3a78fcc8d6d5d380714904ce19bb2640352ef96590"
         },
         {
@@ -226,38 +226,37 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-11-29T07:38:34.857Z",
+    "fetched": "2026-11-29T11:32:52.941Z",
     "latest": {
-      "tag": "v1.4.0",
-      "name": "RetroTorch 1.4.0 — S60 3rd Edition FP1 (Nokia N82)",
-      "published": "2026-11-28T10:31:41Z",
-      "body": "RetroTorch now runs on S60 3rd Edition FP1 phones — the **Nokia N82**, N95 and the other FP1 models — as well as FP2 phones like the N79.\n\n**On FP1 phones**\n\n- **No LED torch.** FP1's camera API has no continuous \"video light\", and the N82's flash is a **xenon** tube: it fires for a photo, then has to recharge, so it cannot be held on. The home screen says so, `Options → LED setup` explains it, and a fresh install opens on the **screen light** instead.\n- **Flash bursts still work** through Python for S60's camera module (slower than an LED phone, because a xenon tube needs a second or two between bursts).\n- **Keypad and extra lights** come from the HWRM Light service, in a second native build (`torchhw_fp1.pyd`) that leaves out the camera so it loads on FP1. RetroTorch loads whichever build works.\n- Everything else — the screen light in any colour, the effects, Morse, the auto-off timer — is the same on both.\n\n**Files**\n\n- `RetroTorch.sis`: the app. Install **Python for S60 1.4.5** first.\n- `appuifwmodule.rsc`: only if you install to the memory card on a phone that isn't unlocked (see the README).\n- `SHA256SUMS.txt`\n\n**Install**\n\n1. Menu → Applications → App. mgr. → Options → Settings: *Software installation* **All**, *Online certificate check* **Off**.\n2. Copy `RetroTorch.sis` to the phone and open it in File manager.\n3. Accept the one \"untrusted supplier\" warning.\n",
-      "url": "https://github.com/manojanasuri16/RetroTorch/releases/tag/v1.4.0",
+      "tag": "v1.4.1",
+      "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
+      "published": "2026-11-29T11:32:37Z",
+      "body": "Fixes \"Unable to install\" when RetroTorch and RetroTele are both installed on an FP1 phone (Nokia N82).\n\n- The FP1 torch module (torchhw_fp1.pyd) had the same UID as a RetroTele helper, so the phone refused to install one of the two apps. The module now has its own UID.\n- Nothing else changed. Install it over 1.4.0 as an upgrade; you don't need to uninstall first.\n\nWorks on S60 3rd Edition (FP1 and FP2): Nokia N79, N82.\n",
+      "url": "https://github.com/manojanasuri16/RetroTorch/releases/tag/v1.4.1",
       "assets": [
         {
-          "name": "appuifwmodule.rsc",
-          "url": "https://github.com/manojanasuri16/RetroTorch/releases/download/v1.4.0/appuifwmodule.rsc",
-          "size": 1015,
-          "downloads": 0,
-          "sha256": "3a8f10d50439152d577ac0ba73445f83380c76494f5db538e69b61a6d3f9c608"
-        },
-        {
           "name": "RetroTorch.sis",
-          "url": "https://github.com/manojanasuri16/RetroTorch/releases/download/v1.4.0/RetroTorch.sis",
-          "size": 40808,
-          "downloads": 2,
-          "sha256": "806e76132526005bc8b0faebe0e79f21be5ceef8742c19107305047a70af1725"
+          "url": "https://github.com/manojanasuri16/RetroTorch/releases/download/v1.4.1/RetroTorch.sis",
+          "size": 40804,
+          "downloads": 0,
+          "sha256": "1211624fdc4911ade75e4eef16229762abaeadc6555abf59132a6c8c23bee1be"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroTorch/releases/download/v1.4.0/SHA256SUMS.txt",
-          "size": 165,
-          "downloads": 1,
-          "sha256": "66535202a641a7920449652f93dcc44544fec6a775eed142e9ac53aeb79de8df"
+          "url": "https://github.com/manojanasuri16/RetroTorch/releases/download/v1.4.1/SHA256SUMS.txt",
+          "size": 81,
+          "downloads": 0,
+          "sha256": "4165fa7a2d7eca7b656e552fcecb1d2c3e29e63da84f33baf333c3f03c9ece95"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v1.4.1",
+        "published": "2026-11-29T11:32:37Z",
+        "body": "Fixes \"Unable to install\" when RetroTorch and RetroTele are both installed on an FP1 phone (Nokia N82).\n\n- The FP1 torch module (torchhw_fp1.pyd) had the same UID as a RetroTele helper, so the phone refused to install one of the two apps. The module now has its own UID.\n- Nothing else changed. Install it over 1.4.0 as an upgrade; you don't need to uninstall first.\n\nWorks on S60 3rd Edition (FP1 and FP2): Nokia N79, N82.\n",
+        "url": "https://github.com/manojanasuri16/RetroTorch/releases/tag/v1.4.1"
+      },
       {
         "tag": "v1.4.0",
         "published": "2026-11-28T10:31:41Z",
@@ -279,7 +278,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-11-29T07:38:33.743Z",
+    "fetched": "2026-11-29T11:32:51.815Z",
     "latest": {
       "tag": "v0.2.0",
       "name": "RetroStore 0.2.0",
@@ -313,7 +312,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-11-29T07:38:35.193Z",
+    "fetched": "2026-11-29T11:32:53.304Z",
     "latest": {
       "tag": "v0.3.0",
       "name": "RetroWA 0.3.0: looks like WhatsApp",
@@ -353,7 +352,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-11-29T07:38:34.109Z",
+    "fetched": "2026-11-29T11:32:52.181Z",
     "latest": {
       "tag": "v1.1.0",
       "name": "RetroSync 1.1.0: Android server and native Nokia app",
@@ -426,7 +425,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-11-29T07:38:32.971Z",
+    "fetched": "2026-11-29T11:32:51.095Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -438,7 +437,7 @@
           "name": "RetroCamKey.sis",
           "url": "https://github.com/manojanasuri16/RetroCamKey/releases/download/v0.1.0/RetroCamKey.sis",
           "size": 13452,
-          "downloads": 1,
+          "downloads": 9,
           "sha256": "cc0a3563765ab08356a9a8961a18831653d836a15cb7a97aaa434863045a5511"
         },
         {
