@@ -1,0 +1,86 @@
+name: RetroSync
+tagline: Keep folders in sync between your Nokia and Android or a PC
+summary: 'Syncs folders both ways between an S60 3rd Edition Nokia and an Android phone or a computer over Wi-Fi. Pair by scanning a QR code. Traffic is not encrypted and it syncs only while the app is open on the Nokia.'
+kind: app
+source: mine
+platform: symbian
+runtime: native
+category: network
+author: Manoj Anasuri
+authorUrl: https://github.com/manojanasuri16
+license: MIT
+repo: manojanasuri16/RetroSync
+version: 1.1.0
+released: 2026-11-29
+added: 2026-11-29
+featured: true
+icon: retrosync/icon.png
+signing: self-signed
+capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment]
+tested:
+  - device: n82
+    status: partial
+    notes: 'QR pairing was confirmed working on a real Nokia N82. File sync and the rest were verified on a PC against the real protocol only, not on a phone.'
+files:
+  - name: RetroSync-1.0.5.sis
+    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-1.0.5.sis
+    kind: sis
+    size: 110920
+    sha256: 15db5767d67b1899cc61446a3c3e75e478049748052b6e757d08149a27529424
+    note: 'Native Nokia app (recommended, needs no Python)'
+  - name: RetroSync-Android-1.0.3.apk
+    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-Android-1.0.3.apk
+    kind: other
+    size: 1199787
+    sha256: a2b377b2c78f922399cb9434f0e75a8e4c41ddc24c6336102bb73a9b2d409025
+    note: 'Android server app (Android 7 or newer)'
+  - name: RetroSync-Python-1.0.4.sis
+    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-Python-1.0.4.sis
+    kind: sis
+    size: 612380
+    sha256: 1c36067cae390c0938fa048e377befd55acc14785d0efe8bb955041849b28658
+    note: 'Older Python version, includes Python for S60; needs an unlocked phone (Open4All)'
+  - name: retrosyncd.py
+    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/retrosyncd.py
+    kind: other
+    size: 33732
+    sha256: c14487554a7e2cbb8c49b60a60357f116314f483fd70b4de5dc00c2f542ac868
+    note: 'Server for a computer (Python 3, one file)'
+installNotes:
+  - 'Install **RetroSync-1.0.5.sis** on the Nokia. It is the native app: no Python needed, and it installs to phone memory or the memory card.'
+  - 'On an Android phone install **RetroSync-Android-1.0.3.apk** (Android 7 or newer), tap *Add device (QR)*, then *Start serving*.'
+  - 'On the Nokia open RetroSync, choose *Scan QR* and point the camera at the code from 15 to 25 cm. Or type the address and key by hand.'
+  - 'To sync with a computer instead, run **retrosyncd.py** with Python 3 and add the server address in the app.'
+  - 'The older Python version (RetroSync-Python-1.0.4.sis) bundles Python for S60 and needs an unlocked phone with Open4All rp+; without it the install says access not granted.'
+knownIssues:
+  - 'Runs on all of S60 3rd Edition (FP1 and FP2): N82, N79, N95, E71 and similar. QR pairing was confirmed on a real N82. Everything else was verified on a PC only.'
+  - 'Traffic is not encrypted. Use it on a Wi-Fi you trust.'
+  - 'The Nokia syncs only while RetroSync is open on it. Use Options > Exit to close; the red key only hides the app.'
+  - 'Scanning the QR code with the Nokia camera may need a few tries: hold still 15 to 25 cm away, or enable the high-contrast larger code on the Android app.'
+  - 'The Python version needs an unlocked phone (Open4All) to install from the memory card; the native one does not.'
+description: |
+  **RetroSync** keeps folders on an **old Nokia phone** (S60 3rd Edition, FP1 and FP2: N82, N79, N95, E71 and others) in sync with folders on an **Android phone** or a **computer**, over Wi-Fi, in both directions, without a cable.
+
+  ### Features
+
+  - Two-way sync with **conflict copies**, so nothing is overwritten silently.
+  - **Trash and versions**: replaced or deleted files are kept.
+  - **Resumable transfers** for big photos and videos.
+  - **QR pairing**: the Android app shows a code, the Nokia scans it.
+  - Folder browser on the Nokia, and an optional **mirror-deletes** mode (delete on the Nokia when deleted on Android).
+  - Several Nokias can sync with one Android app.
+
+  ### What is in the download
+
+  - **RetroSync-1.0.5.sis**: the new native C++ Nokia app (Avkon UI). Needs no Python.
+  - **RetroSync-Android-1.0.3.apk**: the Android server app (Kotlin, Compose).
+  - **RetroSync-Python-1.0.4.sis**: the older Python for S60 version, kept for reference.
+  - **retrosyncd.py**: the server for a computer, one Python 3 file.
+
+  ### Status
+
+  QR pairing was confirmed working on a real Nokia N82. File sync, folder browsing and mirror-delete were verified on a PC against the real protocol only (46 QR tests, 40 engine tests, 16 folder tests, 31 mirror-delete tests, 37 Android end-to-end tests, plus Kotlin unit tests). No screenshots yet.
+
+  ### Reusable parts of this app
+
+  The portable C++ sync engine with the QR scanner, the Kotlin server engine, the RS/1 protocol spec and the test suites are published as [rs1-sync-engine](https://github.com/manojanasuri16/rs1-sync-engine) (MIT). See the [Open source page](/opensource/).

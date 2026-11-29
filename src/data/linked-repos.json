@@ -345,5 +345,54 @@
       "RetroArchive:src/data/opensource.json",
       "RetroStore:README.md"
     ]
+  },
+  {
+    "repo": "manojanasuri16/RetroWA",
+    "kind": "app",
+    "linksTo": [
+      "retrowa-relay",
+      "site:https://manojanasuri16.github.io/RetroArchive/"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/content/apps/retrowa.yaml",
+      "retrowa-relay:README.md"
+    ]
+  },
+  {
+    "repo": "manojanasuri16/retrowa-relay",
+    "kind": "library",
+    "linksTo": [
+      "RetroWA"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/content/apps/retrowa.yaml",
+      "RetroArchive:src/data/opensource.json",
+      "RetroWA:README.md"
+    ]
+  },
+  {
+    "repo": "manojanasuri16/RetroSync",
+    "kind": "app",
+    "linksTo": [
+      "rs1-sync-engine",
+      "site:https://manojanasuri16.github.io/RetroArchive/"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/content/apps/retrosync.yaml",
+      "rs1-sync-engine:README.md"
+    ]
+  },
+  {
+    "repo": "manojanasuri16/rs1-sync-engine",
+    "kind": "library",
+    "linksTo": [
+      "RetroSync",
+      "symbian-s60v3-toolchain"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/data/opensource.json",
+      "RetroArchive:src/content/apps/retrosync.yaml",
+      "RetroSync:README.md"
+    ]
   }
 ]

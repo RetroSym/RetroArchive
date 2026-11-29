@@ -1,5 +1,5 @@
 {
-  "intro": "Reusable building blocks extracted from my own N79 apps (RetroTele, RetroSend, RetroTorch) and from the toolchain used to build them. Each repo is public on GitHub. The status line says what was checked on a real Nokia N79 and what was only run on a PC.",
+  "intro": "Reusable building blocks extracted from my own N79 apps (RetroTele, RetroSend, RetroTorch, RetroWA) and from the toolchain used to build them. Each repo is public on GitHub. The status line says what was checked on a real Nokia N79 and what was only run on a PC.",
   "owner": "manojanasuri16",
   "repos": [
     {
@@ -253,6 +253,52 @@
         {
           "level": "none",
           "text": "Not run on a phone on its own; no TLS and no integrity check beyond the download size."
+        }
+      ]
+    },
+    {
+      "name": "retrowa-relay",
+      "repo": "manojanasuri16/retrowa-relay",
+      "tagline": "WhatsApp bridge for old phones: Node.js relay with a simple text-over-HTTP protocol",
+      "purpose": "A Node.js bridge using the Baileys library that holds a linked-device WhatsApp session and exposes it to RetroWA over plain HTTP with a tab-separated text protocol (see PROTOCOL.md). Voice notes, stickers and video are converted with ffmpeg and ImageMagick.",
+      "language": "JavaScript (Node.js)",
+      "license": "MIT",
+      "usedBy": [
+        "retrowa"
+      ],
+      "status": [
+        {
+          "level": "pc",
+          "text": "Tested with a mock WhatsApp backend (32 tests); the ffmpeg and ImageMagick conversions run for real."
+        },
+        {
+          "level": "none",
+          "text": "The live WhatsApp path was exercised only for linking and the chat list. Unofficial client: WhatsApp can ban accounts that use it."
+        }
+      ]
+    },
+    {
+      "name": "rs1-sync-engine",
+      "repo": "manojanasuri16/rs1-sync-engine",
+      "tagline": "RetroSync sync engines: portable C++ with QR scanner, Kotlin server, protocol spec",
+      "purpose": "The RS/1 protocol spec, a portable C++98 sync engine (no STL, builds with GCCE 3.4 and g++) with quirc-based QR pairing, the Kotlin server engine of the Android app, reference Python client and server, and the test suites that run them against each other.",
+      "language": "C++98, C, Kotlin, Python",
+      "license": "MIT (quirc: ISC)",
+      "usedBy": [
+        "retrosync"
+      ],
+      "status": [
+        {
+          "level": "n79",
+          "text": "QR pairing was confirmed working on a real Nokia N82 inside the RetroSync native app."
+        },
+        {
+          "level": "pc",
+          "text": "File sync, folders and mirror-delete verified on a PC against the real protocol: 46 QR, 40 engine, 16 folder, 31 mirror-delete and 37 Android end-to-end tests, plus Kotlin unit tests."
+        },
+        {
+          "level": "none",
+          "text": "Traffic is not encrypted. The Symbian build is part of the RetroSync app repo and was not rebuilt from this layout."
         }
       ]
     }

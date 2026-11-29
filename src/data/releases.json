@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-11-29T00:44:33.437Z",
+    "fetched": "2026-11-29T06:09:30.593Z",
     "latest": {
       "tag": "v1.2.2",
       "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
@@ -19,7 +19,7 @@
           "name": "RetroSend-1.2.2-S60v3.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.2/RetroSend-1.2.2-S60v3.sis",
           "size": 52372,
-          "downloads": 3,
+          "downloads": 4,
           "sha256": "37eb173608f1c95b93dd230493658c9b6097c658ed4b53e3a73236e5cfb7b07e"
         },
         {
@@ -90,7 +90,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-11-29T00:44:34.872Z",
+    "fetched": "2026-11-29T06:09:31.158Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -138,7 +138,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-11-29T00:44:34.142Z",
+    "fetched": "2026-11-29T06:09:31.051Z",
     "latest": {
       "tag": "v0.19.3",
       "name": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving",
@@ -226,7 +226,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-11-29T00:44:34.487Z",
+    "fetched": "2026-11-29T06:09:31.086Z",
     "latest": {
       "tag": "v1.4.0",
       "name": "RetroTorch 1.4.0 — S60 3rd Edition FP1 (Nokia N82)",
@@ -279,7 +279,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-11-29T00:44:33.782Z",
+    "fetched": "2026-11-29T06:09:30.631Z",
     "latest": {
       "tag": "v0.2.0",
       "name": "RetroStore 0.2.0",
@@ -309,6 +309,113 @@
         "published": "2026-11-28T16:59:05Z",
         "body": "First release. App store for the RetroArchive catalogue on S60 3rd Edition phones (FP1 and FP2: N79, N82 and more). Lists apps and games, downloads to the memory card and opens the installer; marks updates and updates itself. Needs Python for S60 1.4.5 and a RetroStore relay (relay/relay.py) reachable over plain HTTP. PC-tested only so far; not yet run on a phone.",
         "url": "https://github.com/manojanasuri16/RetroStore/releases/tag/v0.2.0"
+      }
+    ]
+  },
+  "manojanasuri16/RetroWA": {
+    "fetched": "2026-11-29T06:09:31.123Z",
+    "latest": {
+      "tag": "v0.2.1",
+      "name": "RetroWA 0.2.1: WhatsApp for the N79 and N82",
+      "published": "2026-11-29T06:08:20Z",
+      "body": "First public release of RetroWA, a WhatsApp client for Nokia S60 3rd Edition phones (N79 and N82).\n\nIt needs a relay running on a PC or server: https://github.com/manojanasuri16/retrowa-relay . The phone only talks to your relay; you link it once with a QR code or pairing code, like WhatsApp Web.\n\nWhat it does: chat list with tabs, emoji drawn as pictures, replies with quotes, reactions, edit, delete, forward, star, photos (gallery or camera), voice notes (record and play), stickers, videos, documents, locations, contact cards, group and contact info with group management, search, new chat, Status viewer, typing and read ticks, and message and call alerts. No WhatsApp calls yet (an incoming call shows a popup with Reject).\n\nPlease read: this is an unofficial client, accounts using unofficial clients can be banned, so use a spare number if you care about the account. The first version was linked and tested on a real N82; the features added after that (0.2.x) have not been run on a phone yet, so expect rough edges. Needs Python for S60 1.4.5 on the phone.\n",
+      "url": "https://github.com/manojanasuri16/RetroWA/releases/tag/v0.2.1",
+      "assets": [
+        {
+          "name": "RetroWA.sis",
+          "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.2.1/RetroWA.sis",
+          "size": 501552,
+          "downloads": 0,
+          "sha256": "ba564d5accc037c56820f4ee743db3f5c3d94ef166a2e736302bdc47ffbc3cc5"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.2.1/SHA256SUMS.txt",
+          "size": 78,
+          "downloads": 0,
+          "sha256": "c51bc2285a28c4952174b9753b65d1a91e15f26a2e7d8779fe2f35eb88347505"
+        }
+      ]
+    },
+    "history": [
+      {
+        "tag": "v0.2.1",
+        "published": "2026-11-29T06:08:20Z",
+        "body": "First public release of RetroWA, a WhatsApp client for Nokia S60 3rd Edition phones (N79 and N82).\n\nIt needs a relay running on a PC or server: https://github.com/manojanasuri16/retrowa-relay . The phone only talks to your relay; you link it once with a QR code or pairing code, like WhatsApp Web.\n\nWhat it does: chat list with tabs, emoji drawn as pictures, replies with quotes, reactions, edit, delete, forward, star, photos (gallery or camera), voice notes (record and play), stickers, videos, documents, locations, contact cards, group and contact info with group management, search, new chat, Status viewer, typing and read ticks, and message and call alerts. No WhatsApp calls yet (an incoming call shows a popup with Reject).\n\nPlease read: this is an unofficial client, accounts using unofficial clients can be banned, so use a spare number if you care about the account. The first version was linked and tested on a real N82; the features added after that (0.2.x) have not been run on a phone yet, so expect rough edges. Needs Python for S60 1.4.5 on the phone.\n",
+        "url": "https://github.com/manojanasuri16/RetroWA/releases/tag/v0.2.1"
+      }
+    ]
+  },
+  "manojanasuri16/RetroSync": {
+    "fetched": "2026-11-29T06:09:31.015Z",
+    "latest": {
+      "tag": "v1.1.0",
+      "name": "RetroSync 1.1.0: Android server and native Nokia app",
+      "published": "2026-11-29T06:02:02Z",
+      "body": "Two-way folder sync between Nokia S60 3rd Edition phones (N82, N79 and others) and an Android phone or a computer, over Wi-Fi.\n\n**New in 1.1.0**\n- **Android app** (`RetroSync-Android-1.0.3.apk`): your Android phone is the server. Several Nokias can sync to it; each gets its own name, pairing QR and folders (Pictures/RetroSync/<device>/<folder>). No computer needed.\n- **New native Nokia app** (`RetroSync-1.0.5.sis`): written in C++, no Python runtime, much faster to start and to sync. Scan a QR code from the Android app to pair, pick folders with a folder browser or \"Add common folders\" (Images, Videos), and optionally delete files on the Nokia after you delete them on Android (off by default, with safeguards and a trash folder).\n- The earlier Python app is still here as `RetroSync-Python-1.0.4.sis` (includes Python for S60).\n- `retrosyncd.py` is the computer server, unchanged protocol.\n\n**Honest status:** QR pairing was confirmed on a real N82. Everything else in the native app and the Android app was tested on a computer against the real protocol, but not yet fully on phones. Traffic is not encrypted: use a network you trust. Phones sync while the app is open.\n",
+      "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.1.0",
+      "assets": [
+        {
+          "name": "RetroSync-1.0.5.sis",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-1.0.5.sis",
+          "size": 110920,
+          "downloads": 0,
+          "sha256": "15db5767d67b1899cc61446a3c3e75e478049748052b6e757d08149a27529424"
+        },
+        {
+          "name": "RetroSync-Android-1.0.3.apk",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-Android-1.0.3.apk",
+          "size": 1199787,
+          "downloads": 0,
+          "sha256": "a2b377b2c78f922399cb9434f0e75a8e4c41ddc24c6336102bb73a9b2d409025"
+        },
+        {
+          "name": "RetroSync-Python-1.0.4.sis",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-Python-1.0.4.sis",
+          "size": 612380,
+          "downloads": 0,
+          "sha256": "1c36067cae390c0938fa048e377befd55acc14785d0efe8bb955041849b28658"
+        },
+        {
+          "name": "retrosyncd.py",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/retrosyncd.py",
+          "size": 33732,
+          "downloads": 0,
+          "sha256": "c14487554a7e2cbb8c49b60a60357f116314f483fd70b4de5dc00c2f542ac868"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/SHA256SUMS.txt",
+          "size": 353,
+          "downloads": 0,
+          "sha256": "80a791adbc5209dbea7fe87eb01d66a6bb477f9b1f4587685741f1d7d946a587"
+        }
+      ]
+    },
+    "history": [
+      {
+        "tag": "v1.1.0",
+        "published": "2026-11-29T06:02:02Z",
+        "body": "Two-way folder sync between Nokia S60 3rd Edition phones (N82, N79 and others) and an Android phone or a computer, over Wi-Fi.\n\n**New in 1.1.0**\n- **Android app** (`RetroSync-Android-1.0.3.apk`): your Android phone is the server. Several Nokias can sync to it; each gets its own name, pairing QR and folders (Pictures/RetroSync/<device>/<folder>). No computer needed.\n- **New native Nokia app** (`RetroSync-1.0.5.sis`): written in C++, no Python runtime, much faster to start and to sync. Scan a QR code from the Android app to pair, pick folders with a folder browser or \"Add common folders\" (Images, Videos), and optionally delete files on the Nokia after you delete them on Android (off by default, with safeguards and a trash folder).\n- The earlier Python app is still here as `RetroSync-Python-1.0.4.sis` (includes Python for S60).\n- `retrosyncd.py` is the computer server, unchanged protocol.\n\n**Honest status:** QR pairing was confirmed on a real N82. Everything else in the native app and the Android app was tested on a computer against the real protocol, but not yet fully on phones. Traffic is not encrypted: use a network you trust. Phones sync while the app is open.\n",
+        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.1.0"
+      },
+      {
+        "tag": "v1.0.4",
+        "published": "2026-11-28T15:47:02Z",
+        "body": "Fixes the app not starting (SyntaxError on b\"\" literals, which Python 2.2 on the phone cannot parse).",
+        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.0.4"
+      },
+      {
+        "tag": "v1.0.3",
+        "published": "2026-11-28T15:43:38Z",
+        "body": "One-file install: RetroSync.sis now includes Python for S60 1.4.5 and works from phone memory or the memory card (needs Open4All). Fixes a UID clash with RetroTele. Computer side: retrosyncd.py. RetroSync-app-only.sis is for phones that already have Python.",
+        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.0.3"
+      },
+      {
+        "tag": "v1.0.0",
+        "published": "2026-11-28T14:06:54Z",
+        "body": "First release: two-way folder sync between an S60 3rd Edition Nokia phone and a computer over Wi-Fi.\n\n**Phone (N79, N82, N95, E71, 6120 and other S60 3rd Edition phones):**\n- `PythonForS60_1_4_5_3rdEd.sis` — Nokia's Python runtime, install once\n- `RetroSync.sis` — the app (24 KB, self-signed, installs on a stock phone)\n\n**Computer:** one Python 3 file, `pc/retrosyncd.py` in the repository — no dependencies.\n\nWhat it does: syncs whole folders both ways, keeps both versions when a file changed on both sides, moves deletions to a trash folder instead of removing them, resumes interrupted transfers, and can sync on an interval while the app is open. Point it at a folder Syncthing already syncs and the phone's files join your Syncthing mesh.\n\nNot yet run on a phone — the packaging is built and the protocol is covered by 29 end-to-end tests against the real server, but the first on-device run is still to be reported. Errors appear on screen and in `E:\\retrosync_log.txt`.",
+        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.0.0"
       }
     ]
   }
