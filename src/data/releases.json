@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-11-29T06:33:59.366Z",
+    "fetched": "2026-11-29T06:39:25.122Z",
     "latest": {
       "tag": "v1.2.2",
       "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
@@ -90,7 +90,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-11-29T06:34:01.457Z",
+    "fetched": "2026-11-29T06:39:25.360Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -138,7 +138,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-11-29T06:34:00.419Z",
+    "fetched": "2026-11-29T06:39:25.245Z",
     "latest": {
       "tag": "v0.19.3",
       "name": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving",
@@ -226,7 +226,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-11-29T06:34:00.784Z",
+    "fetched": "2026-11-29T06:39:25.284Z",
     "latest": {
       "tag": "v1.4.0",
       "name": "RetroTorch 1.4.0 — S60 3rd Edition FP1 (Nokia N82)",
@@ -279,7 +279,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-11-29T06:33:59.698Z",
+    "fetched": "2026-11-29T06:39:25.162Z",
     "latest": {
       "tag": "v0.2.0",
       "name": "RetroStore 0.2.0",
@@ -313,31 +313,37 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-11-29T06:34:01.110Z",
+    "fetched": "2026-11-29T06:39:25.321Z",
     "latest": {
-      "tag": "v0.2.1",
-      "name": "RetroWA 0.2.1: WhatsApp for the N79 and N82",
-      "published": "2026-11-29T06:08:20Z",
-      "body": "First public release of RetroWA, a WhatsApp client for Nokia S60 3rd Edition phones (N79 and N82).\n\nIt needs a relay running on a PC or server: https://github.com/manojanasuri16/retrowa-relay . The phone only talks to your relay; you link it once with a QR code or pairing code, like WhatsApp Web.\n\nWhat it does: chat list with tabs, emoji drawn as pictures, replies with quotes, reactions, edit, delete, forward, star, photos (gallery or camera), voice notes (record and play), stickers, videos, documents, locations, contact cards, group and contact info with group management, search, new chat, Status viewer, typing and read ticks, and message and call alerts. No WhatsApp calls yet (an incoming call shows a popup with Reject).\n\nPlease read: this is an unofficial client, accounts using unofficial clients can be banned, so use a spare number if you care about the account. The first version was linked and tested on a real N82; the features added after that (0.2.x) have not been run on a phone yet, so expect rough edges. Needs Python for S60 1.4.5 on the phone.\n",
-      "url": "https://github.com/manojanasuri16/RetroWA/releases/tag/v0.2.1",
+      "tag": "v0.3.0",
+      "name": "RetroWA 0.3.0: looks like WhatsApp",
+      "published": "2026-11-29T06:38:41Z",
+      "body": "RetroWA now looks and moves like WhatsApp on Android, in dark by default (light theme in Settings).\n\nWhat changed:\n- Chat list: \"WhatsApp\" title bar with camera and menu icons, search bar, filter chips (All, Unread, Favourites, Groups), an Archived row with its count, a green new-chat button, and bottom tabs for Chats, Updates (Status) and Calls. The old RetroTele-style folder tabs are gone.\n- Conversations: tailed green and grey bubbles with the time and ticks inside, date pills, reply quotes, reactions, a dark wallpaper, and an input bar with emoji, attach, camera and a green mic/send button.\n- Lists, menus and settings use WhatsApp-style dark rows.\n- Keys: 1 / 3 / 9 switch the bottom tabs, 0 starts a new chat, 7 takes a photo, * searches, # opens chat options. The README has the full table.\n\nIMPORTANT: the app UID changed to 0xE7A3D5F2 (earlier builds clashed with other apps). Uninstall any older RetroWA before installing this one.\n\nStill true: needs your own relay (https://github.com/manojanasuri16/retrowa-relay), no WhatsApp calls, unofficial client so accounts can be banned (use a spare number). This version is only tested on a PC so far, not yet on a phone.\n",
+      "url": "https://github.com/manojanasuri16/RetroWA/releases/tag/v0.3.0",
       "assets": [
         {
           "name": "RetroWA.sis",
-          "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.2.1/RetroWA.sis",
-          "size": 501552,
-          "downloads": 2,
-          "sha256": "ba564d5accc037c56820f4ee743db3f5c3d94ef166a2e736302bdc47ffbc3cc5"
+          "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.3.0/RetroWA.sis",
+          "size": 690592,
+          "downloads": 0,
+          "sha256": "30503f79d724283b60b4e4e6b4301f4e01ce8cb94f6cc9ae61d72dc76da73674"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.2.1/SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.3.0/SHA256SUMS.txt",
           "size": 78,
-          "downloads": 1,
-          "sha256": "c51bc2285a28c4952174b9753b65d1a91e15f26a2e7d8779fe2f35eb88347505"
+          "downloads": 0,
+          "sha256": "1f515963480536c9872da247c53a56aefb86b66c2516e2cb9fba939e83bac6c6"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v0.3.0",
+        "published": "2026-11-29T06:38:41Z",
+        "body": "RetroWA now looks and moves like WhatsApp on Android, in dark by default (light theme in Settings).\n\nWhat changed:\n- Chat list: \"WhatsApp\" title bar with camera and menu icons, search bar, filter chips (All, Unread, Favourites, Groups), an Archived row with its count, a green new-chat button, and bottom tabs for Chats, Updates (Status) and Calls. The old RetroTele-style folder tabs are gone.\n- Conversations: tailed green and grey bubbles with the time and ticks inside, date pills, reply quotes, reactions, a dark wallpaper, and an input bar with emoji, attach, camera and a green mic/send button.\n- Lists, menus and settings use WhatsApp-style dark rows.\n- Keys: 1 / 3 / 9 switch the bottom tabs, 0 starts a new chat, 7 takes a photo, * searches, # opens chat options. The README has the full table.\n\nIMPORTANT: the app UID changed to 0xE7A3D5F2 (earlier builds clashed with other apps). Uninstall any older RetroWA before installing this one.\n\nStill true: needs your own relay (https://github.com/manojanasuri16/retrowa-relay), no WhatsApp calls, unofficial client so accounts can be banned (use a spare number). This version is only tested on a PC so far, not yet on a phone.\n",
+        "url": "https://github.com/manojanasuri16/RetroWA/releases/tag/v0.3.0"
+      },
       {
         "tag": "v0.2.1",
         "published": "2026-11-29T06:08:20Z",
@@ -347,7 +353,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-11-29T06:34:00.062Z",
+    "fetched": "2026-11-29T06:39:25.204Z",
     "latest": {
       "tag": "v1.1.0",
       "name": "RetroSync 1.1.0: Android server and native Nokia app",
