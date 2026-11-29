@@ -1,0 +1,64 @@
+name: SymbioLink
+tagline: 'adb and scrcpy for Symbian: files, screenshots, live mirror and keypad from your PC'
+summary: 'Control and mirror your Symbian phone from a Linux PC, like adb and scrcpy for Android: file transfer, screenshots, live screen and keypad over Wi-Fi or USB. Needs a hacked phone and Python for S60.'
+kind: app
+source: mine
+platform: symbian
+runtime: pys60
+category: system
+author: Manoj Anasuri
+authorUrl: https://github.com/manojanasuri16
+license: MIT
+repo: manojanasuri16/SymbioLink
+homepage: https://pypi.org/project/symbiolink/
+version: 0.4.2
+released: 2026-11-29
+added: 2026-11-29
+featured: true
+icon: symbiolink/icon.png
+screenshots:
+  - symbiolink/1.png
+  - symbiolink/2.png
+  - symbiolink/3.png
+  - symbiolink/4.png
+requires: [pys60-runtime]
+signing: needs-hack
+capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment, SwEvent, CommDD]
+tested:
+  - device: n79
+    firmware: '10.045 (RM-348)'
+    status: works
+    notes: 'Wi-Fi and USB cable: connect, device info, file transfer, live mirror and every key through symcast.'
+  - device: n82
+    firmware: '35.0.002 (RM-313)'
+    status: partial
+    notes: 'Wi-Fi works (all keys, mirror, files). USB not verified yet; a fix is in 0.4.2 and a retest is pending.'
+installNotes:
+  - '**Needs a hacked phone:** the package asks for `SwEvent` (key input) and `CommDD` (USB cable), which a stock phone refuses. Apply **Open4All** with RomPatcher+ (or use a developer certificate) before installing; see the [unlock guide](/guides/unlock-n79/). If Open4All is off when you install, you get "Access not granted".'
+  - 'Install **Python for S60 1.4.5** first (interpreter and script shell). See the [Python for S60 guide](/guides/install-pys60/).'
+  - 'On the PC (Linux, Python 3.9+): `pipx install symbiolink`. This gives you `symdb` and `symcast` and also carries the phone installer: `symdb sis-path` prints where `SymbioLink.sis` is.'
+  - 'Copy **SymbioLink.sis** to the phone by memory card or Bluetooth and install it **on the same drive as Python for S60**. Later updates can go over the bridge with `symdb install-app`.'
+  - 'For the USB cable (Linux, once): `symdb setup-udev --install`, then set the phone''s connection mode to **PC Suite**.'
+  - 'Open SymbioLink on the phone and leave it running, then on the PC: `symcast --usb` or `symcast <phone IP>`; `symdb connect <phone IP>` for the command line.'
+knownIssues:
+  - 'Mirroring is capped at about 10 fps by the phone''s JPEG encoding.'
+  - 'The keypad autolock blocks injected keys until the phone is unlocked (LSK then `*`).'
+  - 'No process or app list yet. `symdb install-app` only pushes the SIS; you still confirm the install on the phone.'
+  - 'One client at a time and no authentication: use it on your own network or cable.'
+  - 'USB needs Linux and the udev rule. Windows and macOS PCs are not tested.'
+  - 'USB on the Nokia N82 (FP1) is not verified yet (fix in 0.4.2, retest pending). Wi-Fi works there.'
+description: |
+  **SymbioLink** is what `adb` and `scrcpy` are for Android, made for Symbian S60 3rd Edition phones (FP1 and FP2). A small server runs on the phone (Python for S60 1.4.5 plus a native module and a USB relay), and two tools run on your Linux PC:
+
+  - **`symdb`**, an adb-style command line: `connect`, `push`, `pull`, `ls`, `mkdir`, `rm`, `shell info`, `shell battery`, `screencap`, `install-app`, `sis-path`, `setup-udev`.
+  - **`symcast`**, a live screen mirror (PyQt5) with full keypad control: your keyboard is mapped to the phone keys, there is a clickable keypad, text typing, screenshots and recording.
+
+  It works over **Wi-Fi** (TCP 47020, with UDP discovery) or the **USB cable** in PC Suite mode (Linux, with a udev rule). Install the PC side with `pipx install symbiolink` ([PyPI](https://pypi.org/project/symbiolink/)).
+
+  Measured on real phones: mirror about 8-10 fps, file transfer about 130 KB/s up and 250-300 KB/s down, about 55 ms per request.
+
+  Tested on a Nokia N79 (Wi-Fi and USB) and a Nokia N82 (Wi-Fi).
+
+  **Screenshots:** these are the `symcast` window on the PC, mirroring a real phone: the home screen over USB with the keypad, the menu over Wi-Fi, the key help overlay, and Messaging.
+
+  **Reusable parts of this app:** the whole project is open source (MIT): the PC library, the SL/1 protocol and the native module are on [GitHub](https://github.com/manojanasuri16/SymbioLink) and listed on the [Open source](/opensource/) page.

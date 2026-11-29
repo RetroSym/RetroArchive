@@ -416,5 +416,22 @@
       "src/data/opensource.json",
       "manojanasuri16/RetroStore README.md"
     ]
+  },
+  {
+    "repo": "manojanasuri16/SymbioLink",
+    "kind": "app",
+    "linksTo": [
+      "manojanasuri16/symbian-s60v3-toolchain",
+      "manojanasuri16/symbian-unlock-guide",
+      "manojanasuri16/RetroSend",
+      "manojanasuri16/RetroTele",
+      "manojanasuri16/localsend-py22",
+      "site:https://manojanasuri16.github.io/RetroArchive/guides/unlock-n79/",
+      "pypi:symbiolink"
+    ],
+    "linkedFrom": [
+      "src/content/apps/symbiolink.yaml",
+      "src/data/opensource.json"
+    ]
   }
 ]

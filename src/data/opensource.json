@@ -326,6 +326,31 @@
           "text": "Not tested on an N82 (FP1) yet."
         }
       ]
+    },
+    {
+      "name": "SymbioLink",
+      "repo": "manojanasuri16/SymbioLink",
+      "tagline": "adb and scrcpy for Symbian S60 3rd Edition phones",
+      "purpose": "A device bridge: PyS60 server, native module (screen capture, HAL facts, key injection) and USB relay on the phone; the SL/1 protocol; and a Python PC library with the symdb command line and the symcast mirror and keypad viewer. Installable with pipx install symbiolink.",
+      "language": "Python 3, Python 2.2 (PyS60), C++ (Symbian)",
+      "license": "MIT",
+      "usedBy": [
+        "symbiolink"
+      ],
+      "status": [
+        {
+          "level": "n79",
+          "text": "Wi-Fi and USB cable verified on a real Nokia N79 (firmware 10.045): connect, device info, file transfer, live mirror and keypad input."
+        },
+        {
+          "level": "pc",
+          "text": "37 offline tests pass (14 PC-side, 23 phone-side)."
+        },
+        {
+          "level": "none",
+          "text": "No process or app list, no silent install, touch injection blocked; symcast --record not yet run on a phone."
+        }
+      ]
     }
   ]
 }
