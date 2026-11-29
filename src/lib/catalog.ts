@@ -54,7 +54,7 @@ function merge(type: 'app' | 'sdk', e: CollectionEntry<'apps'> | CollectionEntry
   return {
     type, slug: e.id, data: d,
     href: `/${type === 'app' ? 'apps' : 'sdks'}/${e.id}/`,
-    version: latest?.tag?.replace(/^v/i, '') || d.version,
+    version: (d as any).catalogVersion || latest?.tag?.replace(/^v/i, '') || d.version,
     date: latest?.published ? new Date(latest.published) : d.released,
     files, size: files[0]?.size, changelog, downloads,
     releaseUrl: latest?.url,
