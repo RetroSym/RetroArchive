@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-11-29T11:32:51.458Z",
+    "fetched": "2026-11-29T11:37:00.158Z",
     "latest": {
       "tag": "v1.2.2",
       "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
@@ -90,7 +90,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-11-29T11:32:53.666Z",
+    "fetched": "2026-11-29T11:37:00.427Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -138,7 +138,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-11-29T11:32:52.566Z",
+    "fetched": "2026-11-29T11:37:00.286Z",
     "latest": {
       "tag": "v0.19.3",
       "name": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving",
@@ -226,7 +226,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-11-29T11:32:52.941Z",
+    "fetched": "2026-11-29T11:37:00.327Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -278,31 +278,37 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-11-29T11:32:51.815Z",
+    "fetched": "2026-11-29T11:37:00.201Z",
     "latest": {
-      "tag": "v0.2.0",
-      "name": "RetroStore 0.2.0",
-      "published": "2026-11-28T16:59:05Z",
-      "body": "First release. App store for the RetroArchive catalogue on S60 3rd Edition phones (FP1 and FP2: N79, N82 and more). Lists apps and games, downloads to the memory card and opens the installer; marks updates and updates itself. Needs Python for S60 1.4.5 and a RetroStore relay (relay/relay.py) reachable over plain HTTP. PC-tested only so far; not yet run on a phone.",
-      "url": "https://github.com/manojanasuri16/RetroStore/releases/tag/v0.2.0",
+      "tag": "v0.7.0",
+      "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
+      "published": "2026-11-29T11:35:58Z",
+      "body": "RetroStore now downloads straight from GitHub over HTTPS. No relay server is needed any more.\n\n- Catalogue, icons and apps come directly from GitHub over TLS 1.2, using the bundled RetroTLS module (BearSSL). Certificates are checked.\n- The relay is still there as an option: Options > Connection > Relay.\n- Uses your saved access point, so there is no second prompt.\n- Tested on a Nokia N79 (catalogue, icons and a 2 MB app download). N82 not tested yet.\n\n**Before installing:** if you installed RetroTLS-test, uninstall it first. It contains the same retrotls.pyd file.\n",
+      "url": "https://github.com/manojanasuri16/RetroStore/releases/tag/v0.7.0",
       "assets": [
         {
           "name": "RetroStore.sis",
-          "url": "https://github.com/manojanasuri16/RetroStore/releases/download/v0.2.0/RetroStore.sis",
-          "size": 12332,
-          "downloads": 2,
-          "sha256": "603664a24e0873a181c610edc8d770021b8f2386444ddefee5c393190b70b3f9"
+          "url": "https://github.com/manojanasuri16/RetroStore/releases/download/v0.7.0/RetroStore.sis",
+          "size": 92484,
+          "downloads": 0,
+          "sha256": "e38ca23c844711c5493da521b0969a104fe3fe72f74ea6a8d8e8f7ef250f9b23"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroStore/releases/download/v0.2.0/SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroStore/releases/download/v0.7.0/SHA256SUMS.txt",
           "size": 81,
-          "downloads": 1,
-          "sha256": "159c75294bb8e8601ddf670f6cb502d245bebaad8286b938f89147be30691952"
+          "downloads": 0,
+          "sha256": "953a81f3e5bf2d5ba169e722bfba2add764ddc74ecf92a6933584f7db3c0aaf2"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v0.7.0",
+        "published": "2026-11-29T11:35:58Z",
+        "body": "RetroStore now downloads straight from GitHub over HTTPS. No relay server is needed any more.\n\n- Catalogue, icons and apps come directly from GitHub over TLS 1.2, using the bundled RetroTLS module (BearSSL). Certificates are checked.\n- The relay is still there as an option: Options > Connection > Relay.\n- Uses your saved access point, so there is no second prompt.\n- Tested on a Nokia N79 (catalogue, icons and a 2 MB app download). N82 not tested yet.\n\n**Before installing:** if you installed RetroTLS-test, uninstall it first. It contains the same retrotls.pyd file.\n",
+        "url": "https://github.com/manojanasuri16/RetroStore/releases/tag/v0.7.0"
+      },
       {
         "tag": "v0.2.0",
         "published": "2026-11-28T16:59:05Z",
@@ -312,7 +318,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-11-29T11:32:53.304Z",
+    "fetched": "2026-11-29T11:37:00.384Z",
     "latest": {
       "tag": "v0.3.0",
       "name": "RetroWA 0.3.0: looks like WhatsApp",
@@ -352,7 +358,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-11-29T11:32:52.181Z",
+    "fetched": "2026-11-29T11:37:00.243Z",
     "latest": {
       "tag": "v1.1.0",
       "name": "RetroSync 1.1.0: Android server and native Nokia app",
@@ -425,7 +431,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-11-29T11:32:51.095Z",
+    "fetched": "2026-11-29T11:37:00.108Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",

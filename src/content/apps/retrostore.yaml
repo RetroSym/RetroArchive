@@ -1,6 +1,6 @@
 name: RetroStore
 tagline: The RetroArchive app store, on your S60 phone
-summary: 'This app store. Browse and install the apps and games listed on RetroArchive, with update markers. Needs a RetroStore relay on your network.'
+summary: 'This app store. Browse and install the apps and games listed on RetroArchive, with update markers. Downloads straight from GitHub over HTTPS; no relay needed.'
 kind: app
 source: mine
 platform: symbian
@@ -9,8 +9,8 @@ category: utility
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: manojanasuri16/RetroStore
-version: 0.2.0
-released: 2026-11-28
+version: 0.7.0
+released: 2026-11-29
 added: 2026-11-28
 featured: true
 icon: retrostore/icon.png
@@ -21,11 +21,12 @@ installNotes:
   - 'Install **Python for S60 1.4.5** (`PythonForS60_1_4_5_3rdEd.sis`) first. See the [Python for S60 guide](/guides/install-pys60/).'
   - 'Set *Software installation* to **All** and *Online certificate check* to **Off** in App. mgr. > Options > Settings.'
   - 'Install **RetroStore.sis**. It installs to phone memory and works on S60 3rd Edition FP1 and FP2 (N79, N82 and others).'
-  - 'RetroStore talks plain HTTP to a small **relay** program, because old Symbian cannot do today''s HTTPS. Run `relay/relay.py` from the [RetroStore repo](https://github.com/manojanasuri16/RetroStore) on a PC or server (`python3 relay/relay.py --port 8080`), then in the app choose Options > Server address and enter `http://<that address>:8080/`.'
+  - 'Since 0.7.0 RetroStore downloads straight from GitHub over HTTPS with its built-in [RetroTLS](https://github.com/manojanasuri16/retrotls-s60) module. No server is needed. The old plain-HTTP relay is still available under Options > Connection > Relay.'
+  - 'If you installed RetroTLS-test, uninstall it before installing RetroStore 0.7.0 (both contain `retrotls.pyd`).'
   - 'Options > Refresh catalogue loads the list. Pick an app > Download and install. Files go to `E:\Install\` and the phone installer opens.'
 knownIssues:
-  - 'Version 0.2.0 has only been tested on a PC (against a real relay). It has not been run on a phone yet, so expect rough edges. Send `E:\retrostore_log.txt` with an issue.'
-  - 'There is no integrity check beyond the file size, because Python 2.2 has no SHA-256. Use the relay on a network you trust.'
+  - 'Version 0.7.0 is tested on a Nokia N79 (catalogue, icons and app downloads over HTTPS). Not yet tested on an N82. Send `E:\retrostore_log.txt` with an issue.'
+  - 'There is no integrity check beyond the file size, because Python 2.2 has no SHA-256. Direct HTTPS downloads are protected by TLS; with the relay, use a network you trust.'
   - 'Third-party entries are shown as "3rd party": rights belong to their owners.'
 description: |
   **RetroStore** is an app store for the RetroArchive catalogue, running on the phone. It lists the apps and games on this site, downloads the one you pick to the memory card and opens the phone's installer. The list comes from the site's own `catalog.txt`, so it follows whatever is listed here.
@@ -35,6 +36,6 @@ description: |
   - **Updates:** entries you have downloaded show `[UPDATE]` when a newer version is listed, and RetroStore offers to update itself.
   - **Works on S60 3rd Edition FP1 and FP2** (N79, N82 and other models).
 
-  Old Symbian cannot do HTTPS, so RetroStore talks plain HTTP to a small relay program that you run (the relay only serves the catalogue and downloads from RetroArchive's GitHub releases). See the install notes. Its source is on [GitHub](https://github.com/manojanasuri16/RetroStore).
+  Old Symbian cannot do today's HTTPS by itself, so RetroStore brings its own: the RetroTLS module (TLS 1.2, BearSSL) downloads the catalogue and apps straight from GitHub. A plain-HTTP relay is still available as an option. Its source is on [GitHub](https://github.com/manojanasuri16/RetroStore).
 
-  **Reusable parts of this app:** the relay and the Python 2.2 HTTP client are published as [s60-http-relay](https://github.com/manojanasuri16/s60-http-relay). See [Open source](/opensource/).
+  **Reusable parts of this app:** the relay and the Python 2.2 HTTP client are published as [s60-http-relay](https://github.com/manojanasuri16/s60-http-relay), and the HTTPS module as [retrotls-s60](https://github.com/manojanasuri16/retrotls-s60). See [Open source](/opensource/).

@@ -404,5 +404,17 @@
     "linkedFrom": [
       "src/content/apps/retrocamkey.yaml"
     ]
+  },
+  {
+    "repo": "manojanasuri16/retrotls-s60",
+    "kind": "library",
+    "linksTo": [
+      "manojanasuri16/RetroStore"
+    ],
+    "linkedFrom": [
+      "src/content/apps/retrostore.yaml",
+      "src/data/opensource.json",
+      "manojanasuri16/RetroStore README.md"
+    ]
   }
 ]

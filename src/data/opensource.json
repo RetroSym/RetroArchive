@@ -301,6 +301,31 @@
           "text": "Traffic is not encrypted. The Symbian build is part of the RetroSync app repo and was not rebuilt from this layout."
         }
       ]
+    },
+    {
+      "name": "retrotls-s60",
+      "repo": "manojanasuri16/retrotls-s60",
+      "tagline": "TLS 1.2 HTTPS downloads for Symbian S60 3rd Edition",
+      "purpose": "A Python for S60 module (retrotls.pyd) and portable C core built on BearSSL 0.6, so old Nokia phones can download from GitHub and other modern HTTPS sites without a relay: six built-in root CAs, hostname and expiry checks, redirects, chunked bodies, worker-thread downloads with progress and cancel.",
+      "language": "C, C++ (Symbian), Python 2.2",
+      "license": "MIT (BearSSL: MIT)",
+      "usedBy": [
+        "retrostore"
+      ],
+      "status": [
+        {
+          "level": "n79",
+          "text": "Verified on a real Nokia N79: github.io and GitHub release downloads (with the redirect), expired and wrong-host certificates refused, and RetroStore 0.7.0 downloads up to 2 MB."
+        },
+        {
+          "level": "pc",
+          "text": "11 PC tests against the real servers and badssl.com, byte-identical to curl."
+        },
+        {
+          "level": "none",
+          "text": "Not tested on an N82 (FP1) yet."
+        }
+      ]
     }
   ]
 }
