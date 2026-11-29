@@ -1,5 +1,6 @@
 name: Super Mario 2 (fan game)
 tagline: "Unofficial Mario platformer for Java phones"
+summary: 'An unofficial fan-made Mario platformer for Java phones with multi-screen levels. Not made by Nintendo.'
 kind: game
 source: community
 platform: java

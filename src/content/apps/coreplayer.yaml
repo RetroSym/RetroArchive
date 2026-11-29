@@ -1,5 +1,6 @@
 name: CorePlayer
 tagline: "Media player for S60 3rd Edition"
+summary: 'A media player for S60 3rd Edition phones that plays many audio and video formats. Shareware: some features may need a licence key.'
 kind: app
 source: community
 platform: symbian

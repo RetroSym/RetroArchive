@@ -1,5 +1,6 @@
 name: RetroTele
 tagline: Telegram client for the N79 with voice and video calls
+summary: 'A Telegram client with chats, media and voice and video calls, speaking Telegram''s own protocol directly. Needs an unlocked phone (Open4All) for the call helpers.'
 kind: app
 source: mine
 platform: symbian

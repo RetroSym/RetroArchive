@@ -1,5 +1,6 @@
 name: Sky Force Reloaded
 tagline: "Vertical shoot-em-up for S60"
+summary: 'A vertical scrolling shooter for S60 phones. Dodge fire, blast waves of enemies and collect upgrades. 240x320 build.'
 kind: game
 source: community
 platform: symbian

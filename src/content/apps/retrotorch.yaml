@@ -1,5 +1,6 @@
 name: RetroTorch
 tagline: 'A torch for S60 3rd Edition phones (N79, N82): camera LED, screen and keypad light'
+summary: 'A torch using the camera LED, the screen in many colours, the keypad light, plus strobe, SOS and Morse. FP1 phones such as the N82 have no steady LED torch, but the other lights work.'
 kind: app
 source: mine
 platform: symbian

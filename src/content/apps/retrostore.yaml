@@ -1,5 +1,6 @@
 name: RetroStore
 tagline: The RetroArchive app store, on your S60 phone
+summary: 'This app store. Browse and install the apps and games listed on RetroArchive, with update markers. Needs a RetroStore relay on your network.'
 kind: app
 source: mine
 platform: symbian

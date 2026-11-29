@@ -1,5 +1,6 @@
 name: Snake III
 tagline: The Nokia snake game, 3D style
+summary: 'Nokia''s Snake III for Java phones, in 3D style. Steer the snake, eat, and avoid the walls and yourself.'
 kind: game
 source: community
 platform: java

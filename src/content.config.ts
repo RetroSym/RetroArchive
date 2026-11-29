@@ -17,6 +17,8 @@ const apps = defineCollection({
   schema: z.object({
     name: z.string(),
     tagline: z.string(),
+    // Concise plain-text description (1-2 sentences). Shown in the RetroStore phone app; required for every app/game.
+    summary: z.string().min(30).max(260),
     kind: z.enum(['app', 'game']).default('app'),
     source: z.enum(['mine', 'community']).default('community'),
     platform: z.enum(['symbian', 'java']).default('symbian'),

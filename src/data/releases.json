@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-11-28T17:00:57.060Z",
+    "fetched": "2026-11-29T00:44:33.437Z",
     "latest": {
       "tag": "v1.2.2",
       "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
@@ -19,7 +19,7 @@
           "name": "RetroSend-1.2.2-S60v3.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.2/RetroSend-1.2.2-S60v3.sis",
           "size": 52372,
-          "downloads": 1,
+          "downloads": 3,
           "sha256": "37eb173608f1c95b93dd230493658c9b6097c658ed4b53e3a73236e5cfb7b07e"
         },
         {
@@ -90,7 +90,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-11-28T17:00:58.548Z",
+    "fetched": "2026-11-29T00:44:34.872Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -138,7 +138,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-11-28T17:00:57.826Z",
+    "fetched": "2026-11-29T00:44:34.142Z",
     "latest": {
       "tag": "v0.19.3",
       "name": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving",
@@ -226,7 +226,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-11-28T17:00:58.181Z",
+    "fetched": "2026-11-29T00:44:34.487Z",
     "latest": {
       "tag": "v1.4.0",
       "name": "RetroTorch 1.4.0 — S60 3rd Edition FP1 (Nokia N82)",
@@ -245,7 +245,7 @@
           "name": "RetroTorch.sis",
           "url": "https://github.com/manojanasuri16/RetroTorch/releases/download/v1.4.0/RetroTorch.sis",
           "size": 40808,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "806e76132526005bc8b0faebe0e79f21be5ceef8742c19107305047a70af1725"
         },
         {
@@ -279,7 +279,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-11-28T17:00:57.427Z",
+    "fetched": "2026-11-29T00:44:33.782Z",
     "latest": {
       "tag": "v0.2.0",
       "name": "RetroStore 0.2.0",
@@ -291,14 +291,14 @@
           "name": "RetroStore.sis",
           "url": "https://github.com/manojanasuri16/RetroStore/releases/download/v0.2.0/RetroStore.sis",
           "size": 12332,
-          "downloads": 0,
+          "downloads": 2,
           "sha256": "603664a24e0873a181c610edc8d770021b8f2386444ddefee5c393190b70b3f9"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroStore/releases/download/v0.2.0/SHA256SUMS.txt",
           "size": 81,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "159c75294bb8e8601ddf670f6cb502d245bebaad8286b938f89147be30691952"
         }
       ]

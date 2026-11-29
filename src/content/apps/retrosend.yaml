@@ -1,5 +1,6 @@
 name: RetroSend
 tagline: LocalSend for old Nokia phones
+summary: 'Send and receive files, photos, folders and text between your phone and LocalSend on Android, iPhone or PC over Wi-Fi. No cable or pairing. Runs on S60 3rd Edition FP1 and FP2.'
 kind: app
 source: mine
 platform: symbian

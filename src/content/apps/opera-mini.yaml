@@ -1,5 +1,6 @@
 name: Opera Mini 8.00
 tagline: The classic Java ME web browser, version 8.00
+summary: 'The classic Java ME web browser, version 8.00. Opera''s servers compress pages for slow connections, but those servers may no longer answer for this old version.'
 kind: app
 source: community
 platform: java

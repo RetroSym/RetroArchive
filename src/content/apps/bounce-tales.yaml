@@ -1,5 +1,6 @@
 name: Bounce Tales
 tagline: Nokia platformer starring the red ball Bounce
+summary: 'Nokia''s side-scrolling platformer. Guide the bouncing red ball through levels full of enemies and obstacles. Java ME game, MIDP 2.0, 240x320 friendly.'
 kind: game
 source: community
 platform: java

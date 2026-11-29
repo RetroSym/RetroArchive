@@ -1,5 +1,6 @@
 name: Super Mario Bros. (fan game)
 tagline: "Unofficial Mario clone for Java phones"
+summary: 'An unofficial fan-made Mario-style platformer for Java phones. Not made by Nintendo.'
 kind: game
 source: community
 platform: java

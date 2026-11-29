@@ -1,5 +1,6 @@
 name: N-Gage 2.0 Installer
 tagline: Installer for the N-Gage 2.0 platform, v1.40 (build 1557)
+summary: 'The N-Gage 2.0 installer (v1.40) for Series 60 phones. The N-Gage services are shut down, so it is kept as a historical file only.'
 kind: app
 source: community
 platform: symbian

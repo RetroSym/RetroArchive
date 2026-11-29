@@ -1,5 +1,6 @@
 name: Diamond Rush
 tagline: "Gameloft adventure puzzle: collect diamonds, dodge traps"
+summary: 'Gameloft''s temple-exploring puzzle adventure. Collect diamonds, dodge traps and solve rooms. Java ME game, MIDP 2.0.'
 kind: game
 source: community
 platform: java

@@ -1,5 +1,6 @@
 name: Google Maps for S60
 tagline: Google Maps for S60 3rd and 5th Edition
+summary: 'The Symbian build of Google Maps for S60 3rd and 5th Edition. Needs a data connection, and Google has retired this old client, so maps may not load any more.'
 kind: app
 source: community
 platform: symbian

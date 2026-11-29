@@ -1,5 +1,6 @@
 name: City Bloxx
 tagline: Stack blocks and build skyscrapers
+summary: 'Drop blocks, keep the tower balanced and grow a city. A quick Nokia puzzle game for Java phones (MIDP 2.0).'
 kind: game
 source: community
 platform: java
