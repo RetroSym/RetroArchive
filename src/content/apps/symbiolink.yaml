@@ -1,6 +1,6 @@
 name: SymbioLink
 tagline: 'adb and scrcpy for Symbian: files, screenshots, live mirror and keypad from your PC'
-summary: 'Control and mirror your Symbian phone from a Linux PC, like adb and scrcpy for Android: file transfer, screenshots, live screen and keypad over Wi-Fi or USB. Needs a hacked phone and Python for S60.'
+summary: 'Control and mirror your Symbian phone from a Linux PC, like adb and scrcpy for Android: files, screen mirror, keypad, silent installs, apps and logs over Wi-Fi or USB. Needs a developer-unlocked phone (Open4All).'
 kind: app
 source: mine
 platform: symbian
@@ -11,8 +11,8 @@ authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: manojanasuri16/SymbioLink
 homepage: https://pypi.org/project/symbiolink/
-version: 0.4.2
-released: 2026-11-29
+version: 0.5.9
+released: 2026-11-30
 added: 2026-11-29
 featured: true
 icon: symbiolink/icon.png
@@ -21,9 +21,8 @@ screenshots:
   - symbiolink/2.png
   - symbiolink/3.png
   - symbiolink/4.png
-requires: [pys60-runtime]
 signing: needs-hack
-capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment, SwEvent, CommDD]
+capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment, SwEvent, TrustedUI, PowerMgmt, CommDD]
 tested:
   - device: n79
     firmware: '10.045 (RM-348)'
@@ -34,23 +33,27 @@ tested:
     status: works
     notes: 'Wi-Fi and USB cable: connect, device info, file transfer, live mirror and keys through symcast.'
 installNotes:
-  - '**Needs a hacked phone:** the package asks for `SwEvent` (key input) and `CommDD` (USB cable), which a stock phone refuses. Apply **Open4All** with RomPatcher+ (or use a developer certificate) before installing; see the [unlock guide](/guides/unlock-n79/). If Open4All is off when you install, you get "Access not granted".'
-  - 'Install **Python for S60 1.4.5** first (interpreter and script shell). See the [Python for S60 guide](/guides/install-pys60/).'
-  - 'On the PC (Linux, Python 3.9+): `pipx install symbiolink`. This gives you `symdb` and `symcast` and also carries the phone installer: `symdb sis-path` prints where `SymbioLink.sis` is.'
-  - 'Copy **SymbioLink.sis** to the phone by memory card or Bluetooth and install it **on the same drive as Python for S60**. Later updates can go over the bridge with `symdb install-app`.'
+  - '**Needs a developer-unlocked phone:** the package asks for system capabilities (`SwEvent` for keys, `TrustedUI` for silent installs, `PowerMgmt`, `CommDD` for the USB cable) that a stock phone refuses. Apply **Open4All** with RomPatcher+ (set it to apply at every start) before installing; see the [unlock guide](/guides/unlock-n79/). If Open4All is off when you install, you get "Access not granted".'
+  - 'Python for S60 1.4.5 is **included** in SymbioLink.sis; no separate install is needed.'
+  - 'On the PC (Linux, Python 3.9+): `pipx install symbiolink`. This gives you `symdb` and `symcast` and carries the phone installer: `symdb sis-path` prints where `SymbioLink.sis` is.'
+  - 'Install **SymbioLink.sis** to **phone memory (C:)**, on the same drive as Python for S60 (start at boot also needs C:). After that, `symdb install SymbioLink.sis` updates it from the PC with no taps on the phone.'
   - 'For the USB cable (Linux, once): `symdb setup-udev --install`, then set the phone''s connection mode to **PC Suite**.'
-  - 'Open SymbioLink on the phone and leave it running, then on the PC: `symcast --usb` or `symcast <phone IP>`; `symdb connect <phone IP>` for the command line.'
+  - 'Open SymbioLink on the phone. It asks once which Wi-Fi network to use and remembers it (Options, Wi-Fi network to change it). Then on the PC: `symcast --usb` or `symcast <phone IP>`, and `symdb connect <phone IP>` for the command line.'
 knownIssues:
   - 'Mirroring is capped at about 10 fps by the phone''s JPEG encoding.'
   - 'The keypad autolock blocks injected keys until the phone is unlocked (LSK then `*`).'
-  - 'No process or app list yet. `symdb install-app` only pushes the SIS; you still confirm the install on the phone.'
+  - 'In the Offline profile the phone itself asks whether to allow Wi-Fi each time SymbioLink starts; use another profile to avoid it.'
+  - 'Installing SymbioLink on a different drive than Python for S60 does not work yet; use phone memory.'
+  - '`symdb reboot` is not available (no restart API in the public S60 3rd SDKs).'
   - 'One client at a time and no authentication: use it on your own network or cable.'
   - 'USB needs Linux and the udev rule. Windows and macOS PCs are not tested.'
 description: |
   **SymbioLink** is what `adb` and `scrcpy` are for Android, made for Symbian S60 3rd Edition phones (FP1 and FP2). A small server runs on the phone (Python for S60 1.4.5 plus a native module and a USB relay), and two tools run on your Linux PC:
 
-  - **`symdb`**, an adb-style command line: `connect`, `push`, `pull`, `ls`, `mkdir`, `rm`, `shell info`, `shell battery`, `screencap`, `install-app`, `sis-path`, `setup-udev`.
+  - **`symdb`**, an adb-style command line: `connect`, `push`, `pull`, `shell ls/mkdir/rm/info/battery`, `screencap`, `input key/text`, silent `install` and `uninstall`, `shell pm list`, `shell am start`, `shell ps`, `shell kill`, `logcat`, `wait-for-device`, `bootstart`, `wifi`, `setup-udev`.
   - **`symcast`**, a live screen mirror (PyQt5) with full keypad control: your keyboard is mapped to the phone keys, there is a clickable keypad, text typing, screenshots and recording.
+
+  Since 0.5 it is built for hands-off use, including by scripts and AI agents: one installer with Python for S60 included, silent installs, self-update from the PC, start at boot, a remembered Wi-Fi network and an optional port setting in the app.
 
   It works over **Wi-Fi** (TCP 47020, with UDP discovery) or the **USB cable** in PC Suite mode (Linux, with a udev rule). Install the PC side with `pipx install symbiolink` ([PyPI](https://pypi.org/project/symbiolink/)).
 
