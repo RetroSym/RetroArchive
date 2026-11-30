@@ -24,25 +24,25 @@ tested:
     notes: 'QR pairing was confirmed working on a real Nokia N82. File sync and the rest were verified on a PC against the real protocol only, not on a phone.'
 files:
   - name: RetroSync-1.0.5.sis
-    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-1.0.5.sis
+    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/RetroSync-1.0.5.sis
     kind: sis
     size: 110920
     sha256: 15db5767d67b1899cc61446a3c3e75e478049748052b6e757d08149a27529424
     note: 'Native Nokia app (recommended, needs no Python)'
   - name: RetroSync-Android-1.0.3.apk
-    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-Android-1.0.3.apk
+    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/RetroSync-Android-1.0.3.apk
     kind: other
     size: 1199787
     sha256: a2b377b2c78f922399cb9434f0e75a8e4c41ddc24c6336102bb73a9b2d409025
     note: 'Android server app (Android 7 or newer)'
-  - name: RetroSync-Python-1.0.4.sis
-    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-Python-1.0.4.sis
+  - name: RetroSync-Python-1.0.5.sis
+    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/RetroSync-Python-1.0.5.sis
     kind: sis
-    size: 612380
-    sha256: 1c36067cae390c0938fa048e377befd55acc14785d0efe8bb955041849b28658
-    note: 'Older Python version, includes Python for S60; needs an unlocked phone (Open4All)'
+    size: 26552
+    sha256: 99adee15f8ec9c6ce0e7e148a5ae20e55a6fff2ba40583ec0c649ba1bd22843a
+    note: 'Older Python version (app only): install Python for S60 1.4.5 first; needs an unlocked phone (Open4All)'
   - name: retrosyncd.py
-    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/retrosyncd.py
+    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/retrosyncd.py
     kind: other
     size: 33732
     sha256: c14487554a7e2cbb8c49b60a60357f116314f483fd70b4de5dc00c2f542ac868
@@ -52,7 +52,7 @@ installNotes:
   - 'On an Android phone install **RetroSync-Android-1.0.3.apk** (Android 7 or newer), tap *Add device (QR)*, then *Start serving*.'
   - 'On the Nokia open RetroSync, choose *Scan QR* and point the camera at the code from 15 to 25 cm. Or type the address and key by hand.'
   - 'To sync with a computer instead, run **retrosyncd.py** with Python 3 and add the server address in the app.'
-  - 'The older Python version (RetroSync-Python-1.0.4.sis) bundles Python for S60 and needs an unlocked phone with Open4All rp+; without it the install says access not granted.'
+  - 'The older Python version (RetroSync-Python-1.0.5.sis) requires [Python for S60 1.4.5](/sdks/pys60-runtime/), installed first (no longer bundled; if the update over 1.0.4 is refused with -30478, uninstall RetroSync first), and needs an unlocked phone with Open4All rp+; without it the install says access not granted.'
 knownIssues:
   - 'Runs on all of S60 3rd Edition (FP1 and FP2): N82, N79, N95, E71 and similar. QR pairing was confirmed on a real N82. Everything else was verified on a PC only.'
   - 'Traffic is not encrypted. Use it on a Wi-Fi you trust.'
@@ -75,7 +75,7 @@ description: |
 
   - **RetroSync-1.0.5.sis**: the new native C++ Nokia app (Avkon UI). Needs no Python.
   - **RetroSync-Android-1.0.3.apk**: the Android server app (Kotlin, Compose).
-  - **RetroSync-Python-1.0.4.sis**: the older Python for S60 version, kept for reference.
+  - **RetroSync-Python-1.0.5.sis**: the older Python for S60 version (app only, install Python for S60 1.4.5 first), kept for reference.
   - **retrosyncd.py**: the server for a computer, one Python 3 file.
 
   ### Status

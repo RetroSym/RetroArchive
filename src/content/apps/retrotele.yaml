@@ -9,13 +9,13 @@ category: messaging
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: manojanasuri16/RetroTele
-version: 0.19.3
-released: 2026-11-27
+version: 0.19.4
+released: 2026-11-30
 added: 2026-11-22
 featured: true
 icon: retrotele/icon.png
 screenshots: [retrotele/1.png, retrotele/2.png, retrotele/3.png, retrotele/4.png, retrotele/5.png, retrotele/6.png]
-requires: []
+requires: [pys60-runtime]
 signing: needs-hack
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment]
 tested:
@@ -24,8 +24,9 @@ tested:
     date: 2026-11-24
     notes: 'Tested on a real Nokia N79 with Open4All: chats, files, Telegram voice calls with the official apps (speaker and earpiece), phone microphone, and video calls in both directions.'
 installNotes:
+  - '**Requires Python for S60 1.4.5: install it first** ([Python for S60 1.4.5](/sdks/pys60-runtime/), direct download [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis)). It is no longer bundled. If an update over an older bundled install is refused (error -30478 / Update error), uninstall the app first, then install the new package.'
   - '**Needs a hacked phone.** Install the [Easy Hack Kit](/sdks/easyhackkit/) (EasyHackKit 2.0, which installs RomPatcher+) first (see the [unlock guide](/guides/unlock-n79/)), then open RomPatcher+, tick **Open4All rp+** and apply it. Without it the install fails with "Update error" or "requested application access not granted".'
-  - 'Install **RetroTele.sis** (a single file that installs everything, including Python for S60 and Nokia VoIP Audio Services) and choose phone memory or the memory card. On a hacked phone either works wherever Python is installed. See [memory card installs](/guides/memory-card-installs/).'
+  - 'Install **RetroTele.sis** (the app plus Nokia VoIP Audio Services; Python for S60 1.4.5 must be installed first) and choose phone memory or the memory card. On a hacked phone either works wherever Python is installed. See [memory card installs](/guides/memory-card-installs/).'
   - 'On a computer, open my.telegram.org, go to **API development tools**, and create an app. Note your own **api_id** and **api_hash** (RetroTele ships none).'
   - 'Open RetroTele, enter the api_id and api_hash once, choose an access point (Wi-Fi or packet data), then log in.'
   - 'The first connection creates a secure key with Telegram. This takes a few seconds of 2048-bit maths on the phone.'
@@ -71,12 +72,12 @@ description: |
   - Search chats and contacts, or open any @username.
   - **Call** a contact's phone number as a normal phone call.
   - **Telegram voice and video calls** with the official apps (call library 2.7.7): speaker or earpiece (key 2), mic boost, mute, send and receive video, front/rear camera switch.
-  - **One file install**: RetroTele.sis bundles Python for S60 and Nokia VoIP Audio Services.
+  - **One app package**: RetroTele.sis bundles Nokia VoIP Audio Services; install Python for S60 1.4.5 first.
   - The chat list is cached, so it appears at once when the app starts.
   - **Profile** of any chat, with the photo, status, username, bio and members.
   - **Fast mode** (on by default) skips the SHA-256 integrity check on received data, which makes loading 2 to 3 times faster. Turn it off in Settings for the full check.
 
-  Python for S60 is bundled in the package. Its source is on [GitHub](https://github.com/manojanasuri16/RetroTele).
+  Requires [Python for S60 1.4.5](/sdks/pys60-runtime/), installed separately. RetroTele's source is on [GitHub](https://github.com/manojanasuri16/RetroTele).
 
   The screenshots are PC renderings of the real UI with sample data, not phone captures.
 

@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-11-30T07:08:05.936Z",
+    "fetched": "2026-11-30T15:23:16.940Z",
     "latest": {
       "tag": "v1.2.2",
       "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
@@ -12,14 +12,14 @@
           "name": "PythonForS60_1_4_5_3rdEd.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.2/PythonForS60_1_4_5_3rdEd.sis",
           "size": 587124,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "db991e343b120c1bc64ae445126efdeba5479bd2244672181a318776b2840856"
         },
         {
           "name": "RetroSend-1.2.2-S60v3.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.2/RetroSend-1.2.2-S60v3.sis",
           "size": 52372,
-          "downloads": 7,
+          "downloads": 9,
           "sha256": "37eb173608f1c95b93dd230493658c9b6097c658ed4b53e3a73236e5cfb7b07e"
         },
         {
@@ -90,7 +90,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-11-30T07:08:06.536Z",
+    "fetched": "2026-11-30T15:23:17.515Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -138,31 +138,37 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-11-30T07:08:06.175Z",
+    "fetched": "2026-11-30T15:23:17.239Z",
     "latest": {
-      "tag": "v0.19.3",
-      "name": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving",
-      "published": "2026-11-27T08:06:14Z",
-      "body": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving\n\nThis release bundles everything since 0.17.1.\n\nChats\n- Archived is now the first row of the All tab: \"Archived\", the number of chats and an unread badge. Select opens the archived chats, Left/Back returns.\n- The tab bar follows Telegram for Android: All, your own folders, then Unread, Personal, Groups, Channels and Contacts. Folder tabs keep their emoji names.\n- Message times use the phone's own time zone instead of UTC.\n\nWriting\n- Reactions: select a message > React, scroll with left/right, Select sends, and the last slot removes yours. The chips appear under the bubble immediately and update live.\n- A typing indicator both ways: while you write, the other side sees \"typing...\"; their typing now shows in the chat header and in the chat list row, with labels for recording audio/video and sending files.\n- Copy text from the message menu, then Paste in the message box.\n- Send voice notes and round video notes from a recording or clip already on the phone.\n\nMedia\n- Save any file: videos, documents, GIFs and voice notes download with progress, a big-file warning and resume.\n- Saves are organised and keep the sender's file name: pictures in media\\Pictures, videos in media\\Videos, music and voice notes in media\\Sounds, everything else in media\\Files, under E:\\RetroTele or C:\\Data\\RetroTele. Saving the same message twice does not download it again.\n- Save picture (original) saves a photo at its largest size instead of the 320 px chat preview.\n- Open a saved file with the phone's own viewer or player.\n\nNotifications\n- A new message shows a small in-app banner, or a small system note while RetroTele is behind another app. Off / banner / popup in Settings.\n\nFixes\n- Tapping React no longer closes the app: the reaction screen is opened just after the popup menu has closed.\n- Removing a reaction no longer fails with REACTION_INVALID (an empty reaction list was never sent).\n- Save picture (original) no longer does nothing (the full-size photo had no file extension).\n- A coarse \"last seen recently\" from the chat list no longer replaces the online status that arrived from the live update.\n- The others' updates are no longer lost when they arrive wrapped in another update container.\n- E:\\retrotele_log.txt now records the reaction, typing and focus handlers, so they can be checked on the phone.\n\nNotes\n- Voice and video notes are sent from a file: Python for S60 1.4.5 has no microphone recording API. Record with the phone's Recorder (or a video clip) first.\n- Verified on a Nokia N79 up to 0.19.1; the 0.19.3 fixes above still need a run on the phone.\n",
-      "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.19.3",
+      "tag": "v0.19.4",
+      "name": "RetroTele 0.19.4",
+      "published": "2026-11-30T15:19:34Z",
+      "body": "RetroTele 0.19.4: Python for S60 is no longer bundled\n\n**Requirements: Python for S60 1.4.5 — install it first:** [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis) (details and install guide: https://manojanasuri16.github.io/RetroArchive/sdks/pys60-runtime/)\n\n- `RetroTele.sis` now holds the app (plus Nokia's VoIP Audio Services, as before) but not the Python runtime. The package declares a dependency on Python for S60 (0x2000b1a0), so the installer warns if it is missing.\n- No app changes otherwise.\n\n**Upgrading from 0.19.3 or older:** those packages embedded Python. If the installer refuses this one (error -30478 / \"Update error\"), uninstall RetroTele first (data in E:\\RetroTele\\ is kept), make sure Python for S60 1.4.5 is installed, then install this package.\n",
+      "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.19.4",
       "assets": [
         {
           "name": "RetroTele.sis",
-          "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.19.3/RetroTele.sis",
-          "size": 2124764,
-          "downloads": 14,
-          "sha256": "116abb591309cb4c883b9a3a78fcc8d6d5d380714904ce19bb2640352ef96590"
+          "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.19.4/RetroTele.sis",
+          "size": 1539424,
+          "downloads": 0,
+          "sha256": "7cf3bb7afa69f5ecd06c7a4ea50b7c5d89c2433848d9604c5735f7e811336b93"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.19.3/SHA256SUMS.txt",
-          "size": 91,
-          "downloads": 1,
-          "sha256": "f16832e345e26eba8860fcbbbd58d2c70e72d881b18f1f7217cbc3bf0223ad90"
+          "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.19.4/SHA256SUMS.txt",
+          "size": 80,
+          "downloads": 0,
+          "sha256": "ddb24b9ae46af589eb20a0a0ece39bd2bf3204fca64c3bd2972cf43724a492d0"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v0.19.4",
+        "published": "2026-11-30T15:19:34Z",
+        "body": "RetroTele 0.19.4: Python for S60 is no longer bundled\n\n**Requirements: Python for S60 1.4.5 — install it first:** [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis) (details and install guide: https://manojanasuri16.github.io/RetroArchive/sdks/pys60-runtime/)\n\n- `RetroTele.sis` now holds the app (plus Nokia's VoIP Audio Services, as before) but not the Python runtime. The package declares a dependency on Python for S60 (0x2000b1a0), so the installer warns if it is missing.\n- No app changes otherwise.\n\n**Upgrading from 0.19.3 or older:** those packages embedded Python. If the installer refuses this one (error -30478 / \"Update error\"), uninstall RetroTele first (data in E:\\RetroTele\\ is kept), make sure Python for S60 1.4.5 is installed, then install this package.\n",
+        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.19.4"
+      },
       {
         "tag": "v0.19.3",
         "published": "2026-11-27T08:06:14Z",
@@ -216,17 +222,11 @@
         "published": "2026-11-22T14:23:00Z",
         "body": "Settings > Call version: **2.7.7 (official apps)**. Install RetroTele.sis and RetroTele-callaudio.sis, then call a Play Store phone (or have it call you). First build with the full 2.7.7 call stack: ICE through Telegram's relay, encrypted transport, Opus audio. Untested on a real call; the log (retrotele_callaudio.txt) shows how far it gets.",
         "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.12.0"
-      },
-      {
-        "tag": "v0.11.4",
-        "published": "2026-11-22T14:04:16Z",
-        "body": "2.7.7 announcement now sets udp_p2p like official apps. Probe calls log the data needed to decode the peer's setup messages.",
-        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.11.4"
       }
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-11-30T07:08:06.274Z",
+    "fetched": "2026-11-30T15:23:17.307Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -238,7 +238,7 @@
           "name": "RetroTorch.sis",
           "url": "https://github.com/manojanasuri16/RetroTorch/releases/download/v1.4.1/RetroTorch.sis",
           "size": 40804,
-          "downloads": 2,
+          "downloads": 3,
           "sha256": "1211624fdc4911ade75e4eef16229762abaeadc6555abf59132a6c8c23bee1be"
         },
         {
@@ -278,7 +278,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-11-30T07:08:06.015Z",
+    "fetched": "2026-11-30T15:23:16.976Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -290,7 +290,7 @@
           "name": "RetroStore.sis",
           "url": "https://github.com/manojanasuri16/RetroStore/releases/download/v0.7.0/RetroStore.sis",
           "size": 92484,
-          "downloads": 4,
+          "downloads": 5,
           "sha256": "e38ca23c844711c5493da521b0969a104fe3fe72f74ea6a8d8e8f7ef250f9b23"
         },
         {
@@ -318,7 +318,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-11-30T07:08:06.371Z",
+    "fetched": "2026-11-30T15:23:17.407Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -364,52 +364,58 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-11-30T07:08:06.081Z",
+    "fetched": "2026-11-30T15:23:17.064Z",
     "latest": {
-      "tag": "v1.1.0",
-      "name": "RetroSync 1.1.0: Android server and native Nokia app",
-      "published": "2026-11-29T06:02:02Z",
-      "body": "Two-way folder sync between Nokia S60 3rd Edition phones (N82, N79 and others) and an Android phone or a computer, over Wi-Fi.\n\n**New in 1.1.0**\n- **Android app** (`RetroSync-Android-1.0.3.apk`): your Android phone is the server. Several Nokias can sync to it; each gets its own name, pairing QR and folders (Pictures/RetroSync/<device>/<folder>). No computer needed.\n- **New native Nokia app** (`RetroSync-1.0.5.sis`): written in C++, no Python runtime, much faster to start and to sync. Scan a QR code from the Android app to pair, pick folders with a folder browser or \"Add common folders\" (Images, Videos), and optionally delete files on the Nokia after you delete them on Android (off by default, with safeguards and a trash folder).\n- The earlier Python app is still here as `RetroSync-Python-1.0.4.sis` (includes Python for S60).\n- `retrosyncd.py` is the computer server, unchanged protocol.\n\n**Honest status:** QR pairing was confirmed on a real N82. Everything else in the native app and the Android app was tested on a computer against the real protocol, but not yet fully on phones. Traffic is not encrypted: use a network you trust. Phones sync while the app is open.\n",
-      "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.1.0",
+      "tag": "v1.1.1",
+      "name": "RetroSync 1.1.1",
+      "published": "2026-11-30T15:20:46Z",
+      "body": "RetroSync 1.1.1: the Python app no longer bundles Python for S60\n\n- `RetroSync-Python-1.0.5.sis` is now the app only. **Requirements: Python for S60 1.4.5 — install it first:** [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis) (details: https://manojanasuri16.github.io/RetroArchive/sdks/pys60-runtime/). The package declares a dependency on it, so the installer warns if it is missing.\n- **Upgrading from the Python app 1.0.3/1.0.4** (which embedded Python): if the installer refuses it (error -30478 / \"Update error\"), uninstall RetroSync first, keep or reinstall Python for S60 1.4.5, then install this one.\n- Unchanged from 1.1.0: the native Nokia app `RetroSync-1.0.5.sis` (no Python needed), the Android server `RetroSync-Android-1.0.3.apk` and `retrosyncd.py`.\n",
+      "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.1.1",
       "assets": [
         {
           "name": "RetroSync-1.0.5.sis",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-1.0.5.sis",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/RetroSync-1.0.5.sis",
           "size": 110920,
-          "downloads": 4,
+          "downloads": 0,
           "sha256": "15db5767d67b1899cc61446a3c3e75e478049748052b6e757d08149a27529424"
         },
         {
           "name": "RetroSync-Android-1.0.3.apk",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-Android-1.0.3.apk",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/RetroSync-Android-1.0.3.apk",
           "size": 1199787,
-          "downloads": 1,
+          "downloads": 0,
           "sha256": "a2b377b2c78f922399cb9434f0e75a8e4c41ddc24c6336102bb73a9b2d409025"
         },
         {
-          "name": "RetroSync-Python-1.0.4.sis",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/RetroSync-Python-1.0.4.sis",
-          "size": 612380,
+          "name": "RetroSync-Python-1.0.5.sis",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/RetroSync-Python-1.0.5.sis",
+          "size": 26552,
           "downloads": 0,
-          "sha256": "1c36067cae390c0938fa048e377befd55acc14785d0efe8bb955041849b28658"
+          "sha256": "99adee15f8ec9c6ce0e7e148a5ae20e55a6fff2ba40583ec0c649ba1bd22843a"
         },
         {
           "name": "retrosyncd.py",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/retrosyncd.py",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/retrosyncd.py",
           "size": 33732,
           "downloads": 0,
           "sha256": "c14487554a7e2cbb8c49b60a60357f116314f483fd70b4de5dc00c2f542ac868"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.0/SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/SHA256SUMS.txt",
           "size": 353,
-          "downloads": 1,
-          "sha256": "80a791adbc5209dbea7fe87eb01d66a6bb477f9b1f4587685741f1d7d946a587"
+          "downloads": 0,
+          "sha256": "6b05a825767eaf9957ab121d95d800c9f619a78ae3ea4402d29fb32c99ed5a96"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v1.1.1",
+        "published": "2026-11-30T15:20:46Z",
+        "body": "RetroSync 1.1.1: the Python app no longer bundles Python for S60\n\n- `RetroSync-Python-1.0.5.sis` is now the app only. **Requirements: Python for S60 1.4.5 — install it first:** [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis) (details: https://manojanasuri16.github.io/RetroArchive/sdks/pys60-runtime/). The package declares a dependency on it, so the installer warns if it is missing.\n- **Upgrading from the Python app 1.0.3/1.0.4** (which embedded Python): if the installer refuses it (error -30478 / \"Update error\"), uninstall RetroSync first, keep or reinstall Python for S60 1.4.5, then install this one.\n- Unchanged from 1.1.0: the native Nokia app `RetroSync-1.0.5.sis` (no Python needed), the Android server `RetroSync-Android-1.0.3.apk` and `retrosyncd.py`.\n",
+        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.1.1"
+      },
       {
         "tag": "v1.1.0",
         "published": "2026-11-29T06:02:02Z",
@@ -437,7 +443,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-11-30T07:08:05.844Z",
+    "fetched": "2026-11-30T15:23:16.837Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -471,45 +477,63 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-11-30T07:08:06.436Z",
+    "fetched": "2026-11-30T15:23:17.476Z",
     "latest": {
-      "tag": "v0.5.9",
-      "name": "v0.5.9",
-      "published": "2026-11-30T04:32:45Z",
-      "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.4.4...v0.5.9",
-      "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.5.9",
+      "tag": "v0.6.3",
+      "name": "SymbioLink 0.6.3",
+      "published": "2026-11-30T15:22:38Z",
+      "body": "SymbioLink 0.6.3: SymbioLink.sis no longer bundles Python for S60.\n\n**Requirements: Python for S60 1.4.5 — install it first:** [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis) (details: https://manojanasuri16.github.io/RetroArchive/sdks/pys60-runtime/). The package declares a dependency on it, so the installer warns if it is missing.\n\n- SymbioLink.sis is now the app package only (same as SymbioLink-app.sis); its native parts (pyd, USB relay, daemon, rscfix) stay inside. The updater is still its own package.\n- `symdb install-app` reminds you to install Python first.\n- **Upgrading from 0.6.2 or older** (installed from the bundle with embedded Python): if the install or `symdb install` fails with -30478 / \"Update error\", uninstall SymbioLink once on the phone (keep Python for S60), then install the new SymbioLink.sis.\n\n**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.2...v0.6.3",
+      "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.3",
       "assets": [
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.5.9/SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.3/SHA256SUMS.txt",
           "size": 271,
-          "downloads": 1,
-          "sha256": "6a7d722cb3a374f592b3fd08916901a2cb5e2e2edb293b7633c9e0e08f035894"
+          "downloads": 0,
+          "sha256": "cc2dc7a98f8d5a1297e7182afba4fe02cbd8402fef6381d2356adc9a703b6127"
         },
         {
-          "name": "symbiolink-0.5.9-py3-none-any.whl",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.5.9/symbiolink-0.5.9-py3-none-any.whl",
-          "size": 740829,
-          "downloads": 2,
-          "sha256": "8f7804c21a033bb21b0d3146e55a778bb06731cf218b6721b3d677aeef6471f7"
+          "name": "symbiolink-0.6.3-py3-none-any.whl",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.3/symbiolink-0.6.3-py3-none-any.whl",
+          "size": 357279,
+          "downloads": 0,
+          "sha256": "f28e2a60a09dab4d142876662447176a4e8fbd9f8bb1465e1f81317c45e10cd0"
         },
         {
-          "name": "symbiolink-0.5.9.tar.gz",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.5.9/symbiolink-0.5.9.tar.gz",
-          "size": 773945,
-          "downloads": 2,
-          "sha256": "57b4203719e27facbdec281ce5225ffeb497425a88dfdd0dcf1f6e46e066903a"
+          "name": "symbiolink-0.6.3.tar.gz",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.3/symbiolink-0.6.3.tar.gz",
+          "size": 434052,
+          "downloads": 0,
+          "sha256": "d0a3e57ca1d80ee34b7e15e9cec9891356f650f4dbeaaea5906372f3b48df753"
         },
         {
           "name": "SymbioLink.sis",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.5.9/SymbioLink.sis",
-          "size": 640736,
-          "downloads": 3,
-          "sha256": "fdd8b3d39b09c9dda91aa129fdc0617c3f5ae8ffcf5b6d0ef819166b6957bc1b"
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.3/SymbioLink.sis",
+          "size": 135360,
+          "downloads": 0,
+          "sha256": "9df258699a14ccfb10cc1c95debd5822f99947f03886c8335d183febdc0a4e04"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v0.6.3",
+        "published": "2026-11-30T15:22:38Z",
+        "body": "SymbioLink 0.6.3: SymbioLink.sis no longer bundles Python for S60.\n\n**Requirements: Python for S60 1.4.5 — install it first:** [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis) (details: https://manojanasuri16.github.io/RetroArchive/sdks/pys60-runtime/). The package declares a dependency on it, so the installer warns if it is missing.\n\n- SymbioLink.sis is now the app package only (same as SymbioLink-app.sis); its native parts (pyd, USB relay, daemon, rscfix) stay inside. The updater is still its own package.\n- `symdb install-app` reminds you to install Python first.\n- **Upgrading from 0.6.2 or older** (installed from the bundle with embedded Python): if the install or `symdb install` fails with -30478 / \"Update error\", uninstall SymbioLink once on the phone (keep Python for S60), then install the new SymbioLink.sis.\n\n**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.2...v0.6.3",
+        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.3"
+      },
+      {
+        "tag": "v0.6.2.post1",
+        "published": "2026-11-30T09:35:55Z",
+        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.2...v0.6.2.post1",
+        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.2.post1"
+      },
+      {
+        "tag": "v0.6.2",
+        "published": "2026-11-30T09:21:33Z",
+        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.5.9...v0.6.2\n\n**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.5.9...v0.6.2",
+        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.2"
+      },
       {
         "tag": "v0.5.9",
         "published": "2026-11-30T04:32:45Z",

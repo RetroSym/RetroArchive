@@ -11,10 +11,11 @@ authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: manojanasuri16/SymbioLink
 homepage: https://pypi.org/project/symbiolink/
-version: 0.5.9
+version: 0.6.3
 released: 2026-11-30
 added: 2026-11-29
 featured: true
+requires: [pys60-runtime]
 icon: symbiolink/icon.png
 screenshots:
   - symbiolink/1.png
@@ -33,8 +34,8 @@ tested:
     status: works
     notes: 'Wi-Fi and USB cable: connect, device info, file transfer, live mirror and keys through symcast.'
 installNotes:
+  - '**Requires Python for S60 1.4.5: install it first** ([Python for S60 1.4.5](/sdks/pys60-runtime/), direct download [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis)). It is no longer bundled. If an update over an older bundled install is refused (error -30478 / Update error), uninstall the app first, then install the new package.'
   - '**Needs a developer-unlocked phone:** the package asks for system capabilities (`SwEvent` for keys, `TrustedUI` for silent installs, `PowerMgmt`, `CommDD` for the USB cable) that a stock phone refuses. Apply **Open4All** with RomPatcher+ (set it to apply at every start) before installing; see the [unlock guide](/guides/unlock-n79/). If Open4All is off when you install, you get "Access not granted".'
-  - 'Python for S60 1.4.5 is **included** in SymbioLink.sis; no separate install is needed.'
   - 'On the PC (Linux, Python 3.9+): `pipx install symbiolink`. This gives you `symdb` and `symcast` and carries the phone installer: `symdb sis-path` prints where `SymbioLink.sis` is.'
   - 'Install **SymbioLink.sis** to **phone memory (C:)**, on the same drive as Python for S60 (start at boot also needs C:). After that, `symdb install SymbioLink.sis` updates it from the PC with no taps on the phone.'
   - 'For the USB cable (Linux, once): `symdb setup-udev --install`, then set the phone''s connection mode to **PC Suite**.'
@@ -53,7 +54,7 @@ description: |
   - **`symdb`**, an adb-style command line: `connect`, `push`, `pull`, `shell ls/mkdir/rm/info/battery`, `screencap`, `input key/text`, silent `install` and `uninstall`, `shell pm list`, `shell am start`, `shell ps`, `shell kill`, `logcat`, `wait-for-device`, `bootstart`, `wifi`, `setup-udev`.
   - **`symcast`**, a live screen mirror (PyQt5) with full keypad control: your keyboard is mapped to the phone keys, there is a clickable keypad, text typing, screenshots and recording.
 
-  Since 0.5 it is built for hands-off use, including by scripts and AI agents: one installer with Python for S60 included, silent installs, self-update from the PC, start at boot, a remembered Wi-Fi network and an optional port setting in the app.
+  Since 0.5 it is built for hands-off use, including by scripts and AI agents: one small installer (Python for S60 1.4.5 installed separately), silent installs, self-update from the PC, start at boot, a remembered Wi-Fi network and an optional port setting in the app.
 
   It works over **Wi-Fi** (TCP 47020, with UDP discovery) or the **USB cable** in PC Suite mode (Linux, with a udev rule). Install the PC side with `pipx install symbiolink` ([PyPI](https://pypi.org/project/symbiolink/)).
 
