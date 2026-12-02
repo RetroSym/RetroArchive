@@ -1,0 +1,24 @@
+name: Bounce (N-Gage)
+tagline: "The N-Gage 2.0 version of Bounce"
+summary: 'Bounce for the N-Gage platform, as an .n-gage install file. Needs N-Gage for Symbian 9.3 installed first, and rights belong to the original owners.'
+kind: game
+source: community
+platform: symbian
+runtime: native
+category: game-action
+author: Unknown
+license: Commercial (no longer sold)
+added: 2026-12-02
+requires: []
+files:
+  - name: Bounce.n-gage
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/bounce-ngage-2.0/Bounce.n-gage
+    kind: sis
+    size: 5957727
+    sha256: b18c5b6789cfd0b3e92a8e26617228ef302bcea97f997d22411fb9ab46609aa1
+installNotes:
+  - 'Install [N-Gage for Symbian 9.3](/apps/ngage-symbian-9-3/) first, then open Bounce.n-gage from the file manager.'
+knownIssues:
+  - 'Rights notice: see [About](/about/).'
+description: |
+  **Bounce** as an N-Gage 2.0 install file (`.n-gage`, a wrapper holding the game package). Requires the N-Gage platform.

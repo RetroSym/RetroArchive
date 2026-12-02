@@ -1,0 +1,36 @@
+name: N-Gage for Symbian 9.3
+tagline: "Working N-Gage 1.40 set for S60 3rd Edition phones"
+summary: 'The N-Gage 1.40 platform with its patch, FP2 games fix and icon, for S60 3rd Edition phones. The N-Gage online services are shut down, so it is for playing installed games only.'
+kind: app
+source: community
+platform: symbian
+runtime: native
+category: system
+author: Nokia
+license: Freeware
+added: 2026-12-02
+files:
+  - name: NGage-1.40.sis
+    url: https://github.com/manojanasuri16/RetroArchive-files/releases/download/ngage-symbian-9.3-1.40/NGage-1.40.sis
+    kind: sis
+    size: 11083484
+    sha256: 92e671cd40f15e2ed1b6c1b8803f2ac1f089aa19d8e98e285474e06c75284354
+  - name: NGage-1.40-Patch-UnPatch.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-files/releases/download/ngage-symbian-9.3-1.40/NGage-1.40-Patch-UnPatch.sisx
+    kind: sisx
+    size: 282404
+    sha256: 523667ee73474d828afaacabd929adce4c78a5b767ea8e755e88b0350fe85ab9
+  - name: NGage-icon.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-files/releases/download/ngage-symbian-9.3-1.40/NGage-icon.sisx
+    kind: sisx
+    size: 126504
+    sha256: 1c0613c4d44a46e25b3fdaa7726267d18692b0485471adeea657064066fc17e2
+installNotes:
+  - 'Install in order: 1) NGage-1.40.sis, 2) NGage-1.40-Patch-UnPatch.sisx, 3) NGage-icon.sisx.'
+  - 'FP2 phones such as the N79 also need the games fix: NGage-FP2-Games-Fix.zip is on the release page.'
+description: |
+  A working **N-Gage 1.40** set for Symbian 9.3 (S60 3rd Edition) phones, as supplied in one package: the platform installer, the patch and unpatch tool, a games fix for FP2 phones, and an icon.
+
+  The N-Gage online services are shut down, so the store and online features will not work. Games installed as `.n-gage` files can be played.
+
+  Source package: [release page](https://github.com/manojanasuri16/RetroArchive-files/releases/tag/ngage-symbian-9.3-1.40).
