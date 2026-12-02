@@ -1,44 +1,43 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-02T02:51:34.307Z",
+    "fetched": "2026-12-02T06:19:55.059Z",
     "latest": {
-      "tag": "v1.2.2",
-      "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
-      "published": "2026-11-28T10:31:44Z",
-      "body": "RetroSend now runs on S60 3rd Edition FP1 phones — the **Nokia N82**, N95 and the other FP1 models — as well as FP2 phones like the N79.\n\n- FP1 firmware does not always give Python apps a tab bar. When `set_tabs` is not available, **Send** and **Receive** move to the top of the Options menu and the title shows the current screen, so both screens stay reachable.\n- The log and Help now show the phone's S60 version, which makes FP1 reports easier to diagnose.\n\n**Files**\n\n- `RetroSend-1.2.2-S60v3.sis`: the app. Install **Python for S60** first, then this; install new versions over the old one.\n- `PythonForS60_1_4_5_3rdEd.sis`: Nokia's Python for S60 1.4.5 runtime, unchanged.\n- `retrosend-1.2.2.py`: the same app as a single script, for the Python Script Shell.\n- `SHA256SUMS.txt`\n\n**Install**\n\n1. Menu → Applications → App. mgr. → Options → Settings: *Software installation* **All**, *Online certificate check* **Off**.\n2. Install `PythonForS60_1_4_5_3rdEd.sis` first (if it says \"Certificate expired\", set the phone's date to 2009, install, then set it back).\n3. Install `RetroSend-1.2.2-S60v3.sis` and accept the one \"untrusted supplier\" warning.\n",
-      "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.2.2",
+      "tag": "v1.2.4",
+      "name": "RetroSend 1.2.4: clear errors when a PC blocks the phone",
+      "published": "2026-12-02T06:19:46Z",
+      "body": "Sending to a PC that blocks the phone now fails with a clear message instead of hanging.\n\n- Connections that get no answer time out after 12 seconds and say a firewall on that device may be blocking port 53317.\n- The \"Couldn't reach\" message now lists what to check on the PC: LocalSend open, Encryption off (restart LocalSend after changing it), firewall allowing port 53317.\n- New **Options → Can't send to a PC?** help screen with the Linux and Windows firewall steps.\n\n**Files**\n\n- `RetroSend-1.2.4-S60v3.sis`: the app. Requires **Python for S60 1.4.5** (install it first, from RetroArchive). Install over the old version; if the phone refuses (-30478), uninstall RetroSend first.\n- `retrosend-1.2.4.py`: the same app as a single script, for the Python Script Shell.\n- `SHA256SUMS.txt`\n",
+      "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.2.4",
       "assets": [
         {
-          "name": "PythonForS60_1_4_5_3rdEd.sis",
-          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.2/PythonForS60_1_4_5_3rdEd.sis",
-          "size": 587124,
-          "downloads": 2,
-          "sha256": "db991e343b120c1bc64ae445126efdeba5479bd2244672181a318776b2840856"
+          "name": "RetroSend-1.2.4-S60v3.sis",
+          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.4/RetroSend-1.2.4-S60v3.sis",
+          "size": 52688,
+          "downloads": 0,
+          "sha256": "3ee9fd6f5afd2d040106d6a6bacb77924aeb098c3e6bc3113c07c2778a4b2a8a"
         },
         {
-          "name": "RetroSend-1.2.2-S60v3.sis",
-          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.2/RetroSend-1.2.2-S60v3.sis",
-          "size": 52372,
-          "downloads": 12,
-          "sha256": "37eb173608f1c95b93dd230493658c9b6097c658ed4b53e3a73236e5cfb7b07e"
-        },
-        {
-          "name": "retrosend-1.2.2.py",
-          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.2/retrosend-1.2.2.py",
-          "size": 159149,
-          "downloads": 3,
-          "sha256": "1b4f24fa64d8d9f59160b688a73230b74aa54246ce8d2a9bca2022eb65e85b72"
+          "name": "retrosend-1.2.4.py",
+          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.4/retrosend-1.2.4.py",
+          "size": 160109,
+          "downloads": 0,
+          "sha256": "45d6e3d84a03553433de0981a0c47accd00800d679b08ac411ca9eec8e338392"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.2/SHA256SUMS.txt",
-          "size": 272,
-          "downloads": 2,
-          "sha256": "7085a1a620a461cf859602f5b8ab916a5b506ab58139b870b6863ded7ab69c38"
+          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.4/SHA256SUMS.txt",
+          "size": 177,
+          "downloads": 0,
+          "sha256": "a780b51d4cfe2331c8190508d76d64ccecdfdeb7d32557a9fd5fc7f4008a1cca"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v1.2.4",
+        "published": "2026-12-02T06:19:46Z",
+        "body": "Sending to a PC that blocks the phone now fails with a clear message instead of hanging.\n\n- Connections that get no answer time out after 12 seconds and say a firewall on that device may be blocking port 53317.\n- The \"Couldn't reach\" message now lists what to check on the PC: LocalSend open, Encryption off (restart LocalSend after changing it), firewall allowing port 53317.\n- New **Options → Can't send to a PC?** help screen with the Linux and Windows firewall steps.\n\n**Files**\n\n- `RetroSend-1.2.4-S60v3.sis`: the app. Requires **Python for S60 1.4.5** (install it first, from RetroArchive). Install over the old version; if the phone refuses (-30478), uninstall RetroSend first.\n- `retrosend-1.2.4.py`: the same app as a single script, for the Python Script Shell.\n- `SHA256SUMS.txt`\n",
+        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.2.4"
+      },
       {
         "tag": "v1.2.2",
         "published": "2026-11-28T10:31:44Z",
@@ -90,7 +89,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-02T02:51:37.108Z",
+    "fetched": "2026-12-02T06:19:58.369Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -138,7 +137,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-02T02:51:35.475Z",
+    "fetched": "2026-12-02T06:19:56.635Z",
     "latest": {
       "tag": "v0.19.4",
       "name": "RetroTele 0.19.4",
@@ -226,7 +225,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-02T02:51:35.870Z",
+    "fetched": "2026-12-02T06:19:57.081Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -278,7 +277,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-02T02:51:34.726Z",
+    "fetched": "2026-12-02T06:19:55.453Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -318,7 +317,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-02T02:51:36.271Z",
+    "fetched": "2026-12-02T06:19:57.484Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -364,7 +363,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-02T02:51:35.110Z",
+    "fetched": "2026-12-02T06:19:55.900Z",
     "latest": {
       "tag": "v1.1.1",
       "name": "RetroSync 1.1.1",
@@ -443,7 +442,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-02T02:51:33.866Z",
+    "fetched": "2026-12-02T06:19:54.614Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -477,7 +476,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-02T02:51:36.719Z",
+    "fetched": "2026-12-02T06:19:57.958Z",
     "latest": {
       "tag": "v0.6.3",
       "name": "SymbioLink 0.6.3",

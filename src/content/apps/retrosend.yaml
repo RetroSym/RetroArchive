@@ -33,6 +33,7 @@ knownIssues:
   - 'Runs on all of S60 3rd Edition (FP1 and FP2): the package depends on S60 3rd Edition as a whole, so it installs on the N82 as well as the N79. Tested on an N79 only. A few FP1 firmwares give Python no tab bar; see the README for the workaround.'
   - 'Releases 1.0.0 to 1.1.1 offered a combined package with Python for S60 included. Replacing it could remove Python, and then no Python app opens. Remove RetroSend and Python in App. mgr., then install Python and RetroSend again.'
   - 'The other device must have LocalSend **encryption off**. Require PIN must also be off.'
+  - 'Phone finds your PC but sending to it fails or times out: restart LocalSend after turning encryption off (it only applies at start) and allow port 53317 in the PC firewall (Linux: `sudo ufw allow from 192.168.1.0/24 to any port 53317`, using your own Wi-Fi range; Windows: allow LocalSend on Private networks). RetroSend explains this under Options > Can''t send to a PC?.'
   - 'Finding a new LocalSend device takes about 12 seconds. If it is not found, use Scan again or Enter IP address.'
   - 'Browser sharing lets anyone on the same Wi-Fi open the page while it is on. Turn it off when you are done.'
   - 'Closing: use Options > Exit. On S60 the red key only hides the app.'
