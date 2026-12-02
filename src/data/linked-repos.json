@@ -285,6 +285,7 @@
     "kind": "vault",
     "linksTo": [],
     "linkedFrom": [
+      "RetroArchive:src/content/apps/bounce-ngage.yaml",
       "RetroArchive:src/content/apps/assassins-creed.yaml",
       "RetroArchive:src/content/apps/coreplayer.yaml",
       "RetroArchive:src/content/apps/diamond-rush.yaml",

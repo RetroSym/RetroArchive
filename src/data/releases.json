@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-02T02:49:39.321Z",
+    "fetched": "2026-12-02T02:51:34.307Z",
     "latest": {
       "tag": "v1.2.2",
       "name": "RetroSend 1.2.2 — S60 3rd Edition FP1 (Nokia N82)",
@@ -90,7 +90,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-02T02:49:42.246Z",
+    "fetched": "2026-12-02T02:51:37.108Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -138,7 +138,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-02T02:49:40.604Z",
+    "fetched": "2026-12-02T02:51:35.475Z",
     "latest": {
       "tag": "v0.19.4",
       "name": "RetroTele 0.19.4",
@@ -226,7 +226,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-02T02:49:41.033Z",
+    "fetched": "2026-12-02T02:51:35.870Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -278,7 +278,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-02T02:49:39.754Z",
+    "fetched": "2026-12-02T02:51:34.726Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -318,7 +318,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-02T02:49:41.440Z",
+    "fetched": "2026-12-02T02:51:36.271Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -364,7 +364,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-02T02:49:40.193Z",
+    "fetched": "2026-12-02T02:51:35.110Z",
     "latest": {
       "tag": "v1.1.1",
       "name": "RetroSync 1.1.1",
@@ -443,7 +443,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-02T02:49:38.903Z",
+    "fetched": "2026-12-02T02:51:33.866Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -477,7 +477,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-02T02:49:41.872Z",
+    "fetched": "2026-12-02T02:51:36.719Z",
     "latest": {
       "tag": "v0.6.3",
       "name": "SymbioLink 0.6.3",
