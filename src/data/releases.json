@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-02T06:31:35.912Z",
+    "fetched": "2026-12-02T06:39:45.300Z",
     "latest": {
       "tag": "v1.2.4",
       "name": "RetroSend 1.2.4: clear errors when a PC blocks the phone",
@@ -12,21 +12,21 @@
           "name": "RetroSend-1.2.4-S60v3.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.4/RetroSend-1.2.4-S60v3.sis",
           "size": 52688,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "3ee9fd6f5afd2d040106d6a6bacb77924aeb098c3e6bc3113c07c2778a4b2a8a"
         },
         {
           "name": "retrosend-1.2.4.py",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.4/retrosend-1.2.4.py",
           "size": 160109,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "45d6e3d84a03553433de0981a0c47accd00800d679b08ac411ca9eec8e338392"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.4/SHA256SUMS.txt",
           "size": 177,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "a780b51d4cfe2331c8190508d76d64ccecdfdeb7d32557a9fd5fc7f4008a1cca"
         }
       ]
@@ -89,7 +89,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-02T06:31:39.205Z",
+    "fetched": "2026-12-02T06:39:48.303Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -137,7 +137,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-02T06:31:37.455Z",
+    "fetched": "2026-12-02T06:39:46.624Z",
     "latest": {
       "tag": "v0.19.4",
       "name": "RetroTele 0.19.4",
@@ -225,7 +225,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-02T06:31:37.868Z",
+    "fetched": "2026-12-02T06:39:46.987Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -277,7 +277,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-02T06:31:36.285Z",
+    "fetched": "2026-12-02T06:39:45.696Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -317,7 +317,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-02T06:31:38.257Z",
+    "fetched": "2026-12-02T06:39:47.379Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -363,7 +363,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-02T06:31:36.709Z",
+    "fetched": "2026-12-02T06:39:46.213Z",
     "latest": {
       "tag": "v1.1.1",
       "name": "RetroSync 1.1.1",
@@ -442,7 +442,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-02T06:31:35.396Z",
+    "fetched": "2026-12-02T06:39:44.850Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -476,38 +476,38 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-02T06:31:38.779Z",
+    "fetched": "2026-12-02T06:39:47.863Z",
     "latest": {
-      "tag": "v0.6.4",
-      "name": "v0.6.4",
-      "published": "2026-12-02T06:29:37Z",
-      "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.3...v0.6.4",
-      "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.4",
+      "tag": "v0.6.5",
+      "name": "v0.6.5",
+      "published": "2026-12-02T06:39:25Z",
+      "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.4...v0.6.5",
+      "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.5",
       "assets": [
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.4/SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.5/SHA256SUMS.txt",
           "size": 271,
           "downloads": 0,
-          "sha256": "eb253944dee86b55240ff82e6683fc9b874744ef635ac365b98e56b3c0b7e958"
+          "sha256": "420c9abee0342fb6536a3fa4f4eb94a417b181c70c259931b3f0a23ba0ad5cb6"
         },
         {
-          "name": "symbiolink-0.6.4-py3-none-any.whl",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.4/symbiolink-0.6.4-py3-none-any.whl",
-          "size": 358240,
+          "name": "symbiolink-0.6.5-py3-none-any.whl",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.5/symbiolink-0.6.5-py3-none-any.whl",
+          "size": 358629,
           "downloads": 0,
-          "sha256": "cb5a6e3f11d9998ce8e26135a389122a46f0681f3d16d24559f379d4b91caad2"
+          "sha256": "12b015924485880c2f2c954c055cf3d19e9b4d7809d959cba678d64a2419c01d"
         },
         {
-          "name": "symbiolink-0.6.4.tar.gz",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.4/symbiolink-0.6.4.tar.gz",
-          "size": 435836,
+          "name": "symbiolink-0.6.5.tar.gz",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.5/symbiolink-0.6.5.tar.gz",
+          "size": 436490,
           "downloads": 0,
-          "sha256": "93575eb1e441edf61f776028bf19e588eecc2a4b15cda62627606e37dcf7194d"
+          "sha256": "40eeea6bcdc63dc18616dd2d20be825fc1c352b7a17baef9aa8938b0856b8579"
         },
         {
           "name": "SymbioLink.sis",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.4/SymbioLink.sis",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.5/SymbioLink.sis",
           "size": 135360,
           "downloads": 0,
           "sha256": "9df258699a14ccfb10cc1c95debd5822f99947f03886c8335d183febdc0a4e04"
@@ -515,6 +515,12 @@
       ]
     },
     "history": [
+      {
+        "tag": "v0.6.5",
+        "published": "2026-12-02T06:39:25Z",
+        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.4...v0.6.5",
+        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.5"
+      },
       {
         "tag": "v0.6.4",
         "published": "2026-12-02T06:29:37Z",
