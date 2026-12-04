@@ -36,6 +36,8 @@ const apps = defineCollection({
     released: z.coerce.date().optional(),
     added: z.coerce.date(),
     featured: z.boolean().default(false),
+    // hidden apps are kept in the repo but not listed or built as pages
+    hidden: z.boolean().default(false),
     icon: z.string().optional(),
     screenshots: z.array(z.string()).default([]),
     files: z.array(file).default([]),
@@ -69,6 +71,8 @@ const sdks = defineCollection({
     released: z.coerce.date().optional(),
     added: z.coerce.date(),
     featured: z.boolean().default(false),
+    // hidden apps are kept in the repo but not listed or built as pages
+    hidden: z.boolean().default(false),
     icon: z.string().optional(),
     files: z.array(file).default([]),
     links: z.array(z.object({ label: z.string(), url: z.string() })).default([]),

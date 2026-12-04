@@ -2,6 +2,7 @@ name: RetroWA
 tagline: "WhatsApp client for S60 3rd Edition phones, through your own relay"
 summary: 'WhatsApp for S60 3rd Edition phones. Needs your own relay on a PC or server, and WhatsApp can ban unofficial clients.'
 kind: app
+hidden: true
 source: mine
 platform: symbian
 runtime: pys60

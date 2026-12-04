@@ -63,7 +63,7 @@ function merge(type: 'app' | 'sdk', e: CollectionEntry<'apps'> | CollectionEntry
 
 export async function getApps(): Promise<Item[]> {
   const all = await getCollection('apps');
-  return all.map((e) => merge('app', e)).sort((a, b) => a.data.name.localeCompare(b.data.name));
+  return all.filter((e) => !e.data.hidden).map((e) => merge('app', e)).sort((a, b) => a.data.name.localeCompare(b.data.name));
 }
 export async function getSdks(): Promise<Item[]> {
   const all = await getCollection('sdks');
