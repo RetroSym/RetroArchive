@@ -104,6 +104,8 @@ const devices = defineCollection({
     released: z.coerce.string().optional(),
     image: z.string().optional(),
     imageCaption: z.string().optional(),
+    image2: z.string().optional(),
+    image2Caption: z.string().optional(),
     spin: z.string().optional(),
     spinCredit: z.string().optional(),
     headline: z.array(z.object({ label: z.string(), value: z.string() })).optional(),

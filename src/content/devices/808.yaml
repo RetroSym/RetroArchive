@@ -6,6 +6,8 @@ java: Java ME (MIDP)
 released: 2012
 image: devices/808.webp
 imageCaption: 'The Nokia 808 PureView in black, front and back. Image from <a href="https://www.gsmarena.com/nokia_808_pureview-pictures-4577.php" rel="noopener">GSMArena</a>.'
+image2: devices/808-white-back.webp
+image2Caption: 'The Nokia 808 PureView in white, back. Photo by <a href="https://commons.wikimedia.org/wiki/File:FJM88NL002.JPG" rel="noopener">FJM88NL</a> on Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener">CC BY-SA 3.0</a>, resized.'
 spin: devices/808-360
 spinCredit: 'Real 360° photos of the Nokia 808 PureView by <a href="https://www.gsmarena.com/nokia_808_pureview-3d-spin-4577.php" rel="noopener">GSMArena</a>. Their spin unit is the black 808; the one I use is white.'
 headline:
