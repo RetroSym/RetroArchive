@@ -1,6 +1,6 @@
 name: SymbioLink
 tagline: 'adb and scrcpy for Symbian: files, screenshots, live mirror and keypad from your PC'
-summary: 'Control and mirror your Symbian phone from a Linux PC, like adb and scrcpy for Android: files, screen mirror, keypad, silent installs, apps and logs over Wi-Fi or USB. Needs a developer-unlocked phone (Open4All).'
+summary: 'Control and mirror your Symbian phone from a Linux PC, like adb and scrcpy for Android: files, screen mirror, keypad, silent installs, apps and logs over Wi-Fi or USB. Needs a developer-unlocked phone (Open4All). Nokia 808 support is untested.'
 kind: app
 source: mine
 platform: symbian
@@ -11,8 +11,8 @@ authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: manojanasuri16/SymbioLink
 homepage: https://pypi.org/project/symbiolink/
-version: 0.6.5
-released: 2026-11-30
+version: 0.7.2
+released: 2026-12-09
 added: 2026-11-29
 featured: true
 requires: [pys60-runtime]
@@ -41,6 +41,7 @@ installNotes:
   - 'For the USB cable (Linux, once): `symdb setup-udev --install`, then set the phone''s connection mode to **PC Suite**.'
   - 'Open SymbioLink on the phone. It asks once which Wi-Fi network to use and remembers it (Options, Wi-Fi network to change it). Then on the PC: `symcast --usb` or `symcast <phone IP>`, and `symdb connect <phone IP>` for the command line.'
 knownIssues:
+  - '**Nokia 808 PureView (Symbian Belle) support since 0.7.0 is experimental and untested on hardware:** any screen size and rotation, finger touch in symcast (click = tap, drag = swipe, hold = long press), an 808 key profile, rotation-aware capture, a tabbed phone UI and a PyS60 2.0 build (`SymbioLink-pys60-2.0.sis`, shipped inside the PyPI package; needs the PyS60 2.0 runtime). The PyS60 2.0 build is untested too.'
   - 'Mirroring is capped at about 10 fps by the phone''s JPEG encoding.'
   - 'The keypad autolock blocks injected keys until the phone is unlocked (LSK then `*`).'
   - 'In the Offline profile the phone itself asks whether to allow Wi-Fi each time SymbioLink starts; use another profile to avoid it.'
@@ -60,7 +61,7 @@ description: |
 
   Measured on real phones: mirror about 8-10 fps, file transfer about 130 KB/s up and 250-300 KB/s down, about 55 ms per request.
 
-  Tested on a Nokia N79 and a Nokia N82, over Wi-Fi and USB.
+  Tested on a Nokia N79 and a Nokia N82, over Wi-Fi and USB. Since 0.7.0 there is experimental support for the touch-screen **Nokia 808 PureView** (finger input, any screen size, a PyS60 2.0 build); it is **untested on hardware**. The PC package on PyPI is 0.7.2 and the phone installer `SymbioLink.sis` in the same release is built with it.
 
   **Screenshots:** these are the `symcast` window on the PC, mirroring a real phone: the home screen over USB with the keypad, the menu over Wi-Fi, the key help overlay, and Messaging.
 

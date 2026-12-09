@@ -60,7 +60,7 @@ const nGames = apps.filter((a) => a.data.kind === 'game').length;
 
     <section class="sec" aria-label="Supported phones">
       <div class="sec-head"><h2>Phones it runs on</h2></div>
-      <div class="cards3 two">
+      <div class="cards3">
         <article class="scard tan">
           <div class="count">S60 3rd Edition FP2 · Symbian 9.3</div>
           <h2>Nokia N79</h2>
@@ -72,6 +72,12 @@ const nGames = apps.filter((a) => a.data.kind === 'game').length;
           <h2>Nokia N82</h2>
           <p>The older edition. Same screen, xenon flash. My apps install here too; the LED torch needs FP2.</p>
           <a class="btn btn-outline btn-outline-w" href={url('/devices/n82/')}>Specs and notes</a>
+        </article>
+        <article class="scard tan">
+          <div class="count">Symbian Belle · touch, no keypad</div>
+          <h2>Nokia 808 PureView</h2>
+          <p>41 MP camera, 360×640 AMOLED. Four of my apps have a touch build for it; all untested on a real 808 so far.</p>
+          <a class="btn btn-outline" href={url('/devices/808/')}>Specs and notes</a>
         </article>
       </div>
       <p class="phones-note">Anything built for S60 3rd Edition (N95, E71, 6120 and others) should install the same way.</p>

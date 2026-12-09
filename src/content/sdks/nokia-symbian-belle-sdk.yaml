@@ -1,0 +1,20 @@
+name: Nokia Symbian Belle SDK v1.0
+tagline: Nokia's SDK for Symbian Belle (the Nokia 808 PureView and other Belle phones), link only
+kind: sdk
+hostOs: [windows]
+author: Nokia
+license: Nokia SDK licence (proprietary)
+version: 1.0
+homepage: https://archive.org/details/nokia_sdks_n_dev_tools
+links:
+  - label: Download from archive.org (nokia_symbian_belle_v1.0.zip, about 810 MB)
+    url: https://archive.org/download/nokia_sdks_n_dev_tools/nokia_symbian_belle_v1.0.zip
+  - label: Collection on archive.org
+    url: https://archive.org/details/nokia_sdks_n_dev_tools
+added: 2026-12-09
+featured: false
+rehostable: false
+description: |
+  The **Nokia Symbian Belle SDK v1.0** is the SDK for Symbian Belle, the OS of the [Nokia 808 PureView](/devices/808/). Belle is based on Symbian^3, so it is a different target from the S60 3rd Edition SDKs on this site.
+
+  This entry is a pointer only: the file is not hosted on RetroArchive. It is not tested here; the 808 apps in this archive are built with the S60 3rd Edition toolchain and the Python for S60 2.0 runtime, not with this SDK.

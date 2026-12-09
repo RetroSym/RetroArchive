@@ -45,7 +45,7 @@ function merge(type: 'app' | 'sdk', e: CollectionEntry<'apps'> | CollectionEntry
   if (!d.files?.length) {
     const key = String(d.name).toLowerCase().replace(/[^a-z0-9]/g, '');
     const norm = (n: string) => n.toLowerCase().replace(/\.[^.]+$/, '').replace(/[^a-z0-9]/g, '');
-    const score = (f: FileItem) => (norm(f.name) === key ? 0 : norm(f.name).includes(key) ? 5 : 20) + (order[f.kind] ?? 9);
+    const score = (f: FileItem) => (norm(f.name) === key ? 0 : norm(f.name).includes(key) ? 5 : 20) + (order[f.kind] ?? 9) + (/pys60-?2\.?0/i.test(f.name) ? 10 : 0); // the PyS60 2.0 (touch) build must not be the default download
     files.sort((a, b) => score(a) - score(b));
   }
   const downloads = latest ? latest.assets.reduce((s, a) => s + (a.downloads || 0), 0) : 0;

@@ -1,6 +1,6 @@
 name: RetroSend
 tagline: LocalSend for old Nokia phones
-summary: 'Send and receive files, photos, folders and text between your phone and LocalSend on Android, iPhone or PC over Wi-Fi. No cable or pairing. Runs on S60 3rd Edition FP1 and FP2.'
+summary: 'Send and receive files, photos, folders and text between your phone and LocalSend on Android, iPhone or PC over Wi-Fi. No cable or pairing. Runs on S60 3rd Edition FP1 and FP2; Nokia 808 touch build is untested.'
 kind: app
 source: mine
 platform: symbian
@@ -9,8 +9,8 @@ category: network
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: manojanasuri16/RetroSend
-version: 1.2.1
-released: 2026-11-22
+version: 1.4.1
+released: 2026-12-09
 added: 2026-11-22
 featured: true
 icon: retrosend/icon.png
@@ -25,12 +25,14 @@ installNotes:
   - '**Works on stock phones:** no hacked phone needed (only user-grantable capabilities, self-signed). Set *Software installation* to **All** in App. mgr. settings. Only the memory-card-different-from-Python option needs an unlocked phone ([Easy Hack Kit](/sdks/easyhackkit/) (EasyHackKit 2.0, which installs RomPatcher+) with **Open4All rp+** applied; without it: "Update error" or "requested application access not granted"). Otherwise install on the same drive as Python.'
   - 'Install **PythonForS60_1_4_5_3rdEd.sis** first (once). See the [Python for S60 guide](/guides/install-pys60/).'
   - 'In App. mgr. > Options > Settings set *Software installation* to **All** and *Online certificate check* to **Off**.'
-  - 'Install **RetroSend-1.2.1-S60v3.sis**. You will see one "untrusted supplier" warning because the app is self-signed. Accept it.'
+  - 'Install **RetroSend-1.4.1.sis**. You will see one "untrusted supplier" warning because the app is self-signed. Accept it.'
   - 'Choose phone memory or the memory card. On an unlocked phone either works wherever Python is installed. On a phone that is not unlocked, install RetroSend on the same drive as Python. See [memory card installs](/guides/memory-card-installs/).'
   - 'If "Certificate expired" appears while installing Python, set the phone date to 2009, install, then set the date back.'
+  - '**Nokia 808 PureView (untested):** touch needs the Python for S60 2.0 build, **RetroSend-1.4.1-pys60-2.0.sis**, which needs the PyS60 2.0 runtime and PIPS/Open C installed instead of 1.4.5 (see the [RetroSend README](https://github.com/manojanasuri16/RetroSend#readme)). Install only one of the two app files.'
   - 'On the other device, open LocalSend, go to Settings, and turn **Encryption off**. Keep LocalSend open on the same Wi-Fi.'
 knownIssues:
-  - 'Runs on all of S60 3rd Edition (FP1 and FP2): the package depends on S60 3rd Edition as a whole, so it installs on the N82 as well as the N79. Tested on an N79 only. A few FP1 firmwares give Python no tab bar; see the README for the workaround.'
+  - 'Runs on all of S60 3rd Edition (FP1 and FP2): the package depends on S60 3rd Edition as a whole, so it installs on the N82 as well as the N79. Tested on an N79 only. The N82 is supported but not re-tested each release. A few FP1 firmwares give Python no tab bar; see the README for the workaround.'
+  - '**Not tested on a Nokia 808 or with the PyS60 2.0 build.** Both are built from the code and the PyS60 sources only. Memory card F: is offered as a folder on the 808.'
   - 'Releases 1.0.0 to 1.1.1 offered a combined package with Python for S60 included. Replacing it could remove Python, and then no Python app opens. Remove RetroSend and Python in App. mgr., then install Python and RetroSend again.'
   - 'The other device must have LocalSend **encryption off**. Require PIN must also be off.'
   - 'Phone finds your PC but sending to it fails or times out: restart LocalSend after turning encryption off (it only applies at start) and allow port 53317 in the PC firewall (Linux: `sudo ufw allow from 192.168.1.0/24 to any port 53317`, using your own Wi-Fi range; Windows: allow LocalSend on Private networks). RetroSend explains this under Options > Can''t send to a PC?.'
@@ -55,6 +57,7 @@ description: |
   - **Send contacts** as a `.vcf` file.
   - **Browser sharing**: any phone or PC on the Wi-Fi can open `http://<phone-ip>:53317/` in a normal browser to download shared files or upload files and text to the phone.
   - **Previews** in the file picker: camera thumbnails for photos, album art and tags for music, length and size for videos.
+  - **Touch home screen (1.4.1):** a device hub with this phone in the middle and nearby LocalSend devices around it; tap a device, then Photos, Videos, Music, Files, Contacts or Message. Incoming files get a full-screen Accept / Decline. Layout scales to 240x320 and 360x640. Touch works only in the **Python for S60 2.0 build**; the normal build keeps keys and the Options menu. **Nokia 808 and the 2.0 build are untested on hardware.**
   - **Receive** one or many files with an Accept/Decline prompt (or auto-accept). Photos, music and videos go to the phone's Gallery and Music folders. Other files go to `RetroSend\`.
   - **Open received files** in the phone's own viewer or player.
   - **Cancel** a transfer at any time from Options.

@@ -1,37 +1,36 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-02T06:39:45.300Z",
+    "fetched": "2026-12-09T10:29:09.013Z",
     "latest": {
-      "tag": "v1.2.4",
-      "name": "RetroSend 1.2.4: clear errors when a PC blocks the phone",
-      "published": "2026-12-02T06:19:46Z",
-      "body": "Sending to a PC that blocks the phone now fails with a clear message instead of hanging.\n\n- Connections that get no answer time out after 12 seconds and say a firewall on that device may be blocking port 53317.\n- The \"Couldn't reach\" message now lists what to check on the PC: LocalSend open, Encryption off (restart LocalSend after changing it), firewall allowing port 53317.\n- New **Options → Can't send to a PC?** help screen with the Linux and Windows firewall steps.\n\n**Files**\n\n- `RetroSend-1.2.4-S60v3.sis`: the app. Requires **Python for S60 1.4.5** (install it first, from RetroArchive). Install over the old version; if the phone refuses (-30478), uninstall RetroSend first.\n- `retrosend-1.2.4.py`: the same app as a single script, for the Python Script Shell.\n- `SHA256SUMS.txt`\n",
-      "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.2.4",
+      "tag": "v1.4.1",
+      "name": "RetroSend 1.4.1: Nokia 808 touch UI",
+      "published": "2026-12-09T10:21:15Z",
+      "body": "Nokia 808 support and a new touch home screen.\n\n- New device hub: this phone in the middle, nearby LocalSend devices around it. Tap a device, then pick Photos, Videos, Music, Files, Contacts or Message. Incoming files get a full-screen Accept / Decline.\n- Touch works with the Python for S60 2.0 build (RetroSend-1.4.1-pys60-2.0.sis). The normal build keeps working through the Options menu and keys on the N79 and N82.\n- Memory card `F:` is offered as a folder on the 808.\n- Layout scales to the screen size (240x320 and 360x640).\n\nNot tested on a Nokia 808 yet. The 2.0 build needs the Python for S60 2.0 runtime installed first.\n",
+      "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.4.1",
       "assets": [
         {
-          "name": "RetroSend-1.2.4-S60v3.sis",
-          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.4/RetroSend-1.2.4-S60v3.sis",
-          "size": 52688,
-          "downloads": 1,
-          "sha256": "3ee9fd6f5afd2d040106d6a6bacb77924aeb098c3e6bc3113c07c2778a4b2a8a"
+          "name": "RetroSend-1.4.1-pys60-2.0.sis",
+          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.1/RetroSend-1.4.1-pys60-2.0.sis",
+          "size": 55572,
+          "downloads": 0,
+          "sha256": "eab30404ae32d703ff734ddcff385accc8af55da7c897fe2cfb7037d6ed6ed6e"
         },
         {
-          "name": "retrosend-1.2.4.py",
-          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.4/retrosend-1.2.4.py",
-          "size": 160109,
-          "downloads": 1,
-          "sha256": "45d6e3d84a03553433de0981a0c47accd00800d679b08ac411ca9eec8e338392"
-        },
-        {
-          "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.2.4/SHA256SUMS.txt",
-          "size": 177,
-          "downloads": 1,
-          "sha256": "a780b51d4cfe2331c8190508d76d64ccecdfdeb7d32557a9fd5fc7f4008a1cca"
+          "name": "RetroSend-1.4.1.sis",
+          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.1/RetroSend-1.4.1.sis",
+          "size": 59728,
+          "downloads": 0,
+          "sha256": "5738cb6e71d73748bd206f3c396502419aa47d550026ebbdd1aebb1a9b107dca"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v1.4.1",
+        "published": "2026-12-09T10:21:15Z",
+        "body": "Nokia 808 support and a new touch home screen.\n\n- New device hub: this phone in the middle, nearby LocalSend devices around it. Tap a device, then pick Photos, Videos, Music, Files, Contacts or Message. Incoming files get a full-screen Accept / Decline.\n- Touch works with the Python for S60 2.0 build (RetroSend-1.4.1-pys60-2.0.sis). The normal build keeps working through the Options menu and keys on the N79 and N82.\n- Memory card `F:` is offered as a folder on the 808.\n- Layout scales to the screen size (240x320 and 360x640).\n\nNot tested on a Nokia 808 yet. The 2.0 build needs the Python for S60 2.0 runtime installed first.\n",
+        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.4.1"
+      },
       {
         "tag": "v1.2.4",
         "published": "2026-12-02T06:19:46Z",
@@ -89,7 +88,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-02T06:39:48.303Z",
+    "fetched": "2026-12-09T10:29:09.387Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -101,21 +100,21 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 4,
+          "downloads": 15,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 3,
+          "downloads": 20,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
-          "downloads": 7,
+          "downloads": 16,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
@@ -137,7 +136,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-02T06:39:46.624Z",
+    "fetched": "2026-12-09T10:29:09.225Z",
     "latest": {
       "tag": "v0.19.4",
       "name": "RetroTele 0.19.4",
@@ -149,7 +148,7 @@
           "name": "RetroTele.sis",
           "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.19.4/RetroTele.sis",
           "size": 1539424,
-          "downloads": 8,
+          "downloads": 11,
           "sha256": "7cf3bb7afa69f5ecd06c7a4ea50b7c5d89c2433848d9604c5735f7e811336b93"
         },
         {
@@ -225,7 +224,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-02T06:39:46.987Z",
+    "fetched": "2026-12-09T10:29:09.264Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -237,7 +236,7 @@
           "name": "RetroTorch.sis",
           "url": "https://github.com/manojanasuri16/RetroTorch/releases/download/v1.4.1/RetroTorch.sis",
           "size": 40804,
-          "downloads": 4,
+          "downloads": 9,
           "sha256": "1211624fdc4911ade75e4eef16229762abaeadc6555abf59132a6c8c23bee1be"
         },
         {
@@ -317,7 +316,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-02T06:39:47.379Z",
+    "fetched": "2026-12-09T10:29:09.302Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -329,7 +328,7 @@
           "name": "RetroWA.sis",
           "url": "https://github.com/manojanasuri16/RetroWA/releases/download/v0.4.0/RetroWA.sis",
           "size": 691320,
-          "downloads": 11,
+          "downloads": 12,
           "sha256": "d6ce63d73e65ddab02d8e09b6576bf40ccac7aac4aebf8b9ef1d614dfb8e5205"
         },
         {
@@ -363,52 +362,30 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-02T06:39:46.213Z",
+    "fetched": "2026-12-09T10:29:09.186Z",
     "latest": {
-      "tag": "v1.1.1",
-      "name": "RetroSync 1.1.1",
-      "published": "2026-11-30T15:20:46Z",
-      "body": "RetroSync 1.1.1: the Python app no longer bundles Python for S60\n\n- `RetroSync-Python-1.0.5.sis` is now the app only. **Requirements: Python for S60 1.4.5 — install it first:** [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis) (details: https://manojanasuri16.github.io/RetroArchive/sdks/pys60-runtime/). The package declares a dependency on it, so the installer warns if it is missing.\n- **Upgrading from the Python app 1.0.3/1.0.4** (which embedded Python): if the installer refuses it (error -30478 / \"Update error\"), uninstall RetroSync first, keep or reinstall Python for S60 1.4.5, then install this one.\n- Unchanged from 1.1.0: the native Nokia app `RetroSync-1.0.5.sis` (no Python needed), the Android server `RetroSync-Android-1.0.3.apk` and `retrosyncd.py`.\n",
-      "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.1.1",
+      "tag": "v1.1.2",
+      "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
+      "published": "2026-12-09T10:21:27Z",
+      "body": "Native Nokia app 1.0.7: Nokia 808 support and a new touch home screen.\n\n- Home: a progress ring (\"folder N of M\") while syncing, folder tiles with a state stripe and last result, and a bottom Sync all now / Stop button.\n- First-run wizard (scan QR, choose folders, first sync), a page per folder (direction, ignore list, Sync this folder / Remove), a Computer and pairing page with timed sync, and a card for the delete-on-Android question.\n- Tap, tap again, and drag work on the touch screen. Keys still work on the N79 and N82.\n- Folder presets include `F:\\` media on the 808.\n\nNot tested on a Nokia 808 yet. The progress ring arc direction is untested on a real screen.\n",
+      "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.1.2",
       "assets": [
         {
-          "name": "RetroSync-1.0.5.sis",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/RetroSync-1.0.5.sis",
-          "size": 110920,
-          "downloads": 2,
-          "sha256": "15db5767d67b1899cc61446a3c3e75e478049748052b6e757d08149a27529424"
-        },
-        {
-          "name": "RetroSync-Android-1.0.3.apk",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/RetroSync-Android-1.0.3.apk",
-          "size": 1199787,
-          "downloads": 1,
-          "sha256": "a2b377b2c78f922399cb9434f0e75a8e4c41ddc24c6336102bb73a9b2d409025"
-        },
-        {
-          "name": "RetroSync-Python-1.0.5.sis",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/RetroSync-Python-1.0.5.sis",
-          "size": 26552,
-          "downloads": 1,
-          "sha256": "99adee15f8ec9c6ce0e7e148a5ae20e55a6fff2ba40583ec0c649ba1bd22843a"
-        },
-        {
-          "name": "retrosyncd.py",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/retrosyncd.py",
-          "size": 33732,
+          "name": "RetroSync-1.0.7.sis",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.2/RetroSync-1.0.7.sis",
+          "size": 124016,
           "downloads": 0,
-          "sha256": "c14487554a7e2cbb8c49b60a60357f116314f483fd70b4de5dc00c2f542ac868"
-        },
-        {
-          "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/SHA256SUMS.txt",
-          "size": 353,
-          "downloads": 1,
-          "sha256": "6b05a825767eaf9957ab121d95d800c9f619a78ae3ea4402d29fb32c99ed5a96"
+          "sha256": "dc52b152053a1aefe9fd6812356d1e30411d87485fe27413612a770dc36372cc"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v1.1.2",
+        "published": "2026-12-09T10:21:27Z",
+        "body": "Native Nokia app 1.0.7: Nokia 808 support and a new touch home screen.\n\n- Home: a progress ring (\"folder N of M\") while syncing, folder tiles with a state stripe and last result, and a bottom Sync all now / Stop button.\n- First-run wizard (scan QR, choose folders, first sync), a page per folder (direction, ignore list, Sync this folder / Remove), a Computer and pairing page with timed sync, and a card for the delete-on-Android question.\n- Tap, tap again, and drag work on the touch screen. Keys still work on the N79 and N82.\n- Folder presets include `F:\\` media on the 808.\n\nNot tested on a Nokia 808 yet. The progress ring arc direction is untested on a real screen.\n",
+        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.1.2"
+      },
       {
         "tag": "v1.1.1",
         "published": "2026-11-30T15:20:46Z",
@@ -442,7 +419,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-02T06:39:44.850Z",
+    "fetched": "2026-12-09T10:29:08.955Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -454,7 +431,7 @@
           "name": "RetroCamKey.sis",
           "url": "https://github.com/manojanasuri16/RetroCamKey/releases/download/v0.1.0/RetroCamKey.sis",
           "size": 13452,
-          "downloads": 11,
+          "downloads": 13,
           "sha256": "cc0a3563765ab08356a9a8961a18831653d836a15cb7a97aaa434863045a5511"
         },
         {
@@ -476,98 +453,108 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-02T06:39:47.863Z",
+    "fetched": "2026-12-09T10:29:09.347Z",
     "latest": {
-      "tag": "v0.6.5",
-      "name": "v0.6.5",
-      "published": "2026-12-02T06:39:25Z",
-      "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.4...v0.6.5",
-      "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.5",
+      "tag": "v0.7.2",
+      "name": "v0.7.2",
+      "published": "2026-12-09T10:22:09Z",
+      "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.6...v0.7.2",
+      "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.7.2",
       "assets": [
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.5/SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.2/SHA256SUMS.txt",
           "size": 271,
           "downloads": 0,
-          "sha256": "420c9abee0342fb6536a3fa4f4eb94a417b181c70c259931b3f0a23ba0ad5cb6"
+          "sha256": "95c1e5e74f73aefca559bcf43d180097f460aa2fc7e4b5f490c06d52e2ff3755"
         },
         {
-          "name": "symbiolink-0.6.5-py3-none-any.whl",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.5/symbiolink-0.6.5-py3-none-any.whl",
-          "size": 358629,
+          "name": "symbiolink-0.7.2-py3-none-any.whl",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.2/symbiolink-0.7.2-py3-none-any.whl",
+          "size": 380285,
           "downloads": 0,
-          "sha256": "12b015924485880c2f2c954c055cf3d19e9b4d7809d959cba678d64a2419c01d"
+          "sha256": "79af524933bf01ac411c223ff89e919e9d0544d801c014cb4fdaba78e8127b49"
         },
         {
-          "name": "symbiolink-0.6.5.tar.gz",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.5/symbiolink-0.6.5.tar.gz",
-          "size": 436490,
+          "name": "symbiolink-0.7.2.tar.gz",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.2/symbiolink-0.7.2.tar.gz",
+          "size": 5003316,
           "downloads": 0,
-          "sha256": "40eeea6bcdc63dc18616dd2d20be825fc1c352b7a17baef9aa8938b0856b8579"
+          "sha256": "3b96da42fff450607487ea69937c6b1e125e91d2cbb404c4287dc076414011f4"
         },
         {
           "name": "SymbioLink.sis",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.6.5/SymbioLink.sis",
-          "size": 135360,
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.2/SymbioLink.sis",
+          "size": 148500,
           "downloads": 0,
-          "sha256": "9df258699a14ccfb10cc1c95debd5822f99947f03886c8335d183febdc0a4e04"
+          "sha256": "1843da2756e559f0585a1a84ecd16c52a7d37545ab992326c0efbbceb987c05c"
         }
       ]
     },
     "history": [
       {
+        "tag": "v0.7.2",
+        "published": "2026-12-09T10:22:09Z",
+        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.6...v0.7.2",
+        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.7.2"
+      },
+      {
+        "tag": "v0.6.6.post2",
+        "published": "2026-12-05T04:38:11Z",
+        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.6.post1...v0.6.6.post2",
+        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.6.post2"
+      },
+      {
+        "tag": "v0.6.6.post1",
+        "published": "2026-12-05T04:21:13Z",
+        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.6...v0.6.6.post1",
+        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.6.post1"
+      },
+      {
+        "tag": "v0.6.6",
+        "published": "2026-12-04T19:13:23Z",
+        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.5...v0.6.6",
+        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.6"
+      },
+      {
         "tag": "v0.6.5",
         "published": "2026-12-02T06:39:25Z",
         "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.4...v0.6.5",
         "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.5"
-      },
+      }
+    ]
+  },
+  "manojanasuri16/RetroBuds": {
+    "fetched": "2026-12-09T10:29:08.915Z",
+    "latest": {
+      "tag": "v0.9.1",
+      "name": "RetroBuds 0.9.1: Nokia 808 touch UI",
+      "published": "2026-12-09T10:24:53Z",
+      "body": "Galaxy Buds client for Nokia N79, N82 and 808 (Python for S60).\n\n- Home with battery rings around the earbuds and one big noise-control button (ANC, Ambient, Off). Sound page with 6 EQ presets, voice detect and ambient amplify. Find my earbuds with a big Start / Stop.\n- Touch works with the Python for S60 2.0 build (RetroBuds-0.9.1-pys60-2.0.sis, needs the 2.0 runtime). The normal build works with keys and the Options menu on 1.4.5.\n- Bluetooth scan and pairing use a native module (btscan) in both builds.\n\nNot tested on a Nokia 808 yet. Noise-control audible effect and the 2.0 build on real hardware are unconfirmed.\n",
+      "url": "https://github.com/manojanasuri16/RetroBuds/releases/tag/v0.9.1",
+      "assets": [
+        {
+          "name": "RetroBuds-0.9.1-pys60-2.0.sis",
+          "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.9.1/RetroBuds-0.9.1-pys60-2.0.sis",
+          "size": 21640,
+          "downloads": 0,
+          "sha256": "8854e689b90a0ddf9eafe4550fe29b78ea7a1ff7db6250b06f9c7b4b9cfe56f2"
+        },
+        {
+          "name": "RetroBuds-0.9.1.sis",
+          "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.9.1/RetroBuds-0.9.1.sis",
+          "size": 26992,
+          "downloads": 0,
+          "sha256": "3e2bd278d117f32971a54597eece49250b656716cdcc9ea812662d17c3328c5e"
+        }
+      ]
+    },
+    "history": [
       {
-        "tag": "v0.6.4",
-        "published": "2026-12-02T06:29:37Z",
-        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.3...v0.6.4",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.4"
-      },
-      {
-        "tag": "v0.6.3",
-        "published": "2026-11-30T15:22:38Z",
-        "body": "SymbioLink 0.6.3: SymbioLink.sis no longer bundles Python for S60.\n\n**Requirements: Python for S60 1.4.5 — install it first:** [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis) (details: https://manojanasuri16.github.io/RetroArchive/sdks/pys60-runtime/). The package declares a dependency on it, so the installer warns if it is missing.\n\n- SymbioLink.sis is now the app package only (same as SymbioLink-app.sis); its native parts (pyd, USB relay, daemon, rscfix) stay inside. The updater is still its own package.\n- `symdb install-app` reminds you to install Python first.\n- **Upgrading from 0.6.2 or older** (installed from the bundle with embedded Python): if the install or `symdb install` fails with -30478 / \"Update error\", uninstall SymbioLink once on the phone (keep Python for S60), then install the new SymbioLink.sis.\n\n**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.2...v0.6.3",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.3"
-      },
-      {
-        "tag": "v0.6.2.post1",
-        "published": "2026-11-30T09:35:55Z",
-        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.2...v0.6.2.post1",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.2.post1"
-      },
-      {
-        "tag": "v0.6.2",
-        "published": "2026-11-30T09:21:33Z",
-        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.5.9...v0.6.2\n\n**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.5.9...v0.6.2",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.2"
-      },
-      {
-        "tag": "v0.5.9",
-        "published": "2026-11-30T04:32:45Z",
-        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.4.4...v0.5.9",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.5.9"
-      },
-      {
-        "tag": "v0.4.4",
-        "published": "2026-11-29T18:12:48Z",
-        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.4.3...v0.4.4",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.4.4"
-      },
-      {
-        "tag": "v0.4.3",
-        "published": "2026-11-29T18:08:23Z",
-        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.4.2...v0.4.3",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.4.3"
-      },
-      {
-        "tag": "v0.4.2",
-        "published": "2026-11-29T18:00:35Z",
-        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/commits/v0.4.2",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.4.2"
+        "tag": "v0.9.1",
+        "published": "2026-12-09T10:24:53Z",
+        "body": "Galaxy Buds client for Nokia N79, N82 and 808 (Python for S60).\n\n- Home with battery rings around the earbuds and one big noise-control button (ANC, Ambient, Off). Sound page with 6 EQ presets, voice detect and ambient amplify. Find my earbuds with a big Start / Stop.\n- Touch works with the Python for S60 2.0 build (RetroBuds-0.9.1-pys60-2.0.sis, needs the 2.0 runtime). The normal build works with keys and the Options menu on 1.4.5.\n- Bluetooth scan and pairing use a native module (btscan) in both builds.\n\nNot tested on a Nokia 808 yet. Noise-control audible effect and the 2.0 build on real hardware are unconfirmed.\n",
+        "url": "https://github.com/manojanasuri16/RetroBuds/releases/tag/v0.9.1"
       }
     ]
   }

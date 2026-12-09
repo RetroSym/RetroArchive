@@ -79,6 +79,7 @@
     "linksTo": [
       "RetroArchive-files",
       "RetroArchive-vault",
+      "RetroBuds",
       "RetroSend",
       "RetroTele",
       "RetroTorch",
@@ -103,7 +104,9 @@
       "symbian-s60v3-media-notes:README.md",
       "symbian-s60v3-toolchain:README.md",
       "symbian-torch-pyd:README.md",
-      "telegram-call-engine-c:README.md"
+      "telegram-call-engine-c:README.md",
+      "src/content/devices/808.yaml",
+      "src/content/sdks/nokia-symbian-belle-sdk.yaml"
     ]
   },
   {
@@ -432,7 +435,20 @@
     ],
     "linkedFrom": [
       "src/content/apps/symbiolink.yaml",
-      "src/data/opensource.json"
+      "src/data/opensource.json",
+      "src/content/devices/808.yaml"
+    ]
+  },
+  {
+    "repo": "manojanasuri16/RetroBuds",
+    "kind": "app",
+    "linksTo": [
+      "manojanasuri16/pys60-toolbox",
+      "site:https://manojanasuri16.github.io/RetroArchive/devices/808/"
+    ],
+    "linkedFrom": [
+      "src/content/apps/retrobuds.yaml",
+      "src/content/devices/808.yaml"
     ]
   }
 ]
