@@ -1,5 +1,5 @@
 name: Nokia S60 3rd Edition FP1 SDK
-tagline: "The S60 3.1 SDK (EPOCROOT) for S60 3rd Edition FP1, e.g. the N82, N95 and E51"
+tagline: "The S60 3.1 SDK (EPOCROOT) for S60 3rd Edition FP1, e.g. the Nokia N82"
 kind: sdk
 hostOs: [windows, linux]
 author: Nokia
@@ -22,7 +22,7 @@ files:
     sha256: f445cf1f7ddaa5ec5d5a8a806271db8880c9a430150b1cfcdc7de9d9bd758858
     note: Windows installer, about 355 MB
 description: |
-  The **Nokia S60 3rd Edition FP1 SDK** (S60 3.1, Symbian OS 9.2) is a Windows InstallShield package for phones such as the **Nokia N82**, N95, N81, E51 and E71. The [Symbian S60v3 toolchain](/sdks/symbian-s60v3-toolchain/) unpacks it on Linux with `unshield` into a second `EPOCROOT` (`s60_31/`), next to the [FP2 SDK](/sdks/s60-3-2-sdk/).
+  The **Nokia S60 3rd Edition FP1 SDK** (S60 3.1, Symbian OS 9.2) is a Windows InstallShield package for the **Nokia N82**. The [Symbian S60v3 toolchain](/sdks/symbian-s60v3-toolchain/) unpacks it on Linux with `unshield` into a second `EPOCROOT` (`s60_31/`), next to the [FP2 SDK](/sdks/s60-3-2-sdk/).
 
   Build against this SDK when one binary has to run on both FP1 and FP2 phones: code that compiles here only uses APIs that FP2 also has. FP2-only APIs, such as ECam Advanced Settings, are missing, so they need a separate module.
 

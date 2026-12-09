@@ -30,14 +30,14 @@ installNotes:
   - 'Installing on the memory card while Python is in phone memory needs an unlocked phone (for example with the Open4All patch). On a phone that is not unlocked, install RetroTorch on the same drive as Python. See [memory card installs](/guides/memory-card-installs/).'
   - 'The first time you use the LED torch, RetroTorch runs a one-time LED setup. It tries up to 9 ways to light the LED and asks "LED on?" after each. Answer Yes only when the flash is lit.'
 knownIssues:
-  - '**S60 3rd Edition FP1 (N82, N95):** the install covers all of S60 3rd Edition, FP1 and FP2. FP1 has no camera video light, so there is no steady LED torch. The screen light, keypad light, extra lights and Flash bursts work. The FP1 build is built against the FP1 SDK but is not yet tested on a real N82.'
+  - '**S60 3rd Edition FP1 (N82):** the install covers all of S60 3rd Edition, FP1 and FP2. FP1 has no camera video light, so there is no steady LED torch. The screen light, keypad light, extra lights and Flash bursts work. The FP1 build is built against the FP1 SDK but is not yet tested on a real N82.'
   - 'The LED torch needs the one-time setup. If none of the 9 ways work, send `E:\retrotorch_log.txt` with an issue.'
   - 'Touching the camera while the screen is being drawn closes the app without a Python error. RetroTorch only touches the hardware after the UI is up, inside a crash guard. If a piece of hardware closes the app, it is switched off at the next start. Use Options > Retry all hardware to turn it back on.'
   - 'On phones that are not unlocked, a memory-card install needs the `appuifwmodule.rsc` file copied by hand. See [memory card installs](/guides/memory-card-installs/).'
 description: |
   > **Works on stock phones** (self-signed, only user-grantable capabilities, verified from the built files; tested on a hacked N79 only). A hacked phone ([Easy Hack Kit](/sdks/easyhackkit/), RomPatcher+ with Open4All rp+) is needed only to install on a different drive than Python for S60.
 
-  **RetroTorch** is a torch app for the **Nokia N79**, the **N82** and other S60 3rd Edition phones (FP1 and FP2; the package depends on S60 3rd Edition as a whole). On FP1 phones such as the N82 the LED torch is not available, because FP1 has no camera video light; the other lights work. Its main light is the **camera's LED flash as a steady torch**, and it can also use every other light the phone has.
+  **RetroTorch** is a torch app for the **Nokia N79**, the **N82** (S60 3rd Edition FP1 and FP2; the package depends on S60 3rd Edition as a whole). On FP1 phones such as the N82 the LED torch is not available, because FP1 has no camera video light; the other lights work. Its main light is the **camera's LED flash as a steady torch**, and it can also use every other light the phone has.
 
   ### Lights
 

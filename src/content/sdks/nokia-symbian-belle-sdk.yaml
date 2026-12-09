@@ -1,5 +1,5 @@
 name: Nokia Symbian Belle SDK v1.0
-tagline: Nokia's SDK for Symbian Belle (the Nokia 808 PureView and other Belle phones), link only
+tagline: Nokia's SDK for Symbian Belle (the Nokia 808 PureView), link only
 kind: sdk
 hostOs: [windows]
 author: Nokia

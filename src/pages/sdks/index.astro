@@ -6,9 +6,9 @@ import { url } from '../../lib/url';
 const items = await getSdks();
 const groups: [string, string][] = [['sdk', 'SDKs'], ['toolchain', 'Toolchains'], ['runtime', 'Runtimes'], ['tool', 'Tools'], ['hack', 'Hacks & unlock tools']];
 ---
-<Base title="SDKs & tools" nav="sdks" description="Toolchains, runtimes and unlock tools for Symbian S60v3 and Java ME.">
+<Base title="SDKs & tools" nav="sdks" description="Toolchains, runtimes and unlock tools for Symbian S60v3, Symbian Belle and Java ME.">
   <div class="wrap">
-    <div class="page-head"><h1>SDKs <span class="hl">&amp; Tools</span></h1><p>Everything you need to build, run and install your own software on S60 3rd Edition phones.</p></div>
+    <div class="page-head"><h1>SDKs <span class="hl">&amp; Tools</span></h1><p>Everything you need to build, run and install your own software on the Nokia N79, N82 and 808 PureView.</p></div>
     {items.length === 0 && <p class="empty">Nothing here yet. <a href={url('/submit/')}>Suggest something</a>.</p>}
     {groups.map(([k, label]) => {
       const g = items.filter((i) => i.data.kind === k);

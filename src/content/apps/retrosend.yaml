@@ -44,7 +44,7 @@ knownIssues:
 description: |
   > **Works on stock phones** (self-signed, only user-grantable capabilities, verified from the built files; tested on a hacked N79 only). A hacked phone ([Easy Hack Kit](/sdks/easyhackkit/), RomPatcher+ with Open4All rp+) is needed only to install on a different drive than Python for S60.
 
-  **RetroSend** sends and receives files between an **old Nokia phone** (S60 3rd Edition, FP1 and FP2: N79, N82, N95, E71, 6120 and others) and the [LocalSend](https://localsend.org) app on Android, iPhone, Windows, macOS or Linux, over Wi-Fi.
+  **RetroSend** sends and receives files between an **old Nokia phone** (S60 3rd Edition FP1 and FP2: Nokia N79 and N82; also the touch-screen Nokia 808 PureView, untested) and the [LocalSend](https://localsend.org) app on Android, iPhone, Windows, macOS or Linux, over Wi-Fi.
 
   RetroSend speaks the LocalSend v2 protocol, so the other device just runs the normal LocalSend app. No cable, no Bluetooth pairing and no PC in between.
 

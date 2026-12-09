@@ -1,6 +1,6 @@
 name: RetroSync
 tagline: Keep folders in sync between your Nokia and Android or a PC
-summary: 'Syncs folders both ways between a Nokia (S60 3rd Edition, Nokia 808 untested) and an Android phone or a computer over Wi-Fi. Pair by QR code. Traffic is not encrypted; it syncs only while the app is open.'
+summary: 'Syncs folders both ways between a Nokia (S60 3rd Edition; Nokia 808 untested) and an Android phone or a computer over Wi-Fi. Pair by QR code. Traffic is not encrypted; it syncs only while the app is open.'
 kind: app
 source: mine
 platform: symbian
@@ -54,14 +54,14 @@ installNotes:
   - 'To sync with a computer instead, run **retrosyncd.py** with Python 3 and add the server address in the app.'
   - 'The older Python version (RetroSync-Python-1.0.5.sis) requires [Python for S60 1.4.5](/sdks/pys60-runtime/), installed first (no longer bundled; if the update over 1.0.4 is refused with -30478, uninstall RetroSync first), and needs an unlocked phone with Open4All rp+; without it the install says access not granted.'
 knownIssues:
-  - 'Runs on all of S60 3rd Edition (FP1 and FP2): N82, N79, N95, E71 and similar. QR pairing was confirmed on a real N82. Everything else was verified on a PC only.'
+  - 'Runs on S60 3rd Edition FP1 and FP2 (Nokia N82 and N79). QR pairing was confirmed on a real N82. Everything else was verified on a PC only.'
   - '**Nokia 808 PureView and its new touch home screen (native app 1.0.7) are untested on hardware.** The progress ring arc direction is untested on a real screen. Folder presets include F:\ media on the 808. Keys still work on the N79 and N82.'
   - 'Traffic is not encrypted. Use it on a Wi-Fi you trust.'
   - 'The Nokia syncs only while RetroSync is open on it. Use Options > Exit to close; the red key only hides the app.'
   - 'Scanning the QR code with the Nokia camera may need a few tries: hold still 15 to 25 cm away, or enable the high-contrast larger code on the Android app.'
   - 'The Python version needs an unlocked phone (Open4All) to install from the memory card; the native one does not.'
 description: |
-  **RetroSync** keeps folders on an **old Nokia phone** (S60 3rd Edition, FP1 and FP2: N82, N79, N95, E71 and others; also the touch-screen Nokia 808 PureView, untested) in sync with folders on an **Android phone** or a **computer**, over Wi-Fi, in both directions, without a cable.
+  **RetroSync** keeps folders on an **old Nokia phone** (S60 3rd Edition FP1 and FP2: Nokia N82 and N79; also the touch-screen Nokia 808 PureView, untested) in sync with folders on an **Android phone** or a **computer**, over Wi-Fi, in both directions, without a cable.
 
   ### Features
 
