@@ -5,9 +5,9 @@ screen: 360x640 touch AMOLED (4.0 inch)
 java: Java ME (MIDP)
 released: 2012
 image: devices/808.webp
-imageCaption: 'The Nokia 808 PureView, front and back. Image from <a href="https://www.gsmarena.com/nokia_808_pureview-pictures-4577.php" rel="noopener">GSMArena</a>.'
+imageCaption: 'The Nokia 808 PureView in black, front and back. Image from <a href="https://www.gsmarena.com/nokia_808_pureview-pictures-4577.php" rel="noopener">GSMArena</a>.'
 spin: devices/808-360
-spinCredit: 'Real 360° photos of the Nokia 808 PureView by <a href="https://www.gsmarena.com/nokia_808_pureview-3d-spin-4577.php" rel="noopener">GSMArena</a>. This is not my phone; I do not own an 808 yet.'
+spinCredit: 'Real 360° photos of the Nokia 808 PureView by <a href="https://www.gsmarena.com/nokia_808_pureview-3d-spin-4577.php" rel="noopener">GSMArena</a>. Their spin unit is the black 808; the one I use is white.'
 headline:
   - label: Released
     value: "2012"

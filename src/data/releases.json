@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-09T11:00:19.564Z",
+    "fetched": "2026-12-09T11:04:27.741Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroSend 1.4.1: Nokia 808 touch UI",
@@ -40,7 +40,7 @@
       {
         "tag": "v1.2.2",
         "published": "2026-11-28T10:31:44Z",
-        "body": "RetroSend now runs on S60 3rd Edition FP1 phones — the **Nokia N82**, N95 and the other FP1 models — as well as FP2 phones like the N79.\n\n- FP1 firmware does not always give Python apps a tab bar. When `set_tabs` is not available, **Send** and **Receive** move to the top of the Options menu and the title shows the current screen, so both screens stay reachable.\n- The log and Help now show the phone's S60 version, which makes FP1 reports easier to diagnose.\n\n**Files**\n\n- `RetroSend-1.2.2-S60v3.sis`: the app. Install **Python for S60** first, then this; install new versions over the old one.\n- `PythonForS60_1_4_5_3rdEd.sis`: Nokia's Python for S60 1.4.5 runtime, unchanged.\n- `retrosend-1.2.2.py`: the same app as a single script, for the Python Script Shell.\n- `SHA256SUMS.txt`\n\n**Install**\n\n1. Menu → Applications → App. mgr. → Options → Settings: *Software installation* **All**, *Online certificate check* **Off**.\n2. Install `PythonForS60_1_4_5_3rdEd.sis` first (if it says \"Certificate expired\", set the phone's date to 2009, install, then set it back).\n3. Install `RetroSend-1.2.2-S60v3.sis` and accept the one \"untrusted supplier\" warning.\n",
+        "body": "RetroSend now runs on S60 3rd Edition FP1 phones — the **Nokia N82** and other FP1 models — as well as FP2 phones like the N79.\n\n- FP1 firmware does not always give Python apps a tab bar. When `set_tabs` is not available, **Send** and **Receive** move to the top of the Options menu and the title shows the current screen, so both screens stay reachable.\n- The log and Help now show the phone's S60 version, which makes FP1 reports easier to diagnose.\n\n**Files**\n\n- `RetroSend-1.2.2-S60v3.sis`: the app. Install **Python for S60** first, then this; install new versions over the old one.\n- `PythonForS60_1_4_5_3rdEd.sis`: Nokia's Python for S60 1.4.5 runtime, unchanged.\n- `retrosend-1.2.2.py`: the same app as a single script, for the Python Script Shell.\n- `SHA256SUMS.txt`\n\n**Install**\n\n1. Menu → Applications → App. mgr. → Options → Settings: *Software installation* **All**, *Online certificate check* **Off**.\n2. Install `PythonForS60_1_4_5_3rdEd.sis` first (if it says \"Certificate expired\", set the phone's date to 2009, install, then set it back).\n3. Install `RetroSend-1.2.2-S60v3.sis` and accept the one \"untrusted supplier\" warning.\n\n",
         "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.2.2"
       },
       {
@@ -88,7 +88,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-09T11:00:19.985Z",
+    "fetched": "2026-12-09T11:04:30.718Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -136,7 +136,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-09T11:00:19.814Z",
+    "fetched": "2026-12-09T11:04:29.090Z",
     "latest": {
       "tag": "v0.19.4",
       "name": "RetroTele 0.19.4",
@@ -224,7 +224,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-09T11:00:19.857Z",
+    "fetched": "2026-12-09T11:04:29.505Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -258,7 +258,7 @@
       {
         "tag": "v1.4.0",
         "published": "2026-11-28T10:31:41Z",
-        "body": "RetroTorch now runs on S60 3rd Edition FP1 phones — the **Nokia N82**, N95 and the other FP1 models — as well as FP2 phones like the N79.\n\n**On FP1 phones**\n\n- **No LED torch.** FP1's camera API has no continuous \"video light\", and the N82's flash is a **xenon** tube: it fires for a photo, then has to recharge, so it cannot be held on. The home screen says so, `Options → LED setup` explains it, and a fresh install opens on the **screen light** instead.\n- **Flash bursts still work** through Python for S60's camera module (slower than an LED phone, because a xenon tube needs a second or two between bursts).\n- **Keypad and extra lights** come from the HWRM Light service, in a second native build (`torchhw_fp1.pyd`) that leaves out the camera so it loads on FP1. RetroTorch loads whichever build works.\n- Everything else — the screen light in any colour, the effects, Morse, the auto-off timer — is the same on both.\n\n**Files**\n\n- `RetroTorch.sis`: the app. Install **Python for S60 1.4.5** first.\n- `appuifwmodule.rsc`: only if you install to the memory card on a phone that isn't unlocked (see the README).\n- `SHA256SUMS.txt`\n\n**Install**\n\n1. Menu → Applications → App. mgr. → Options → Settings: *Software installation* **All**, *Online certificate check* **Off**.\n2. Copy `RetroTorch.sis` to the phone and open it in File manager.\n3. Accept the one \"untrusted supplier\" warning.\n",
+        "body": "RetroTorch now runs on S60 3rd Edition FP1 phones — the **Nokia N82** and other FP1 models — as well as FP2 phones like the N79.\n\n**On FP1 phones**\n\n- **No LED torch.** FP1's camera API has no continuous \"video light\", and the N82's flash is a **xenon** tube: it fires for a photo, then has to recharge, so it cannot be held on. The home screen says so, `Options → LED setup` explains it, and a fresh install opens on the **screen light** instead.\n- **Flash bursts still work** through Python for S60's camera module (slower than an LED phone, because a xenon tube needs a second or two between bursts).\n- **Keypad and extra lights** come from the HWRM Light service, in a second native build (`torchhw_fp1.pyd`) that leaves out the camera so it loads on FP1. RetroTorch loads whichever build works.\n- Everything else — the screen light in any colour, the effects, Morse, the auto-off timer — is the same on both.\n\n**Files**\n\n- `RetroTorch.sis`: the app. Install **Python for S60 1.4.5** first.\n- `appuifwmodule.rsc`: only if you install to the memory card on a phone that isn't unlocked (see the README).\n- `SHA256SUMS.txt`\n\n**Install**\n\n1. Menu → Applications → App. mgr. → Options → Settings: *Software installation* **All**, *Online certificate check* **Off**.\n2. Copy `RetroTorch.sis` to the phone and open it in File manager.\n3. Accept the one \"untrusted supplier\" warning.\n\n",
         "url": "https://github.com/manojanasuri16/RetroTorch/releases/tag/v1.4.0"
       },
       {
@@ -316,7 +316,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-09T11:00:19.897Z",
+    "fetched": "2026-12-09T11:04:29.892Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -362,7 +362,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-09T11:00:19.767Z",
+    "fetched": "2026-12-09T11:04:28.631Z",
     "latest": {
       "tag": "v1.1.2",
       "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
@@ -413,13 +413,13 @@
       {
         "tag": "v1.0.0",
         "published": "2026-11-28T14:06:54Z",
-        "body": "First release: two-way folder sync between an S60 3rd Edition Nokia phone and a computer over Wi-Fi.\n\n**Phone (N79, N82, N95, E71, 6120 and other S60 3rd Edition phones):**\n- `PythonForS60_1_4_5_3rdEd.sis` — Nokia's Python runtime, install once\n- `RetroSync.sis` — the app (24 KB, self-signed, installs on a stock phone)\n\n**Computer:** one Python 3 file, `pc/retrosyncd.py` in the repository — no dependencies.\n\nWhat it does: syncs whole folders both ways, keeps both versions when a file changed on both sides, moves deletions to a trash folder instead of removing them, resumes interrupted transfers, and can sync on an interval while the app is open. Point it at a folder Syncthing already syncs and the phone's files join your Syncthing mesh.\n\nNot yet run on a phone — the packaging is built and the protocol is covered by 29 end-to-end tests against the real server, but the first on-device run is still to be reported. Errors appear on screen and in `E:\\retrosync_log.txt`.",
+        "body": "First release: two-way folder sync between an S60 3rd Edition Nokia phone and a computer over Wi-Fi.\n\n**Phone (Nokia N79, N82 and other S60 3rd Edition phones):**\n- `PythonForS60_1_4_5_3rdEd.sis` — Nokia's Python runtime, install once\n- `RetroSync.sis` — the app (24 KB, self-signed, installs on a stock phone)\n\n**Computer:** one Python 3 file, `pc/retrosyncd.py` in the repository — no dependencies.\n\nWhat it does: syncs whole folders both ways, keeps both versions when a file changed on both sides, moves deletions to a trash folder instead of removing them, resumes interrupted transfers, and can sync on an interval while the app is open. Point it at a folder Syncthing already syncs and the phone's files join your Syncthing mesh.\n\nNot yet run on a phone — the packaging is built and the protocol is covered by 29 end-to-end tests against the real server, but the first on-device run is still to be reported. Errors appear on screen and in `E:\\retrosync_log.txt`.\n",
         "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.0.0"
       }
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-09T11:00:19.498Z",
+    "fetched": "2026-12-09T11:04:27.235Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -453,7 +453,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-09T11:00:19.943Z",
+    "fetched": "2026-12-09T11:04:30.314Z",
     "latest": {
       "tag": "v0.7.2",
       "name": "v0.7.2",
@@ -525,7 +525,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-09T11:00:19.447Z",
+    "fetched": "2026-12-09T11:04:26.803Z",
     "latest": {
       "tag": "v0.9.1",
       "name": "RetroBuds 0.9.1: Nokia 808 touch UI",
