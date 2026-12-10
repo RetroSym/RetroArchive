@@ -28,6 +28,35 @@
         {
           "level": "none",
           "text": "No group calls, TURN/TCP or IPv6. Needs your own Telegram api_id/api_hash. Not affiliated with Telegram."
+        },
+        {
+          "level": "none",
+          "text": "Telegram Desktop dropped 2.7.7 on 2026-12-03, so current apps need the 7.0.0 path in telegram-call7-c."
+        }
+      ]
+    },
+    {
+      "name": "telegram-call7-c",
+      "repo": "manojanasuri16/telegram-call7-c",
+      "tagline": "Portable C89 media plane for Telegram call library 7.0.0",
+      "purpose": "The 7.0.0 part of RetroTele's calls: DTLS 1.2 client with our own certificate, SRTP for Opus, the 7.0.0 signalling JSON and a call session that uses the 2.7.7 engine's ICE and reflector code. Plain C, no malloc, threads or OS calls inside: you feed it datagrams and a clock. BearSSL for the crypto.",
+      "language": "C (C89)",
+      "license": "MIT",
+      "usedBy": [
+        "retrotele"
+      ],
+      "status": [
+        {
+          "level": "n79",
+          "text": "Real voice calls on a Nokia N79 inside RetroTele 0.22.0, both directions, with Telegram Desktop 7.2.9: clear audio, DTLS handshake about 0.45 s."
+        },
+        {
+          "level": "pc",
+          "text": "DTLS 1.2 interop with OpenSSL, SRTP against libsrtp2 and RFC 3711 vectors, whole call session both directions, fuzzing; all pass under ASan and UBSan."
+        },
+        {
+          "level": "none",
+          "text": "Not tested on the N82, 808, Android or iOS peers, or peers that only speak 13.0.0. Voice only: no video, no SCTP data channel."
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-09T11:04:27.741Z",
+    "fetched": "2026-12-10T14:33:33.871Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroSend 1.4.1: Nokia 808 touch UI",
@@ -12,14 +12,14 @@
           "name": "RetroSend-1.4.1-pys60-2.0.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.1/RetroSend-1.4.1-pys60-2.0.sis",
           "size": 55572,
-          "downloads": 1,
+          "downloads": 3,
           "sha256": "eab30404ae32d703ff734ddcff385accc8af55da7c897fe2cfb7037d6ed6ed6e"
         },
         {
           "name": "RetroSend-1.4.1.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.1/RetroSend-1.4.1.sis",
           "size": 59728,
-          "downloads": 1,
+          "downloads": 3,
           "sha256": "5738cb6e71d73748bd206f3c396502419aa47d550026ebbdd1aebb1a9b107dca"
         }
       ]
@@ -88,7 +88,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-09T11:04:30.718Z",
+    "fetched": "2026-12-10T14:33:36.847Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -100,21 +100,21 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 15,
+          "downloads": 22,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 20,
+          "downloads": 28,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
-          "downloads": 16,
+          "downloads": 23,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
@@ -136,31 +136,37 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-09T11:04:29.090Z",
+    "fetched": "2026-12-10T14:33:35.164Z",
     "latest": {
-      "tag": "v0.19.4",
-      "name": "RetroTele 0.19.4",
-      "published": "2026-11-30T15:19:34Z",
-      "body": "RetroTele 0.19.4: Python for S60 is no longer bundled\n\n**Requirements: Python for S60 1.4.5 — install it first:** [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis) (details and install guide: https://manojanasuri16.github.io/RetroArchive/sdks/pys60-runtime/)\n\n- `RetroTele.sis` now holds the app (plus Nokia's VoIP Audio Services, as before) but not the Python runtime. The package declares a dependency on Python for S60 (0x2000b1a0), so the installer warns if it is missing.\n- No app changes otherwise.\n\n**Upgrading from 0.19.3 or older:** those packages embedded Python. If the installer refuses this one (error -30478 / \"Update error\"), uninstall RetroTele first (data in E:\\RetroTele\\ is kept), make sure Python for S60 1.4.5 is installed, then install this package.\n",
-      "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.19.4",
+      "tag": "v0.22.0",
+      "name": "RetroTele 0.22.0: calls with current Telegram apps",
+      "published": "2026-12-10T14:09:22Z",
+      "body": "Voice calls now work with current official Telegram apps, which dropped the old 2.7.7 call protocol (they failed with CALL_PROTOCOL_COMPAT_LAYER_INVALID).\n\n- New Telegram call protocol 7.0.0: our own DTLS 1.2 + SRTP stack (native/call7, now published as [telegram-call7-c](https://github.com/manojanasuri16/telegram-call7-c)), running on the N79's 2.7.7 ICE/relay engine. RetroTele offers 7.0.0 and 2.7.7, and the server picks.\n- Tested on the N79 in both directions against Telegram Desktop 7.2.9: the handshake takes about 0.45 s, with clear audio both ways.\n- The startup log now records the phone firmware and screen size.\n\nInstall Python for S60 1.4.5 first. Not tested on the N82 yet.\n\nIf the update is refused with error -30478 (an older install that bundled Python for S60), uninstall RetroTele first, then install this version.\n\nSHA256SUMS.txt is attached; the SIS hash is also listed in the release.\n",
+      "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.22.0",
       "assets": [
         {
           "name": "RetroTele.sis",
-          "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.19.4/RetroTele.sis",
-          "size": 1539424,
-          "downloads": 11,
-          "sha256": "7cf3bb7afa69f5ecd06c7a4ea50b7c5d89c2433848d9604c5735f7e811336b93"
+          "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.22.0/RetroTele.sis",
+          "size": 1599520,
+          "downloads": 1,
+          "sha256": "db423644a6d6fb0d2eb67691a2a0d84e39ad3da5040b0852027b324c885f2b75"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.19.4/SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.22.0/SHA256SUMS.txt",
           "size": 80,
-          "downloads": 1,
-          "sha256": "ddb24b9ae46af589eb20a0a0ece39bd2bf3204fca64c3bd2972cf43724a492d0"
+          "downloads": 0,
+          "sha256": "986b796755ebc38fe473af5eaf4ee2b863d295aacfbe30662921cf0ff3be18c6"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v0.22.0",
+        "published": "2026-12-10T14:09:22Z",
+        "body": "Voice calls now work with current official Telegram apps, which dropped the old 2.7.7 call protocol (they failed with CALL_PROTOCOL_COMPAT_LAYER_INVALID).\n\n- New Telegram call protocol 7.0.0: our own DTLS 1.2 + SRTP stack (native/call7, now published as [telegram-call7-c](https://github.com/manojanasuri16/telegram-call7-c)), running on the N79's 2.7.7 ICE/relay engine. RetroTele offers 7.0.0 and 2.7.7, and the server picks.\n- Tested on the N79 in both directions against Telegram Desktop 7.2.9: the handshake takes about 0.45 s, with clear audio both ways.\n- The startup log now records the phone firmware and screen size.\n\nInstall Python for S60 1.4.5 first. Not tested on the N82 yet.\n\nIf the update is refused with error -30478 (an older install that bundled Python for S60), uninstall RetroTele first, then install this version.\n\nSHA256SUMS.txt is attached; the SIS hash is also listed in the release.\n",
+        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.22.0"
+      },
       {
         "tag": "v0.19.4",
         "published": "2026-11-30T15:19:34Z",
@@ -214,17 +220,11 @@
         "published": "2026-11-22T14:36:48Z",
         "body": "- **One package**: RetroTele.sis now includes the call audio helper. Remove the old 'RetroTele call audio' / 'RetroTele audio test' apps in App. manager before installing, then install RetroTele.sis. (Nokia's VoIPAudioSrvc component is still needed once; you already have it.)\n- Settings no longer shows the test items; calls always use version 2.7.7 so they work with official Telegram apps.",
         "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.12.1"
-      },
-      {
-        "tag": "v0.12.0",
-        "published": "2026-11-22T14:23:00Z",
-        "body": "Settings > Call version: **2.7.7 (official apps)**. Install RetroTele.sis and RetroTele-callaudio.sis, then call a Play Store phone (or have it call you). First build with the full 2.7.7 call stack: ICE through Telegram's relay, encrypted transport, Opus audio. Untested on a real call; the log (retrotele_callaudio.txt) shows how far it gets.",
-        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.12.0"
       }
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-09T11:04:29.505Z",
+    "fetched": "2026-12-10T14:33:35.584Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -276,7 +276,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-02T06:39:45.696Z",
+    "fetched": "2026-12-10T14:33:02.774Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -288,7 +288,7 @@
           "name": "RetroStore.sis",
           "url": "https://github.com/manojanasuri16/RetroStore/releases/download/v0.7.0/RetroStore.sis",
           "size": 92484,
-          "downloads": 6,
+          "downloads": 7,
           "sha256": "e38ca23c844711c5493da521b0969a104fe3fe72f74ea6a8d8e8f7ef250f9b23"
         },
         {
@@ -316,7 +316,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-09T11:04:29.892Z",
+    "fetched": "2026-12-10T14:33:35.981Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -362,7 +362,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-09T11:04:28.631Z",
+    "fetched": "2026-12-10T14:33:34.757Z",
     "latest": {
       "tag": "v1.1.2",
       "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
@@ -419,7 +419,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-09T11:04:27.235Z",
+    "fetched": "2026-12-10T14:33:33.320Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -453,7 +453,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-09T11:04:30.314Z",
+    "fetched": "2026-12-10T14:33:36.431Z",
     "latest": {
       "tag": "v0.7.2",
       "name": "v0.7.2",
@@ -486,7 +486,7 @@
           "name": "SymbioLink.sis",
           "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.2/SymbioLink.sis",
           "size": 148500,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "1843da2756e559f0585a1a84ecd16c52a7d37545ab992326c0efbbceb987c05c"
         }
       ]
@@ -525,7 +525,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-09T11:04:26.803Z",
+    "fetched": "2026-12-10T14:33:32.940Z",
     "latest": {
       "tag": "v0.9.1",
       "name": "RetroBuds 0.9.1: Nokia 808 touch UI",
@@ -537,14 +537,14 @@
           "name": "RetroBuds-0.9.1-pys60-2.0.sis",
           "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.9.1/RetroBuds-0.9.1-pys60-2.0.sis",
           "size": 21640,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "8854e689b90a0ddf9eafe4550fe29b78ea7a1ff7db6250b06f9c7b4b9cfe56f2"
         },
         {
           "name": "RetroBuds-0.9.1.sis",
           "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.9.1/RetroBuds-0.9.1.sis",
           "size": 26992,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "3e2bd278d117f32971a54597eece49250b656716cdcc9ea812662d17c3328c5e"
         }
       ]

@@ -11,7 +11,8 @@
       "site:https://manojanasuri16.github.io/RetroArchive/",
       "symbian-s60v3-media-notes",
       "symbian-unlock-guide",
-      "telegram-call-engine-c"
+      "telegram-call-engine-c",
+      "telegram-call7-c"
     ],
     "linkedFrom": [
       "RetroArchive:src/content/apps/retrotele.yaml",
@@ -22,7 +23,8 @@
       "pys60-toolbox:README.md",
       "symbian-s60v3-media-notes:README.md",
       "symbian-s60v3-toolchain:README.md",
-      "telegram-call-engine-c:README.md"
+      "telegram-call-engine-c:README.md",
+      "telegram-call7-c:README.md"
     ]
   },
   {
@@ -200,13 +202,30 @@
       "opus-symbian-s60",
       "site:https://manojanasuri16.github.io/RetroArchive/",
       "symbian-s60v3-media-notes",
-      "symbian-s60v3-toolchain"
+      "symbian-s60v3-toolchain",
+      "telegram-call7-c"
     ],
     "linkedFrom": [
       "RetroArchive:src/content/apps/retrotele.yaml",
       "RetroTele:README.md",
       "mtproto-py22:README.md",
-      "symbian-s60v3-toolchain:README.md"
+      "symbian-s60v3-toolchain:README.md",
+      "telegram-call7-c:README.md"
+    ]
+  },
+  {
+    "repo": "manojanasuri16/telegram-call7-c",
+    "kind": "library",
+    "linksTo": [
+      "RetroTele",
+      "telegram-call-engine-c",
+      "site:https://manojanasuri16.github.io/RetroArchive/opensource/"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/content/apps/retrotele.yaml",
+      "RetroArchive:src/data/opensource.json",
+      "RetroTele:README.md",
+      "telegram-call-engine-c:README.md"
     ]
   },
   {

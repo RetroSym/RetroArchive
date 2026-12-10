@@ -1,6 +1,6 @@
 name: RetroTele
 tagline: Telegram client for the N79 with voice and video calls
-summary: 'A Telegram client with chats, media and voice and video calls, speaking Telegram''s own protocol directly. Needs an unlocked phone (Open4All) for the call helpers.'
+summary: 'A Telegram client with chats, media and voice and video calls, speaking Telegram''s own protocol directly. Needs an unlocked phone (Open4All) for the call helpers, and Python for S60 1.4.5 installed first.'
 kind: app
 source: mine
 platform: symbian
@@ -9,8 +9,8 @@ category: messaging
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: manojanasuri16/RetroTele
-version: 0.19.4
-released: 2026-11-30
+version: 0.22.0
+released: 2026-12-10
 added: 2026-11-22
 featured: true
 icon: retrotele/icon.png
@@ -19,6 +19,10 @@ requires: [pys60-runtime]
 signing: needs-hack
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment]
 tested:
+  - device: n79
+    status: works
+    date: 2026-12-10
+    notes: 'Tested on a real Nokia N79 (0.22.0): voice calls in both directions with Telegram Desktop 7.2.9 over call library 7.0.0, clear audio both ways, DTLS handshake about 0.45 s. Not tested on the N82.'
   - device: n79
     status: works
     date: 2026-11-24
@@ -33,6 +37,8 @@ installNotes:
   - 'Two-step verification takes roughly an hour in pure Python on the N79. Either keep RetroTele open on the charger, or use the PC helper `tools/tg2fa.py` from the repository.'
   - 'Data is kept in `E:\RetroTele\`. The log is `E:\retrotele_log.txt`.'
 knownIssues:
+  - 'Call library 7.0.0 (current Telegram apps) is voice only: video needs an app that still speaks 2.7.7.'
+  - 'Call library 7.0.0 has not been run on the N82 yet.'
   - 'Headsets (Bluetooth or wired) are not supported in calls: the phone''s own microphone and speaker or earpiece are always used.'
   - 'Video is small and can be choppy.'
   - 'The other person''s video above 240x480 waits until their app steps down.'
@@ -71,7 +77,8 @@ description: |
   - Live incoming messages with a pop-up banner, read receipts and online status.
   - Search chats and contacts, or open any @username.
   - **Call** a contact's phone number as a normal phone call.
-  - **Telegram voice and video calls** with the official apps (call library 2.7.7): speaker or earpiece (key 2), mic boost, mute, send and receive video, front/rear camera switch.
+  - **Telegram voice calls** with current official apps (call library 7.0.0, tested with Telegram Desktop 7.2.9) and with older apps (call library 2.7.7): speaker or earpiece (key 2), mic boost, mute.
+  - **Video calls** (send and receive video, front/rear camera switch) with apps that still speak call library 2.7.7.
   - **One app package**: RetroTele.sis bundles Nokia VoIP Audio Services; install Python for S60 1.4.5 first.
   - The chat list is cached, so it appears at once when the app starts.
   - **Profile** of any chat, with the photo, status, username, bio and members.
@@ -83,4 +90,4 @@ description: |
 
   Emoji images are from Twemoji by Twitter, Inc and contributors, under CC-BY 4.0.
 
-  **Reusable parts of this app** (all on the [Open source](/opensource/) page): the [call engine](https://github.com/manojanasuri16/telegram-call-engine-c), the [MTProto stack](https://github.com/manojanasuri16/mtproto-py22), [Opus for Symbian](https://github.com/manojanasuri16/opus-symbian-s60), the [N79 media notes](https://github.com/manojanasuri16/symbian-s60v3-media-notes) and the [PyS60 toolbox](https://github.com/manojanasuri16/pys60-toolbox), built with the [toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain).
+  **Reusable parts of this app** (all on the [Open source](/opensource/) page): the [call engine](https://github.com/manojanasuri16/telegram-call-engine-c), the [call library 7.0.0 media plane](https://github.com/manojanasuri16/telegram-call7-c), the [MTProto stack](https://github.com/manojanasuri16/mtproto-py22), [Opus for Symbian](https://github.com/manojanasuri16/opus-symbian-s60), the [N79 media notes](https://github.com/manojanasuri16/symbian-s60v3-media-notes) and the [PyS60 toolbox](https://github.com/manojanasuri16/pys60-toolbox), built with the [toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain).
