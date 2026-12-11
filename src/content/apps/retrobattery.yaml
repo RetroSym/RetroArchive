@@ -1,0 +1,44 @@
+name: RetroBattery
+tagline: 'Battery card for the Nokia 808 homescreen: level, time left and a bar'
+summary: 'Puts a battery card on the Nokia 808 homescreen with the charge in percent, a bar and the time left, learned from how fast your battery drains. Nokia 808 (Symbian Belle) only.'
+kind: app
+source: mine
+platform: symbian
+runtime: native
+category: system
+author: Manoj Anasuri
+authorUrl: https://github.com/manojanasuri16
+license: MIT
+repo: manojanasuri16/RetroBattery
+version: 0.1.2
+released: 2026-12-11
+added: 2026-12-11
+featured: true
+icon: retrobattery/icon.png
+signing: self-signed
+capabilities: [ReadUserData, WriteUserData, ReadDeviceData]
+tested:
+  - device: '808'
+    status: partial
+    notes: 'The card shows on the homescreen of a real Nokia 808 with the level and "Charging" (owner''s phone, 2026-12-11). The unplugged time estimate is not verified on the phone yet.'
+installNotes:
+  - '**Nokia 808 only (Symbian Belle).** It uses Belle''s homescreen widget API, so it does nothing on the N79 or N82.'
+  - 'Open **RetroBattery-0.1.2.sis** on the phone. The installer says the app is not compatible: choose Yes (the package has no platform check). It installs to phone memory.'
+  - 'Restart the phone once. Then add the **RetroBattery** widget from the homescreen''s widget list. It starts by itself at every boot.'
+knownIssues:
+  - 'The widget is full width: Belle only lets apps use full-width widget templates.'
+  - 'The very first time you unplug, the time left starts from a rough guess (a full charge = about 26 hours). After that it uses your phone''s own drain rate.'
+description: |
+  **RetroBattery** puts a dark battery card on the **Nokia 808 PureView** homescreen: the charge in big green numbers, a bar, and the time left. It turns red at 15% or below and says "Charging" while plugged in.
+
+  ### Time left
+
+  - Right after you unplug, the estimate comes from the drain rate the app learned on earlier discharges. It is saved on the phone, so it survives reboots.
+  - Once the battery has dropped at least 2% over at least 20 minutes, it switches to the real rate of this discharge and blends it into the saved rate.
+  - The very first time, before anything is learned, it assumes about 26 hours for a full charge. That is a rough guess, not a measured figure.
+
+  ### How it works
+
+  A small background program reads the battery, draws the card as a picture and publishes it through Belle's `wideimage` homescreen template. It has no window or menu. It is native C++, built with the S60 3rd Edition FP2 SDK and GCCE 3.4.3 plus a few workarounds for Belle's homescreen API, all documented in the repository.
+
+  Source and build instructions are in the [GitHub repository](https://github.com/manojanasuri16/RetroBattery).

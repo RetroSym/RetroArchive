@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-11T10:50:07.320Z",
+    "fetched": "2026-12-11T15:30:40.879Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-11T10:41:59.970Z",
+    "fetched": "2026-12-11T15:30:41.647Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -107,21 +107,21 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 27,
+          "downloads": 31,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 33,
+          "downloads": 36,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
-          "downloads": 28,
+          "downloads": 30,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
@@ -143,7 +143,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-11T10:41:59.770Z",
+    "fetched": "2026-12-11T15:30:41.127Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -231,7 +231,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-11T10:41:59.811Z",
+    "fetched": "2026-12-11T15:30:41.170Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -283,7 +283,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-11T10:36:51.096Z",
+    "fetched": "2026-12-11T15:30:22.001Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -323,7 +323,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-11T10:41:59.851Z",
+    "fetched": "2026-12-11T15:30:41.504Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -369,7 +369,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-11T10:50:08.172Z",
+    "fetched": "2026-12-11T15:30:41.075Z",
     "latest": {
       "tag": "v1.1.2",
       "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
@@ -426,7 +426,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-11T10:50:06.904Z",
+    "fetched": "2026-12-11T15:30:40.830Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -438,7 +438,7 @@
           "name": "RetroCamKey.sis",
           "url": "https://github.com/manojanasuri16/RetroCamKey/releases/download/v0.1.0/RetroCamKey.sis",
           "size": 13452,
-          "downloads": 15,
+          "downloads": 16,
           "sha256": "cc0a3563765ab08356a9a8961a18831653d836a15cb7a97aaa434863045a5511"
         },
         {
@@ -460,7 +460,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-11T10:41:59.931Z",
+    "fetched": "2026-12-11T15:30:41.605Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
@@ -500,7 +500,7 @@
           "name": "SymbioLink.sis",
           "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/SymbioLink.sis",
           "size": 148856,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "c7dc093f442ea4f1417ec692fc43023dac218342af561746bcd66ea602fbc6c1"
         }
       ]
@@ -551,7 +551,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-11T10:50:06.492Z",
+    "fetched": "2026-12-11T15:30:40.786Z",
     "latest": {
       "tag": "v0.9.1",
       "name": "RetroBuds 0.9.1: Nokia 808 touch UI",
@@ -585,7 +585,7 @@
     ]
   },
   "manojanasuri16/RetroYTM": {
-    "fetched": "2026-12-11T10:41:59.891Z",
+    "fetched": "2026-12-11T15:30:41.556Z",
     "latest": {
       "tag": "v0.2.0",
       "name": "RetroYTM 0.2.0: music client for the Nokia 808",
@@ -597,14 +597,14 @@
           "name": "RetroYTM.sis",
           "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/v0.2.0/RetroYTM.sis",
           "size": 134048,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "563d4513c6d3f71bb3541a44cae879b060e65f392b1c5040caf2fd8995bdc224"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/v0.2.0/SHA256SUMS.txt",
           "size": 79,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "d2573c1496797d028f1475bd7e0363cff1c74eab6de7557fdba3c0c590b5fcfb"
         }
       ]
@@ -615,6 +615,40 @@
         "published": "2026-12-11T10:34:56Z",
         "body": "First public release of RetroYTM, an unofficial music client for the Nokia 808 PureView (Python for S60 2.0, touch).\n\n- Search (songs, videos, albums, artists, playlists), home and explore feeds, charts, moods and genres, albums, playlists, artists.\n- Plays whole songs. It streams the audio, saves it as .aac on the card, and starts playing after about 20 s of audio is in. The last 40 songs stay cached.\n- Song radio, play queue (play next, add to queue), next / previous / seek, volume.\n- Local library on the phone: likes, history, own playlists. No account, no sign-in.\n- HTTPS straight from the phone with RetroTLS 0.2.0 (no relay, no PC).\n- The player clients can be changed without a new release: edit E:\\Data\\RetroYTM\\clients.json.\n\nRequires Python for S60 2.0.0 (and Open C): install it first. It is not inside this SIS.\nAt the first start, pick an access point (Wi-Fi works best); the phone's default connection does not start on its own.\nThe SIS is self-signed. Song playback was tested on a real Nokia 808.\n\nUnofficial hobby client for personal use, not affiliated with the music service.\n",
         "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/v0.2.0"
+      }
+    ]
+  },
+  "manojanasuri16/RetroBattery": {
+    "fetched": "2026-12-11T15:30:40.740Z",
+    "latest": {
+      "tag": "v0.1.2",
+      "name": "RetroBattery 0.1.2: battery card for the Nokia 808 homescreen",
+      "published": "2026-12-11T15:29:24Z",
+      "body": "First release of RetroBattery, a battery card for the Nokia 808 PureView homescreen (Symbian Belle).\n\n- Big green battery percentage, a progress bar, and \"Charging\" while plugged in. Turns red at 15% or below.\n- Time remaining while unplugged. It learns your phone's real drain rate and saves it, so after the first discharge the estimate is right from the moment you unplug. The very first time it starts from a rough guess (a full charge = about 26 hours).\n- Starts by itself at every boot. Add the \"RetroBattery\" widget from the homescreen's widget list.\n\nInstall: open the .sis, answer Yes to \"not compatible with phone\" (the package has no platform check), install to phone memory, then restart the phone once.\n\nNokia 808 only: it uses Belle's homescreen publishing API, so it does nothing on the N79 or N82.\n\nTested on a white 808: the level and \"Charging\" display. The unplugged time estimate is not verified on the phone yet.\n",
+      "url": "https://github.com/manojanasuri16/RetroBattery/releases/tag/v0.1.2",
+      "assets": [
+        {
+          "name": "RetroBattery-0.1.2.sis",
+          "url": "https://github.com/manojanasuri16/RetroBattery/releases/download/v0.1.2/RetroBattery-0.1.2.sis",
+          "size": 9712,
+          "downloads": 0,
+          "sha256": "9d773cb6ada40da054c03b7d21113818dfd17a830f956b60a1f6950a05e55627"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroBattery/releases/download/v0.1.2/SHA256SUMS.txt",
+          "size": 89,
+          "downloads": 0,
+          "sha256": "8fbccbc05427b108a438a784700ce71a742b893f64be3ca656eb13b779247671"
+        }
+      ]
+    },
+    "history": [
+      {
+        "tag": "v0.1.2",
+        "published": "2026-12-11T15:29:24Z",
+        "body": "First release of RetroBattery, a battery card for the Nokia 808 PureView homescreen (Symbian Belle).\n\n- Big green battery percentage, a progress bar, and \"Charging\" while plugged in. Turns red at 15% or below.\n- Time remaining while unplugged. It learns your phone's real drain rate and saves it, so after the first discharge the estimate is right from the moment you unplug. The very first time it starts from a rough guess (a full charge = about 26 hours).\n- Starts by itself at every boot. Add the \"RetroBattery\" widget from the homescreen's widget list.\n\nInstall: open the .sis, answer Yes to \"not compatible with phone\" (the package has no platform check), install to phone memory, then restart the phone once.\n\nNokia 808 only: it uses Belle's homescreen publishing API, so it does nothing on the N79 or N82.\n\nTested on a white 808: the level and \"Charging\" display. The unplugged time estimate is not verified on the phone yet.\n",
+        "url": "https://github.com/manojanasuri16/RetroBattery/releases/tag/v0.1.2"
       }
     ]
   }

@@ -494,5 +494,16 @@
       "retrotls-s60:README.md",
       "pys60-toolbox:README.md"
     ]
+  },
+  {
+    "repo": "manojanasuri16/RetroBattery",
+    "kind": "app",
+    "linksTo": [
+      "manojanasuri16/symbian-dev-kit",
+      "/apps/retrobattery/"
+    ],
+    "linkedFrom": [
+      "src/content/apps/retrobattery.yaml"
+    ]
   }
 ]
