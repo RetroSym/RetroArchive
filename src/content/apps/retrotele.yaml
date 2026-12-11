@@ -9,7 +9,7 @@ category: messaging
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: manojanasuri16/RetroTele
-version: 0.22.0
+version: 0.22.1
 released: 2026-12-10
 added: 2026-11-22
 featured: true
@@ -22,7 +22,7 @@ tested:
   - device: n79
     status: works
     date: 2026-12-10
-    notes: 'Tested on a real Nokia N79 (0.22.0): voice calls in both directions with Telegram Desktop 7.2.9 over call library 7.0.0, clear audio both ways, DTLS handshake about 0.45 s. Not tested on the N82.'
+    notes: 'Tested on a real Nokia N79 (0.22.0): voice calls in both directions with Telegram Desktop 7.2.9 over call library 7.0.0, clear audio both ways, DTLS handshake about 0.45 s. 0.22.1 fixes silent outgoing mic on phones whose microphone uses other buffer sizes (reported on an N95 8GB, S60 3.1) and logs detailed mic diagnostics. Not tested on the N82.'
   - device: n79
     status: works
     date: 2026-11-24
