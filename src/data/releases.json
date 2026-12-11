@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-11T15:30:40.879Z",
+    "fetched": "2026-12-11T15:40:42.434Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-11T15:30:41.647Z",
+    "fetched": "2026-12-11T15:40:45.660Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -107,21 +107,21 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 31,
+          "downloads": 32,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 36,
+          "downloads": 37,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
-          "downloads": 30,
+          "downloads": 31,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
@@ -143,7 +143,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-11T15:30:41.127Z",
+    "fetched": "2026-12-11T15:40:43.805Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -231,7 +231,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-11T15:30:41.170Z",
+    "fetched": "2026-12-11T15:40:44.170Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -323,7 +323,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-11T15:30:41.504Z",
+    "fetched": "2026-12-11T15:40:44.534Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -369,7 +369,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-11T15:30:41.075Z",
+    "fetched": "2026-12-11T15:40:43.285Z",
     "latest": {
       "tag": "v1.1.2",
       "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
@@ -426,7 +426,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-11T15:30:40.830Z",
+    "fetched": "2026-12-11T15:40:41.997Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -460,7 +460,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-11T15:30:41.605Z",
+    "fetched": "2026-12-11T15:40:45.308Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
@@ -551,7 +551,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-11T15:30:40.786Z",
+    "fetched": "2026-12-11T15:40:41.587Z",
     "latest": {
       "tag": "v0.9.1",
       "name": "RetroBuds 0.9.1: Nokia 808 touch UI",
@@ -585,7 +585,7 @@
     ]
   },
   "manojanasuri16/RetroYTM": {
-    "fetched": "2026-12-11T15:30:41.556Z",
+    "fetched": "2026-12-11T15:40:44.897Z",
     "latest": {
       "tag": "v0.2.0",
       "name": "RetroYTM 0.2.0: music client for the Nokia 808",
@@ -619,7 +619,7 @@
     ]
   },
   "manojanasuri16/RetroBattery": {
-    "fetched": "2026-12-11T15:30:40.740Z",
+    "fetched": "2026-12-11T15:40:41.235Z",
     "latest": {
       "tag": "v0.1.2",
       "name": "RetroBattery 0.1.2: battery card for the Nokia 808 homescreen",

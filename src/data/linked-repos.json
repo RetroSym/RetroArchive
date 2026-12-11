@@ -505,5 +505,18 @@
     "linkedFrom": [
       "src/content/apps/retrobattery.yaml"
     ]
+  },
+  {
+    "repo": "manojanasuri16/belle-hswidget-gcce",
+    "kind": "library",
+    "linksTo": [
+      "manojanasuri16/RetroBattery",
+      "manojanasuri16/symbian-dev-kit"
+    ],
+    "linkedFrom": [
+      "src/data/opensource.json",
+      "src/content/apps/retrobattery.yaml",
+      "manojanasuri16/RetroBattery README.md"
+    ]
   }
 ]

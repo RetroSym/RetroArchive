@@ -41,4 +41,8 @@ description: |
 
   A small background program reads the battery, draws the card as a picture and publishes it through Belle's `wideimage` homescreen template. It has no window or menu. It is native C++, built with the S60 3rd Edition FP2 SDK and GCCE 3.4.3 plus a few workarounds for Belle's homescreen API, all documented in the repository.
 
+  ### Reusable parts of this app
+
+  - [belle-hswidget-gcce](https://github.com/manojanasuri16/belle-hswidget-gcce) 0.1.0: publishing Belle homescreen widgets from the S60 3rd FP2 SDK with GCCE 3.4.3.
+
   Source and build instructions are in the [GitHub repository](https://github.com/manojanasuri16/RetroBattery).

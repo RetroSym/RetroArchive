@@ -390,6 +390,27 @@
           "text": "No process or app list, no silent install, touch injection blocked; symcast --record not yet run on a phone."
         }
       ]
+    },
+    {
+      "name": "belle-hswidget-gcce",
+      "repo": "manojanasuri16/belle-hswidget-gcce",
+      "tagline": "Symbian Belle homescreen widgets from the S60 3rd FP2 SDK with GCCE 3.4.3",
+      "purpose": "A C bridge around Belle's HsWidgetPublisher, an STLport config fix for GCC 3.4, a script that adds the needed Belle SDK files to the FP2 SDK, an example mmp, and the findings that made it work (link libstdcpp not libstdcppv5, include order, template names).",
+      "language": "C++ (Symbian)",
+      "license": "MIT",
+      "usedBy": [
+        "retrobattery"
+      ],
+      "status": [
+        {
+          "level": "808",
+          "text": "Works on a real Nokia 808 inside RetroBattery 0.1.2: the wideimage widget appears on the homescreen and updates."
+        },
+        {
+          "level": "none",
+          "text": "Not tested on other Belle phones or with templates other than wideimage."
+        }
+      ]
     }
   ]
 }
