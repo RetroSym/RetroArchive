@@ -1,0 +1,41 @@
+name: Python for S60 2.0.0
+tagline: 'Nokia''s Python 2.5 runtime for S60, needed by the Nokia 808 touch apps'
+kind: runtime
+hostOs: [phone]
+author: Nokia (PyS60 open source project)
+license: Apache 2.0 and the Python licence
+version: 2.0.0
+added: 2026-12-11
+featured: false
+files:
+  - name: Python_2.0.0.sis
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/Python_2.0.0.sis
+    kind: sis
+    size: 2079104
+    sha256: ce320ce17703dd3cd473c3c51df57331301ade3eb8ad0644c86935dcf1b9ccbc
+    note: The runtime (package UID 0x20022EE8), copy with the fixed certificate
+  - name: pips.sis
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/pips.sis
+    kind: sis
+    size: 1220292
+    sha256: a58e80614b68a87cd4f95382dd4c8b2ee43789f5ad5629d69bee7ab38bb3b4d9
+    note: 'PIPS / Open C (UID 0x20013851): install first if the phone lacks it'
+description: |
+  **Python for S60 2.0.0** runs Python 2.5 scripts and apps. It is a separate runtime from [Python for S60 1.4.5](/sdks/pys60-runtime/) (Python 2.2), and apps are built for one or the other.
+
+  In this archive it is needed by the touch builds for the **Nokia 808 PureView**: [RetroYTM](/apps/retroytm/) (808 only) and the `*-pys60-2.0.sis` builds of [RetroSend](/apps/retrosend/), [SymbioLink](/apps/symbiolink/) and [RetroBuds](/apps/retrobuds/).
+
+  ### Files
+
+  - `Python_2.0.0.sis`: the runtime. This is the copy from `PyS60_binaries_certificate_error_fixed.zip`, because the certificate of the original release has expired. It was taken from Wayback Machine captures of garage.maemo.org, the project's old home.
+  - `pips.sis`: PIPS / Open C, which the runtime needs. It comes from the pymo project's `PyS60Dependencies` folder.
+
+  ### Install
+
+  1. If the phone lacks Open C, install `pips.sis` first.
+  2. Install `Python_2.0.0.sis`.
+  3. Install the app.
+
+  ### Tested
+
+  On the owner's Nokia 808 (Symbian Belle, firmware 112.020.0311), this `Python_2.0.0.sis` is installed, and RetroYTM, RetroSend and SymbioLink run on it. Whether `pips.sis` was needed on the 808 was not recorded. Nokia's release notes list S60 3rd Edition (all feature packs) and S60 5th Edition, not Belle. These files are third-party copies of Nokia's release and were not checked against a Nokia hash.

@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-11T10:37:40.522Z",
+    "fetched": "2026-12-11T10:41:59.551Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-11T10:37:40.943Z",
+    "fetched": "2026-12-11T10:41:59.970Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -143,7 +143,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-11T10:37:40.740Z",
+    "fetched": "2026-12-11T10:41:59.770Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -231,7 +231,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-11T10:37:40.778Z",
+    "fetched": "2026-12-11T10:41:59.811Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -323,7 +323,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-11T10:37:40.830Z",
+    "fetched": "2026-12-11T10:41:59.851Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -369,7 +369,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-11T10:37:40.704Z",
+    "fetched": "2026-12-11T10:41:59.728Z",
     "latest": {
       "tag": "v1.1.2",
       "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
@@ -426,7 +426,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-11T10:37:40.481Z",
+    "fetched": "2026-12-11T10:41:59.508Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -438,7 +438,7 @@
           "name": "RetroCamKey.sis",
           "url": "https://github.com/manojanasuri16/RetroCamKey/releases/download/v0.1.0/RetroCamKey.sis",
           "size": 13452,
-          "downloads": 14,
+          "downloads": 15,
           "sha256": "cc0a3563765ab08356a9a8961a18831653d836a15cb7a97aaa434863045a5511"
         },
         {
@@ -460,7 +460,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-11T10:37:40.906Z",
+    "fetched": "2026-12-11T10:41:59.931Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
@@ -551,7 +551,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-11T10:37:40.442Z",
+    "fetched": "2026-12-11T10:41:59.465Z",
     "latest": {
       "tag": "v0.9.1",
       "name": "RetroBuds 0.9.1: Nokia 808 touch UI",
@@ -585,7 +585,7 @@
     ]
   },
   "manojanasuri16/RetroYTM": {
-    "fetched": "2026-12-11T10:37:40.870Z",
+    "fetched": "2026-12-11T10:41:59.891Z",
     "latest": {
       "tag": "v0.2.0",
       "name": "RetroYTM 0.2.0: music client for the Nokia 808",

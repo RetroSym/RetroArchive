@@ -321,7 +321,8 @@
       "RetroArchive:src/content/sdks/easyhackkit.yaml",
       "RetroArchive:src/content/sdks/s60-3-2-sdk.yaml",
       "RetroArchive:src/content/sdks/s60-fp2-api-plugin-pack.yaml",
-      "RetroArchive:src/content/sdks/s60-3-1-sdk.yaml"
+      "RetroArchive:src/content/sdks/s60-3-1-sdk.yaml",
+      "RetroArchive:src/content/sdks/pys60-2-runtime.yaml"
     ]
   },
   {
@@ -335,7 +336,8 @@
       "RetroArchive:src/content/apps/ngage-symbian-9-3.yaml",
       "RetroArchive:src/content/apps/opera-mini.yaml",
       "RetroArchive:src/content/apps/snake-iii.yaml",
-      "RetroArchive:src/content/sdks/pys60-runtime.yaml"
+      "RetroArchive:src/content/sdks/pys60-runtime.yaml",
+      "RetroArchive:src/content/sdks/pys60-2-runtime.yaml"
     ]
   },
   {
