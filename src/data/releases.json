@@ -1,30 +1,43 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-11T08:55:20.494Z",
+    "fetched": "2026-12-11T09:32:36.156Z",
     "latest": {
-      "tag": "v1.4.1",
-      "name": "RetroSend 1.4.1: Nokia 808 touch UI",
-      "published": "2026-12-09T10:21:15Z",
-      "body": "Nokia 808 support and a new touch home screen.\n\n- New device hub: this phone in the middle, nearby LocalSend devices around it. Tap a device, then pick Photos, Videos, Music, Files, Contacts or Message. Incoming files get a full-screen Accept / Decline.\n- Touch works with the Python for S60 2.0 build (RetroSend-1.4.1-pys60-2.0.sis). The normal build keeps working through the Options menu and keys on the N79 and N82.\n- Memory card `F:` is offered as a folder on the 808.\n- Layout scales to the screen size (240x320 and 360x640).\n\nNot tested on a Nokia 808 yet. The 2.0 build needs the Python for S60 2.0 runtime installed first.\n",
-      "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.4.1",
+      "tag": "v1.4.2",
+      "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
+      "published": "2026-12-11T09:31:51Z",
+      "body": "Tested on a real Nokia 808 PureView (Belle) with the Python for S60 2.0 build, installed on E: (mass memory).\n\n**Fixes, mostly for the 808's big touch screen**\n- Text on RetroSend's own screens is measured, so names, status and buttons fit and no longer overlap or get cut.\n- The send/receive progress screen is dark like the rest of the app, with readable progress, speed and result text.\n- During a transfer, the menu shows Stop/Cancel and Hide again (it showed the \"Send photos\" items before).\n- About, Log and \"Can't send to a PC?\" open as scrollable pages instead of notes that were cut off.\n- Settings stays open after you switch an option, so you see the new value. \"Sort by file type\" shows ON/OFF.\n- Devices found by a scan appear on the main screen at once.\n- In the file lists, \"Send one file...\" sends the file (it used to open it in another app).\n- Add by IP fills in your Wi-Fi's address start, for example 192.168.1.\n- Videos also looks in E:\\DCIM, where the 808 camera saves.\n- Change Wi-Fi lists the network in use first. The main screen shows when browser sharing is on.\n\n**Which file**\n- `RetroSend-1.4.2.sis`: Python for S60 1.4.5 (N79, N82 and other S60 3rd Edition phones). Install Python for S60 1.4.5 first.\n- `RetroSend-1.4.2-pys60-2.0.sis`: Python for S60 2.0, with touch (Nokia 808). Install Python for S60 2.0 first.\n\nThe app no longer bundles Python for S60. If a phone with an older bundled install refuses the update (-30478), uninstall RetroSend first.\n",
+      "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.4.2",
       "assets": [
         {
-          "name": "RetroSend-1.4.1-pys60-2.0.sis",
-          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.1/RetroSend-1.4.1-pys60-2.0.sis",
-          "size": 55572,
-          "downloads": 3,
-          "sha256": "eab30404ae32d703ff734ddcff385accc8af55da7c897fe2cfb7037d6ed6ed6e"
+          "name": "RetroSend-1.4.2-pys60-2.0.sis",
+          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2-pys60-2.0.sis",
+          "size": 57420,
+          "downloads": 0,
+          "sha256": "41d070469654276ca7c97d6267f6fe4daa00da3231e049803c9b4fdcc4141706"
         },
         {
-          "name": "RetroSend-1.4.1.sis",
-          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.1/RetroSend-1.4.1.sis",
-          "size": 59728,
-          "downloads": 3,
-          "sha256": "5738cb6e71d73748bd206f3c396502419aa47d550026ebbdd1aebb1a9b107dca"
+          "name": "RetroSend-1.4.2.sis",
+          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2.sis",
+          "size": 61576,
+          "downloads": 0,
+          "sha256": "0311b407d3736c9f54f67f80d38533c692526e3deed38fae6175e258f0a45eeb"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.2/SHA256SUMS.txt",
+          "size": 182,
+          "downloads": 0,
+          "sha256": "615cd548afdfd7f6c1cc108525a8dfe163d42a2329ccdb19a2eb2687c4dbe585"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v1.4.2",
+        "published": "2026-12-11T09:31:51Z",
+        "body": "Tested on a real Nokia 808 PureView (Belle) with the Python for S60 2.0 build, installed on E: (mass memory).\n\n**Fixes, mostly for the 808's big touch screen**\n- Text on RetroSend's own screens is measured, so names, status and buttons fit and no longer overlap or get cut.\n- The send/receive progress screen is dark like the rest of the app, with readable progress, speed and result text.\n- During a transfer, the menu shows Stop/Cancel and Hide again (it showed the \"Send photos\" items before).\n- About, Log and \"Can't send to a PC?\" open as scrollable pages instead of notes that were cut off.\n- Settings stays open after you switch an option, so you see the new value. \"Sort by file type\" shows ON/OFF.\n- Devices found by a scan appear on the main screen at once.\n- In the file lists, \"Send one file...\" sends the file (it used to open it in another app).\n- Add by IP fills in your Wi-Fi's address start, for example 192.168.1.\n- Videos also looks in E:\\DCIM, where the 808 camera saves.\n- Change Wi-Fi lists the network in use first. The main screen shows when browser sharing is on.\n\n**Which file**\n- `RetroSend-1.4.2.sis`: Python for S60 1.4.5 (N79, N82 and other S60 3rd Edition phones). Install Python for S60 1.4.5 first.\n- `RetroSend-1.4.2-pys60-2.0.sis`: Python for S60 2.0, with touch (Nokia 808). Install Python for S60 2.0 first.\n\nThe app no longer bundles Python for S60. If a phone with an older bundled install refuses the update (-30478), uninstall RetroSend first.\n",
+        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.4.2"
+      },
       {
         "tag": "v1.4.1",
         "published": "2026-12-09T10:21:15Z",
@@ -78,17 +91,11 @@
         "published": "2026-11-21T12:26:36Z",
         "body": "> **Outdated, use the [latest release](https://github.com/manojanasuri16/RetroSend/releases/latest).** The combined \"with-Python\" package listed below was removed: replacing it could also remove Python for S60, so every Python app stopped opening. Install Python for S60 and RetroSend as two separate files instead.\n\n### New in 1.1.0\n- **Photo grid:** \"Send a photo\" opens a thumbnail grid. Mark photos with the centre key. Switch to the list view in Options.\n- **Send a whole folder** (Options → Mark whole folder). The folder structure is kept on the other device.\n- **Send contacts** as a `.vcf` file.\n- **Browser sharing:** turn it on in the Receive tab, then open `http://<phone-ip>:53317/` in any browser on the same Wi-Fi to download shared files, or to upload files and text to the phone. No app needed on the other side.\n- **Open received files** in the phone's own viewer or player, plus a **Received files** list of the last 30.\n- **Received photos, music and videos** are saved to `E:\\Images`, `E:\\Music` and `E:\\Videos`, so Gallery and the Music player find them (can be switched off).\n- **Remembers devices** after a restart and re-checks their addresses. Options for each device include *Forget*.\n- **Speed and time left** while sending or receiving.\n- **Cancel sending / Stop receiving** as the first Options item during a transfer.\n- The version is shown under Receive → About.\n\n### Which file do I need?\n| File | What it is |\n|---|---|\n| **`RetroSend-1.1.0-S60v3-with-Python.sis`** | **Install this one.** RetroSend plus Nokia's Python for S60 1.4.5 runtime. |\n| `RetroSend-1.1.0-S60v3.sis` | The app alone, if Python for S60 1.4.5 is already installed. |\n| `retrosend-1.1.0.py` | Script version for the Python Script Shell. |\n| `PythonForS60_1_4_5_3rdEd.sis` | Nokia's runtime alone, unchanged. |\n\nUpgrading from 1.0.0: install over it. Install notes and troubleshooting are in the [README](https://github.com/manojanasuri16/RetroSend#readme).\n\n",
         "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.1.0"
-      },
-      {
-        "tag": "v1.0.0",
-        "published": "2026-11-21T12:07:28Z",
-        "body": "> **Outdated, use the [latest release](https://github.com/manojanasuri16/RetroSend/releases/latest).** The combined \"with-Python\" package listed below was removed: replacing it could also remove Python for S60, so every Python app stopped opening. Install Python for S60 and RetroSend as two separate files instead.\n\nFirst release of **RetroSend**: send and receive files and text between a Nokia S60 3rd Edition phone (tested on a Nokia N79) and the [LocalSend](https://localsend.org) app on Android, iPhone, Windows, macOS or Linux, over Wi-Fi.\n\n### Which file do I need?\n| File | What it is |\n|---|---|\n| **`RetroSend-1.0.0-S60v3-with-Python.sis`** | **Install this one.** RetroSend plus Nokia's Python for S60 1.4.5 runtime in a single package. |\n| `RetroSend-1.0.0-S60v3.sis` | The app alone, if Python for S60 1.4.5 is already installed. |\n| `retrosend-1.0.0.py` | The same app as a script, for the Python Script Shell (shows errors on screen). |\n| `PythonForS60_1_4_5_3rdEd.sis` | Nokia's Python for S60 1.4.5 runtime alone, unchanged from SourceForge. |\n| `SHA256SUMS.txt` | Checksums. |\n\n### Install\n1. On the phone, open **App. mgr. → Options → Settings**. Set *Software installation* to **All** and *Online certificate check* to **Off**.\n2. Copy the `.sis` to the phone and open it in File manager. Accept the one \"untrusted supplier\" warning (RetroSend is self-signed).\n3. If you get **\"Certificate expired\"** (Nokia's runtime certificate is old), set the phone's date to 2009, install, then set it back.\n4. On the other device, turn **Encryption off** in LocalSend's settings.\n\n### Features\n- Send photos, videos, music, any file or text; **multi-select** across folders\n- Picker **previews**: camera thumbnails, MP3 album art and tags, video length\n- Receive one or many files (Accept prompt or auto-accept) and text messages\n- Automatic device discovery (multicast plus a local network sweep), or add by IP\n- Send | Receive tabs; asks for Wi-Fi once; no permission pop-ups while running\n\nSee the [README](https://github.com/manojanasuri16/RetroSend#readme) for usage and troubleshooting, and [docs/PYS60-NOTES.md](https://github.com/manojanasuri16/RetroSend/blob/main/docs/PYS60-NOTES.md) for the Python for S60 pitfalls solved along the way.\n\n",
-        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.0.0"
       }
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-11T08:55:21.673Z",
+    "fetched": "2026-12-11T09:32:17.606Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -136,7 +143,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-11T08:55:21.316Z",
+    "fetched": "2026-12-11T09:32:36.385Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -224,7 +231,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-11T08:55:21.373Z",
+    "fetched": "2026-12-11T09:32:36.426Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -276,7 +283,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-10T14:33:02.774Z",
+    "fetched": "2026-12-11T09:32:09.664Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -316,7 +323,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-11T08:55:21.463Z",
+    "fetched": "2026-12-11T09:32:36.465Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -362,7 +369,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-11T08:55:21.266Z",
+    "fetched": "2026-12-11T09:32:36.343Z",
     "latest": {
       "tag": "v1.1.2",
       "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
@@ -419,7 +426,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-11T08:55:20.448Z",
+    "fetched": "2026-12-11T09:32:36.112Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -453,7 +460,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-11T08:55:21.594Z",
+    "fetched": "2026-12-11T09:32:36.508Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
@@ -465,35 +472,35 @@
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/SHA256SUMS.txt",
           "size": 271,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "1fd85f2d15c3f91b719fedf503e99178ac4030dbf2cdb4f293063a7c18945f10"
         },
         {
           "name": "symbiolink-0.7.4-py3-none-any.whl",
           "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/symbiolink-0.7.4-py3-none-any.whl",
           "size": 380991,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "f9d02f7353d693215c0e2851a2740f5137c82767696f2d4430eac2bb9ae26d9a"
         },
         {
           "name": "symbiolink-0.7.4.tar.gz",
           "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/symbiolink-0.7.4.tar.gz",
           "size": 5004116,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "3f06b170e0a171cbe0fb42b56e12265e204f00c7318bcda602c76e62cc188247"
         },
         {
           "name": "SymbioLink-pys60-2.0.sis",
           "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/SymbioLink-pys60-2.0.sis",
           "size": 149228,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "1bdf59e10d3687f792c2f60d209916c90f40b844e0a0627cd0dd0623ef499270"
         },
         {
           "name": "SymbioLink.sis",
           "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/SymbioLink.sis",
           "size": 148856,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "c7dc093f442ea4f1417ec692fc43023dac218342af561746bcd66ea602fbc6c1"
         }
       ]
@@ -544,7 +551,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-11T08:55:20.406Z",
+    "fetched": "2026-12-11T09:32:36.065Z",
     "latest": {
       "tag": "v0.9.1",
       "name": "RetroBuds 0.9.1: Nokia 808 touch UI",

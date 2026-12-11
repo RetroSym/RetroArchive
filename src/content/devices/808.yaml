@@ -134,9 +134,9 @@ notes: |
 
   **Nothing here has been tested on a Nokia 808.** I do not own one yet. Every statement below about running our apps on it comes from the code and the repos' notes, not from a phone.
 
-  **Our apps with 808 support (SymbioLink is tested on an 808; the others are untested on hardware):**
+  **Our apps with 808 support (SymbioLink and RetroSend are tested on an 808; the others are untested on hardware):**
 
-  - [RetroSend](/apps/retrosend/) 1.4.1: touch device hub, full-screen Accept / Decline, memory card `F:` offered as a folder.
+  - [RetroSend](/apps/retrosend/) 1.4.2 (tested on an 808): touch device hub, full-screen Accept / Decline, memory card `F:` offered as a folder.
   - [RetroSync](/apps/retrosync/) native app 1.0.7: touch home screen with a progress ring, folder tiles and a first-run wizard.
   - [SymbioLink](/apps/symbiolink/) 0.7.4: **tested on an 808** (firmware 112.020.0311) over USB and Wi-Fi: screenshots, files, taps, swipes, keys, typing, and the touch UI of the PyS60 2.0 build.
   - [RetroBuds](/apps/retrobuds/) 0.9.1: touch UI for the 360x640 screen.
