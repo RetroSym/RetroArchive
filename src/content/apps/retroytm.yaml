@@ -1,0 +1,57 @@
+name: RetroYTM
+tagline: 'Unofficial music client for the Nokia 808: search, feeds, radio and a local library'
+summary: 'Streams and plays whole songs on the Nokia 808 over HTTPS, with no relay: search, feeds, albums, radio, queue and a library kept on the phone. Nokia 808 only: needs the Python for S60 2.0 runtime and Wi-Fi or data. Unofficial.'
+kind: app
+source: mine
+platform: symbian
+runtime: pys60
+category: media
+author: Manoj Anasuri
+authorUrl: https://github.com/manojanasuri16
+license: MIT
+repo: manojanasuri16/RetroYTM
+version: 0.2.0
+released: 2026-12-11
+added: 2026-12-11
+featured: true
+icon: retroytm/icon.png
+screenshots: [retroytm/1.png, retroytm/2.png, retroytm/3.png, retroytm/4.png, retroytm/5.png, retroytm/6.png]
+requires: []
+signing: self-signed
+capabilities: [LocalServices, NetworkServices, ReadUserData, WriteUserData, UserEnvironment]
+tested:
+  - device: '808'
+    status: works
+    notes: '0.2.0 plays songs on a real Nokia 808 (owner''s test, 2026-12-11). Earlier checks on the same phone: HTTPS API calls and thumbnails over a Wi-Fi access point.'
+installNotes:
+  - '**Nokia 808 only. Requires the Python for S60 2.0.0 runtime (and Open C, `pips.sis`): install it first.** It is not bundled. See the [Nokia 808 page](/devices/808/) for the PyS60 2.0 notes. It does not run on Python for S60 1.4.5 (N79, N82).'
+  - 'Install **RetroYTM.sis**. It is self-signed: allow installs of all software in App. mgr. settings and accept the warning. The 808 refuses silent installs from a PC, so open the file on the phone.'
+  - 'At the first start, pick the access point (Wi-Fi works best). The 808''s default connection does not start on its own; change it later in Library, Options, Access point.'
+knownIssues:
+  - 'Unofficial hobby client for personal use, not made or endorsed by the music service. It can stop working when the service changes; the player clients can then be changed in `E:\Data\RetroYTM\clients.json` without a new release.'
+  - 'The first song after a start takes a few seconds longer: the app fetches a ~700 KB page once to start a session (kept for 6 hours).'
+  - 'If a song falls back to a direct stream that the server cuts short, only its start plays ("Only the start of this song is available").'
+  - 'Touch UI for the 360x640 screen only. Other phones with Python for S60 2.0 are untested.'
+description: |
+  **RetroYTM** is an unofficial music client for the **Nokia 808 PureView**, written in Python for S60 2.0. It talks HTTPS straight to the music service from the phone with [RetroTLS](https://github.com/manojanasuri16/retrotls-s60), with no relay or PC in between. Inspired by the desktop client ytm-rs. No account and no sign-in: your library stays on the phone.
+
+  ### Features
+
+  - Search songs, videos, albums, artists and playlists.
+  - Home and Explore feeds, new releases, charts, moods and genres.
+  - Album, playlist and artist pages; song radio.
+  - **Whole songs.** The app streams the audio, saves it as `.aac` on the card and starts playing after about 20 seconds of audio. The last 40 songs stay cached.
+  - Play queue (play next, add to queue), next, previous, seek and volume; full-screen now playing.
+  - Local library: liked songs, history and your own playlists.
+  - Dark touch UI with Home, Explore and Library tabs, mini player, long press for the song menu.
+
+  ### Status
+
+  Version 0.2.0 plays songs on a real Nokia 808. The core was also tested on a PC against the live service. The screenshots are **PC previews** rendered from the app's own drawing code with live data, not photos of the phone.
+
+  ### Reusable parts of this app
+
+  - [retrotls-s60](https://github.com/manojanasuri16/retrotls-s60) 0.2.0: HTTPS for PyS60, now with headers, POST, Range and a PyS60 2.0 build (`kf_retrotls.pyd`).
+  - [pys60-toolbox](https://github.com/manojanasuri16/pys60-toolbox) 0.2.0: `py25/rjson.py` (JSON for Python 2.5), `py25/adts.py` (AAC in MP4 to ADTS, HLS packed audio) and a Python 2.5 checker.
+
+  Source and build instructions are in the [GitHub repository](https://github.com/manojanasuri16/RetroYTM).

@@ -286,6 +286,7 @@
       "RetroSend",
       "RetroTele",
       "RetroTorch",
+      "RetroYTM",
       "site:https://manojanasuri16.github.io/RetroArchive/",
       "symbian-s60v3-toolchain",
       "symbian-unlock-guide"
@@ -294,9 +295,12 @@
       "RetroArchive:src/content/apps/retrosend.yaml",
       "RetroArchive:src/content/apps/retrotele.yaml",
       "RetroArchive:src/content/apps/retrotorch.yaml",
+      "RetroArchive:src/content/apps/retroytm.yaml",
+      "RetroArchive:src/data/opensource.json",
       "RetroSend:README.md",
       "RetroTele:README.md",
       "RetroTorch:README.md",
+      "RetroYTM:README.md",
       "mtproto-py22:README.md",
       "symbian-s60v3-media-notes:README.md",
       "symbian-s60v3-toolchain:README.md"
@@ -432,12 +436,15 @@
     "repo": "manojanasuri16/retrotls-s60",
     "kind": "library",
     "linksTo": [
-      "manojanasuri16/RetroStore"
+      "manojanasuri16/RetroStore",
+      "manojanasuri16/RetroYTM"
     ],
     "linkedFrom": [
+      "manojanasuri16/RetroStore README.md",
+      "manojanasuri16/RetroYTM README.md",
       "src/content/apps/retrostore.yaml",
-      "src/data/opensource.json",
-      "manojanasuri16/RetroStore README.md"
+      "src/content/apps/retroytm.yaml",
+      "src/data/opensource.json"
     ]
   },
   {
@@ -468,6 +475,22 @@
     "linkedFrom": [
       "src/content/apps/retrobuds.yaml",
       "src/content/devices/808.yaml"
+    ]
+  },
+  {
+    "repo": "manojanasuri16/RetroYTM",
+    "kind": "app",
+    "linksTo": [
+      "retrotls-s60",
+      "pys60-toolbox",
+      "symbian-s60v3-toolchain",
+      "SymbioLink"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/content/apps/retroytm.yaml",
+      "RetroArchive:src/content/devices/808.yaml",
+      "retrotls-s60:README.md",
+      "pys60-toolbox:README.md"
     ]
   }
 ]

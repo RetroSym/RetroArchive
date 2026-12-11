@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-11T09:32:36.156Z",
+    "fetched": "2026-12-11T10:37:40.522Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -12,21 +12,21 @@
           "name": "RetroSend-1.4.2-pys60-2.0.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2-pys60-2.0.sis",
           "size": 57420,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "41d070469654276ca7c97d6267f6fe4daa00da3231e049803c9b4fdcc4141706"
         },
         {
           "name": "RetroSend-1.4.2.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2.sis",
           "size": 61576,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "0311b407d3736c9f54f67f80d38533c692526e3deed38fae6175e258f0a45eeb"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.2/SHA256SUMS.txt",
           "size": 182,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "615cd548afdfd7f6c1cc108525a8dfe163d42a2329ccdb19a2eb2687c4dbe585"
         }
       ]
@@ -95,7 +95,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-11T09:32:17.606Z",
+    "fetched": "2026-12-11T10:37:40.943Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -107,21 +107,21 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 24,
+          "downloads": 27,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 30,
+          "downloads": 33,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
-          "downloads": 25,
+          "downloads": 28,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
@@ -143,7 +143,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-11T09:32:36.385Z",
+    "fetched": "2026-12-11T10:37:40.740Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -231,7 +231,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-11T09:32:36.426Z",
+    "fetched": "2026-12-11T10:37:40.778Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -283,7 +283,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-11T09:32:09.664Z",
+    "fetched": "2026-12-11T10:36:51.096Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -323,7 +323,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-11T09:32:36.465Z",
+    "fetched": "2026-12-11T10:37:40.830Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -369,7 +369,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-11T09:32:36.343Z",
+    "fetched": "2026-12-11T10:37:40.704Z",
     "latest": {
       "tag": "v1.1.2",
       "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
@@ -426,7 +426,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-11T09:32:36.112Z",
+    "fetched": "2026-12-11T10:37:40.481Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -438,7 +438,7 @@
           "name": "RetroCamKey.sis",
           "url": "https://github.com/manojanasuri16/RetroCamKey/releases/download/v0.1.0/RetroCamKey.sis",
           "size": 13452,
-          "downloads": 13,
+          "downloads": 14,
           "sha256": "cc0a3563765ab08356a9a8961a18831653d836a15cb7a97aaa434863045a5511"
         },
         {
@@ -460,7 +460,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-11T09:32:36.508Z",
+    "fetched": "2026-12-11T10:37:40.906Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
@@ -551,7 +551,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-11T09:32:36.065Z",
+    "fetched": "2026-12-11T10:37:40.442Z",
     "latest": {
       "tag": "v0.9.1",
       "name": "RetroBuds 0.9.1: Nokia 808 touch UI",
@@ -581,6 +581,40 @@
         "published": "2026-12-09T10:24:53Z",
         "body": "Galaxy Buds client for Nokia N79, N82 and 808 (Python for S60).\n\n- Home with battery rings around the earbuds and one big noise-control button (ANC, Ambient, Off). Sound page with 6 EQ presets, voice detect and ambient amplify. Find my earbuds with a big Start / Stop.\n- Touch works with the Python for S60 2.0 build (RetroBuds-0.9.1-pys60-2.0.sis, needs the 2.0 runtime). The normal build works with keys and the Options menu on 1.4.5.\n- Bluetooth scan and pairing use a native module (btscan) in both builds.\n\nNot tested on a Nokia 808 yet. Noise-control audible effect and the 2.0 build on real hardware are unconfirmed.\n",
         "url": "https://github.com/manojanasuri16/RetroBuds/releases/tag/v0.9.1"
+      }
+    ]
+  },
+  "manojanasuri16/RetroYTM": {
+    "fetched": "2026-12-11T10:37:40.870Z",
+    "latest": {
+      "tag": "v0.2.0",
+      "name": "RetroYTM 0.2.0: music client for the Nokia 808",
+      "published": "2026-12-11T10:34:56Z",
+      "body": "First public release of RetroYTM, an unofficial music client for the Nokia 808 PureView (Python for S60 2.0, touch).\n\n- Search (songs, videos, albums, artists, playlists), home and explore feeds, charts, moods and genres, albums, playlists, artists.\n- Plays whole songs. It streams the audio, saves it as .aac on the card, and starts playing after about 20 s of audio is in. The last 40 songs stay cached.\n- Song radio, play queue (play next, add to queue), next / previous / seek, volume.\n- Local library on the phone: likes, history, own playlists. No account, no sign-in.\n- HTTPS straight from the phone with RetroTLS 0.2.0 (no relay, no PC).\n- The player clients can be changed without a new release: edit E:\\Data\\RetroYTM\\clients.json.\n\nRequires Python for S60 2.0.0 (and Open C): install it first. It is not inside this SIS.\nAt the first start, pick an access point (Wi-Fi works best); the phone's default connection does not start on its own.\nThe SIS is self-signed. Song playback was tested on a real Nokia 808.\n\nUnofficial hobby client for personal use, not affiliated with the music service.\n",
+      "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/v0.2.0",
+      "assets": [
+        {
+          "name": "RetroYTM.sis",
+          "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/v0.2.0/RetroYTM.sis",
+          "size": 134048,
+          "downloads": 0,
+          "sha256": "563d4513c6d3f71bb3541a44cae879b060e65f392b1c5040caf2fd8995bdc224"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/v0.2.0/SHA256SUMS.txt",
+          "size": 79,
+          "downloads": 0,
+          "sha256": "d2573c1496797d028f1475bd7e0363cff1c74eab6de7557fdba3c0c590b5fcfb"
+        }
+      ]
+    },
+    "history": [
+      {
+        "tag": "v0.2.0",
+        "published": "2026-12-11T10:34:56Z",
+        "body": "First public release of RetroYTM, an unofficial music client for the Nokia 808 PureView (Python for S60 2.0, touch).\n\n- Search (songs, videos, albums, artists, playlists), home and explore feeds, charts, moods and genres, albums, playlists, artists.\n- Plays whole songs. It streams the audio, saves it as .aac on the card, and starts playing after about 20 s of audio is in. The last 40 songs stay cached.\n- Song radio, play queue (play next, add to queue), next / previous / seek, volume.\n- Local library on the phone: likes, history, own playlists. No account, no sign-in.\n- HTTPS straight from the phone with RetroTLS 0.2.0 (no relay, no PC).\n- The player clients can be changed without a new release: edit E:\\Data\\RetroYTM\\clients.json.\n\nRequires Python for S60 2.0.0 (and Open C): install it first. It is not inside this SIS.\nAt the first start, pick an access point (Wi-Fi works best); the phone's default connection does not start on its own.\nThe SIS is self-signed. Song playback was tested on a real Nokia 808.\n\nUnofficial hobby client for personal use, not affiliated with the music service.\n",
+        "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/v0.2.0"
       }
     ]
   }

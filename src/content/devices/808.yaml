@@ -136,12 +136,13 @@ notes: |
 
   **Check the flash chip.** Many 808s die from a failing Hynix flash chip (NAND death); Toshiba ones hold up. Use [PhoNetInfo](/apps/phonetinfo/) and the [808 NAND chip guide](/guides/check-808-nand-chip/) to see which one yours has. The owner's 808 has a Toshiba chip (MID 17, PNM 016G4B).
 
-  **Our apps with 808 support (SymbioLink and RetroSend are tested on an 808; the others are untested on hardware):**
+  **Our apps with 808 support (SymbioLink, RetroSend and RetroYTM are tested on an 808; the others are untested on hardware):**
 
   - [RetroSend](/apps/retrosend/) 1.4.2 (tested on an 808): touch device hub, full-screen Accept / Decline, memory card `F:` offered as a folder.
   - [RetroSync](/apps/retrosync/) native app 1.0.7: touch home screen with a progress ring, folder tiles and a first-run wizard.
   - [SymbioLink](/apps/symbiolink/) 0.7.4: **tested on an 808** (firmware 112.020.0311) over USB and Wi-Fi: screenshots, files, taps, swipes, keys, typing, and the touch UI of the PyS60 2.0 build.
   - [RetroBuds](/apps/retrobuds/) 0.9.1: touch UI for the 360x640 screen.
+  - [RetroYTM](/apps/retroytm/) 0.2.0 (**808 only**, tested on an 808): unofficial music client that streams and plays whole songs, made for the 808's touch screen and Python for S60 2.0 only (no 1.4.5 build).
 
   **Touch needs Python for S60 2.0.** The 808 has no keypad, so the touch UI lives in the separate `*-pys60-2.0.sis` builds. They need the **Python for S60 2.0** runtime (Python 2.5) instead of the 1.4.5 runtime. `Python_2.0.0.sis` installs and runs on the 808 (checked with SymbioLink 0.7.4). The normal builds target S60 3rd Edition with Python for S60 1.4.5 and work through keys and the Options menu, which is awkward without a keypad. Install only one app file of each pair.
 

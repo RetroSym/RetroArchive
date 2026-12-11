@@ -244,19 +244,24 @@
     {
       "name": "pys60-toolbox",
       "repo": "manojanasuri16/pys60-toolbox",
-      "tagline": "PyS60 1.4.5 toolbox: memory-card install fix and Python 2.2 checkers",
-      "purpose": "rscfix, a tiny installer-run program that lets a PyS60 app work when installed on the memory card, two checkers that catch Python 2.2 syntax and integer traps, and notes on Python 2.2 and PyS60.",
+      "tagline": "PyS60 toolbox: memory-card install fix, Python 2.2 checkers and Python for S60 2.0 helpers",
+      "purpose": "rscfix, a tiny installer-run program that lets a PyS60 app work when installed on the memory card, two checkers that catch Python 2.2 syntax and integer traps, notes on Python 2.2 and PyS60, and for Python for S60 2.0 (Python 2.5): a JSON module without recursion, a streaming AAC-in-MP4 to ADTS converter with HLS packed-audio helpers, and a Python 2.5 source checker.",
       "language": "Symbian C++ and Python",
       "license": "MIT",
       "usedBy": [
         "retrotele",
         "retrosend",
-        "retrotorch"
+        "retrotorch",
+        "retroytm"
       ],
       "status": [
         {
           "level": "n79",
           "text": "rscfix verified on a N79 with the app on the memory card; shipped in RetroSend, RetroTorch and RetroTele. The rebuild from this layout compiles but was not re-installed on a phone."
+        },
+        {
+          "level": "808",
+          "text": "The Python for S60 2.0 helpers (py25/) run on a Nokia 808 inside RetroYTM 0.2.0; 8 PC tests pass on Python 2.7 and 3."
         },
         {
           "level": "none",
@@ -334,12 +339,13 @@
     {
       "name": "retrotls-s60",
       "repo": "manojanasuri16/retrotls-s60",
-      "tagline": "TLS 1.2 HTTPS downloads for Symbian S60 3rd Edition",
-      "purpose": "A Python for S60 module (retrotls.pyd) and portable C core built on BearSSL 0.6, so old Nokia phones can download from GitHub and other modern HTTPS sites without a relay: six built-in root CAs, hostname and expiry checks, redirects, chunked bodies, worker-thread downloads with progress and cancel.",
-      "language": "C, C++ (Symbian), Python 2.2",
+      "tagline": "TLS 1.2 HTTPS for Symbian S60 3rd Edition and Python for S60 2.0",
+      "purpose": "A Python for S60 module (retrotls.pyd, and kf_retrotls.pyd for PyS60 2.0) and portable C core built on BearSSL 0.6, so old Nokia phones can use GitHub and other modern HTTPS sites without a relay: eight built-in root CAs, hostname and expiry checks, redirects, chunked bodies, extra headers, POST bodies, Range requests and append mode, worker-thread transfers with progress and cancel.",
+      "language": "C, C++ (Symbian), Python 2.2 / 2.5",
       "license": "MIT (BearSSL: MIT)",
       "usedBy": [
-        "retrostore"
+        "retrostore",
+        "retroytm"
       ],
       "status": [
         {
@@ -347,8 +353,12 @@
           "text": "Verified on a real Nokia N79: github.io and GitHub release downloads (with the redirect), expired and wrong-host certificates refused, and RetroStore 0.7.0 downloads up to 2 MB."
         },
         {
+          "level": "808",
+          "text": "kf_retrotls.pyd (0.2.0) carries RetroYTM's API calls, thumbnails and song downloads on a real Nokia 808."
+        },
+        {
           "level": "pc",
-          "text": "11 PC tests against the real servers and badssl.com, byte-identical to curl."
+          "text": "14 PC tests against the real servers and badssl.com (0.2.0 adds Range, POST JSON and a JPEG download), byte-identical to curl."
         },
         {
           "level": "none",
