@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-11T00:44:42.807Z",
+    "fetched": "2026-12-11T08:55:20.494Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroSend 1.4.1: Nokia 808 touch UI",
@@ -88,7 +88,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-11T00:44:45.607Z",
+    "fetched": "2026-12-11T08:55:21.673Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -136,7 +136,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-11T00:44:44.032Z",
+    "fetched": "2026-12-11T08:55:21.316Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -148,14 +148,14 @@
           "name": "RetroTele.sis",
           "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.22.1/RetroTele.sis",
           "size": 1600372,
-          "downloads": 0,
+          "downloads": 2,
           "sha256": "9a0c93659052b07a665d0cbd63ee68106b7bb804f163b97f6d32a2351a39ccc4"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.22.1/SHA256SUMS.txt",
           "size": 80,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "2b1d403e02d51fa9896a0c308d50d56e4c5e49ec51327ddb227cab3f5a9c8440"
         }
       ]
@@ -224,7 +224,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-11T00:44:44.442Z",
+    "fetched": "2026-12-11T08:55:21.373Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -316,7 +316,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-11T00:44:44.828Z",
+    "fetched": "2026-12-11T08:55:21.463Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -362,7 +362,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-11T00:44:43.646Z",
+    "fetched": "2026-12-11T08:55:21.266Z",
     "latest": {
       "tag": "v1.1.2",
       "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
@@ -419,7 +419,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-11T00:44:42.374Z",
+    "fetched": "2026-12-11T08:55:20.448Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -453,45 +453,64 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-11T00:44:45.234Z",
+    "fetched": "2026-12-11T08:55:21.594Z",
     "latest": {
-      "tag": "v0.7.2",
-      "name": "v0.7.2",
-      "published": "2026-12-09T10:22:09Z",
-      "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.6...v0.7.2",
-      "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.7.2",
+      "tag": "v0.7.4",
+      "name": "v0.7.4",
+      "published": "2026-12-11T08:52:51Z",
+      "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.7.3...v0.7.4",
+      "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.7.4",
       "assets": [
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.2/SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/SHA256SUMS.txt",
           "size": 271,
           "downloads": 0,
-          "sha256": "95c1e5e74f73aefca559bcf43d180097f460aa2fc7e4b5f490c06d52e2ff3755"
+          "sha256": "1fd85f2d15c3f91b719fedf503e99178ac4030dbf2cdb4f293063a7c18945f10"
         },
         {
-          "name": "symbiolink-0.7.2-py3-none-any.whl",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.2/symbiolink-0.7.2-py3-none-any.whl",
-          "size": 380285,
+          "name": "symbiolink-0.7.4-py3-none-any.whl",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/symbiolink-0.7.4-py3-none-any.whl",
+          "size": 380991,
           "downloads": 0,
-          "sha256": "79af524933bf01ac411c223ff89e919e9d0544d801c014cb4fdaba78e8127b49"
+          "sha256": "f9d02f7353d693215c0e2851a2740f5137c82767696f2d4430eac2bb9ae26d9a"
         },
         {
-          "name": "symbiolink-0.7.2.tar.gz",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.2/symbiolink-0.7.2.tar.gz",
-          "size": 5003316,
+          "name": "symbiolink-0.7.4.tar.gz",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/symbiolink-0.7.4.tar.gz",
+          "size": 5004116,
           "downloads": 0,
-          "sha256": "3b96da42fff450607487ea69937c6b1e125e91d2cbb404c4287dc076414011f4"
+          "sha256": "3f06b170e0a171cbe0fb42b56e12265e204f00c7318bcda602c76e62cc188247"
+        },
+        {
+          "name": "SymbioLink-pys60-2.0.sis",
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/SymbioLink-pys60-2.0.sis",
+          "size": 149228,
+          "downloads": 0,
+          "sha256": "1bdf59e10d3687f792c2f60d209916c90f40b844e0a0627cd0dd0623ef499270"
         },
         {
           "name": "SymbioLink.sis",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.2/SymbioLink.sis",
-          "size": 148500,
-          "downloads": 2,
-          "sha256": "1843da2756e559f0585a1a84ecd16c52a7d37545ab992326c0efbbceb987c05c"
+          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/SymbioLink.sis",
+          "size": 148856,
+          "downloads": 0,
+          "sha256": "c7dc093f442ea4f1417ec692fc43023dac218342af561746bcd66ea602fbc6c1"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v0.7.4",
+        "published": "2026-12-11T08:52:51Z",
+        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.7.3...v0.7.4",
+        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.7.4"
+      },
+      {
+        "tag": "v0.7.3",
+        "published": "2026-12-11T07:10:11Z",
+        "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.7.2...v0.7.3",
+        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.7.3"
+      },
       {
         "tag": "v0.7.2",
         "published": "2026-12-09T10:22:09Z",
@@ -525,7 +544,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-11T00:44:41.986Z",
+    "fetched": "2026-12-11T08:55:20.406Z",
     "latest": {
       "tag": "v0.9.1",
       "name": "RetroBuds 0.9.1: Nokia 808 touch UI",

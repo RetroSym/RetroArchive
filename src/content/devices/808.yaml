@@ -134,14 +134,14 @@ notes: |
 
   **Nothing here has been tested on a Nokia 808.** I do not own one yet. Every statement below about running our apps on it comes from the code and the repos' notes, not from a phone.
 
-  **Our apps with 808 support (all untested on hardware):**
+  **Our apps with 808 support (SymbioLink is tested on an 808; the others are untested on hardware):**
 
   - [RetroSend](/apps/retrosend/) 1.4.1: touch device hub, full-screen Accept / Decline, memory card `F:` offered as a folder.
   - [RetroSync](/apps/retrosync/) native app 1.0.7: touch home screen with a progress ring, folder tiles and a first-run wizard.
-  - [SymbioLink](/apps/symbiolink/) 0.7.2: finger touch and an 808 key profile in `symcast`, rotation-aware capture, a PyS60 2.0 build.
+  - [SymbioLink](/apps/symbiolink/) 0.7.4: **tested on an 808** (firmware 112.020.0311) over USB and Wi-Fi: screenshots, files, taps, swipes, keys, typing, and the touch UI of the PyS60 2.0 build.
   - [RetroBuds](/apps/retrobuds/) 0.9.1: touch UI for the 360x640 screen.
 
-  **Touch needs Python for S60 2.0.** The 808 has no keypad, so the touch UI lives in the separate `*-pys60-2.0.sis` builds. They need the **Python for S60 2.0** runtime (Python 2.5) and PIPS/Open C installed instead of the 1.4.5 runtime, and they are untested too. The normal builds target S60 3rd Edition with Python for S60 1.4.5 and work through keys and the Options menu, which is awkward without a keypad. Install only one app file of each pair.
+  **Touch needs Python for S60 2.0.** The 808 has no keypad, so the touch UI lives in the separate `*-pys60-2.0.sis` builds. They need the **Python for S60 2.0** runtime (Python 2.5) instead of the 1.4.5 runtime. `Python_2.0.0.sis` installs and runs on the 808 (checked with SymbioLink 0.7.4). The normal builds target S60 3rd Edition with Python for S60 1.4.5 and work through keys and the Options menu, which is awkward without a keypad. Install only one app file of each pair.
 
   **Building.** The [Nokia Symbian Belle SDK v1.0](/sdks/nokia-symbian-belle-sdk/) is listed as a pointer to archive.org only; it is not hosted here. The S60 3rd Edition toolchain on this site does not target Belle.
 
