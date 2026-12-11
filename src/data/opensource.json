@@ -354,7 +354,7 @@
         },
         {
           "level": "808",
-          "text": "kf_retrotls.pyd (0.2.0) carries RetroYTM's API calls, thumbnails and song downloads on a real Nokia 808."
+          "text": "On a real Nokia 808 (Symbian Belle): the PyS60 2.0 test app passes 4/4 (github.io download, GitHub release through the 302 redirect, expired and wrong-host certificates refused), and kf_retrotls.pyd carries RetroYTM's API calls, thumbnails and song downloads."
         },
         {
           "level": "pc",
