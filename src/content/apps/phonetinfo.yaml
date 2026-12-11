@@ -1,0 +1,42 @@
+name: PhoNetInfo
+tagline: Phone, network and memory info viewer, incl. the 808 flash chip check
+summary: 'Shows detailed phone, network, battery and memory info, including the Memory CID that tells you which flash chip your Nokia 808 has. Unsigned build: set Software installation to All first.'
+kind: app
+source: community
+platform: symbian
+runtime: native
+category: system
+author: Patrick Frei
+homepage: https://www.patrickfrei.ch/phonetinfo/
+license: Freeware
+version: "4.0.0"
+added: 2026-12-11
+signing: unsigned
+screenshots: [phonetinfo/1.png, phonetinfo/2.png, phonetinfo/3.png]
+files:
+  - name: PhoNetInfo-4.0.0.sis
+    url: https://github.com/manojanasuri16/RetroArchive-files/releases/download/phonetinfo-4.0.0/PhoNetInfo-4.0.0.sis
+    kind: sis
+    size: 120244
+    sha256: 58c9227af8ba93fd693c81e89b14e010abe1aacbd4f3e5a78c4e3f43e2ac5bd6
+    note: Unsigned build
+tested:
+  - device: '808'
+    firmware: 112.020.0311
+    status: works
+    notes: Installed and run on the site owner's Nokia 808; Memory CID read correctly.
+installNotes:
+  - 'In App. manager > Options > Settings, set *Software installation* to **All**, then open the .sis from File manager.'
+  - 'The developer notes that the date format should be set to dd/mm/yyyy (Settings > Date and time).'
+knownIssues:
+  - 'Third-party software; rights belong to the developer. See [About](/about/).'
+description: |
+  **PhoNetInfo** by Patrick Frei shows a long list of phone details: model, IMEI, firmware and OS versions, battery and charger state, network and SIM info, and the **Memory CID** of each drive.
+
+  The developer lists it for S60 3rd and 5th Edition, Symbian^3/Anna and Belle phones, including the Nokia 808 PureView. Nokia Store, where the signed build was sold, closed in 2015; this is the unsigned 4.0.0 build.
+
+  ### Main use here: the 808 flash chip check
+
+  The Memory CID line on the General page tells you who made the 808's built-in flash chip. Hynix chips are known to fail after years of use; Toshiba ones are not. See the [808 NAND chip guide](/guides/check-808-nand-chip/).
+
+  The screenshots are from the site owner's white 808: the Memory CID line reads `MID: 17 | OID: 256 | PNM: 016G4B`, which is Toshiba.

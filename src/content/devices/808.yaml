@@ -132,7 +132,9 @@ specsSource:
 notes: |
   The 808 PureView is the last big Symbian phone: a touch-only slab with a 41 MP sensor, running **Symbian Belle**. It belongs to the Symbian^3 family, not to S60 3rd Edition, so it is a different platform from the [N79](/devices/n79/) and [N82](/devices/n82/).
 
-  **Nothing here has been tested on a Nokia 808.** I do not own one yet. Every statement below about running our apps on it comes from the code and the repos' notes, not from a phone.
+  **Some apps here are tested on a real 808** (a white 808, firmware 112.020.0311); each app page says which. The rest of the statements below come from the code and the repos' notes.
+
+  **Check the flash chip.** Many 808s die from a failing Hynix flash chip (NAND death); Toshiba ones hold up. Use [PhoNetInfo](/apps/phonetinfo/) and the [808 NAND chip guide](/guides/check-808-nand-chip/) to see which one yours has. The owner's 808 has a Toshiba chip (MID 17, PNM 016G4B).
 
   **Our apps with 808 support (SymbioLink and RetroSend are tested on an 808; the others are untested on hardware):**
 
