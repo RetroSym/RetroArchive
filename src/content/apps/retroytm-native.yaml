@@ -28,14 +28,13 @@ files:
 tested:
   - device: '808'
     status: works
-    notes: '0.2.3 plays local and streamed songs on a real Nokia 808 (owner''s phone, 2026-12-13): next track, seek, pause, playback while backgrounded.'
+    notes: '0.2.3 plays local and streamed songs on a real Nokia 808 (owner''s phone, 2026-12-13): next track, seek, pause, playback while backgrounded, hardware volume keys.'
 installNotes:
   - 'Install **RetroYTM-Native-0.2.3.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
   - 'It is a separate app from the Python RetroYTM; both can be installed.'
 knownIssues:
   - 'Unofficial hobby client for personal use, not made or endorsed by the music service. It can stop working when the service changes.'
   - 'Nokia 808 only (360x640 touch). Other phones are untested.'
-  - 'Hardware volume keys: support is built in but not yet confirmed working in this version.'
   - 'Google sign-in by cookie is not working right now; browse and stream without an account.'
 description: |
   **RetroYTM Native** is the fully native rewrite of [RetroYTM](/apps/retroytm/) for the **Nokia 808 PureView**: C++, no Python, no relay. It is built for speed: kinetic scrolling, cached artwork and an instant-feeling UI.
