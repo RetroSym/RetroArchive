@@ -28,6 +28,7 @@ installNotes:
   - 'Install **RetroYTM.sis**. It is self-signed: allow installs of all software in App. mgr. settings and accept the warning. The 808 refuses silent installs from a PC, so open the file on the phone.'
   - 'At the first start, pick the access point (Wi-Fi works best). The 808''s default connection does not start on its own; change it later in Library, Options, Access point.'
 knownIssues:
+  - 'Made with AI (vibe-coded): the code was written by an AI coding assistant under my direction and tested by hand on a real Nokia 808.'
   - 'Unofficial hobby client for personal use, not made or endorsed by the music service. It can stop working when the service changes; the player clients can then be changed in `E:\Data\RetroYTM\clients.json` without a new release.'
   - 'The first song after a start takes a few seconds longer: the app fetches a ~700 KB page once to start a session (kept for 6 hours).'
   - 'If a song falls back to a direct stream that the server cuts short, only its start plays ("Only the start of this song is available").'
