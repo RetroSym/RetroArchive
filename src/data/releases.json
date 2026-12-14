@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-14T12:39:10.068Z",
+    "fetched": "2026-12-14T12:41:08.034Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-14T12:39:13.212Z",
+    "fetched": "2026-12-14T12:41:11.141Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -143,7 +143,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-14T12:39:11.237Z",
+    "fetched": "2026-12-14T12:41:09.261Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -231,7 +231,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-14T12:39:11.624Z",
+    "fetched": "2026-12-14T12:41:09.635Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -323,7 +323,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-14T12:39:12.001Z",
+    "fetched": "2026-12-14T12:41:09.989Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -369,7 +369,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-14T12:39:10.873Z",
+    "fetched": "2026-12-14T12:41:08.889Z",
     "latest": {
       "tag": "v1.1.2",
       "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
@@ -426,7 +426,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-14T12:39:09.664Z",
+    "fetched": "2026-12-14T12:41:07.644Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -460,7 +460,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-14T12:39:12.854Z",
+    "fetched": "2026-12-14T12:41:10.759Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
@@ -551,7 +551,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-14T12:39:09.283Z",
+    "fetched": "2026-12-14T12:41:07.277Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -605,12 +605,12 @@
     ]
   },
   "manojanasuri16/RetroYTM": {
-    "fetched": "2026-12-14T12:39:12.384Z",
+    "fetched": "2026-12-14T12:41:10.364Z",
     "latest": {
       "tag": "native-v0.2.15",
       "name": "RetroYTM native 0.2.15: sort and multi-select download",
       "published": "2026-12-14T12:39:00Z",
-      "body": "RetroYTM (native) 0.2.15 for the Nokia 808.\n\nWhat is new since 0.2.14:\n- **Sort** on song lists and album/playlist pages: Recently liked (Default on other lists), Oldest, Title, Artist, Album, Time. Playback follows the order you see, and your choice is remembered.\n- **Liked music now opens newest-liked first**, like your account, and loads all your likes (not just the first batch).\n- **Select several songs**: long press a song or tap Select, tick songs, then Download, add to Queue or add to a Playlist in one go. \"Download all\" for a whole list.\n- A new card-style header on song lists, a small mark on songs that are downloaded.\n- Playlist and album pages can now load more songs.\n\n## What you need to install\n- A **Nokia 808 PureView** (Symbian Belle).\n- **Only this file: `RetroYTM-Native-0.2.15.sis`.** No Python for S60 and no other package is needed (it depends only on the platform, \"S60 3rd Edition\").\n- It is self-signed: allow installs of all software in App. mgr. settings, then open the file from the file manager. The 808 refuses silent installs from a PC. Updating over an older native version works; if the installer closes right away, restart the phone and try again.\n- A data connection for streaming. Music on the phone works offline.\n- It is a separate app from the PyS60 RetroYTM; both can be installed.\n\nUnofficial hobby client, not made or endorsed by the music service. Source and notes: https://github.com/manojanasuri16/RetroYTM (`native-app/`).\n",
+      "body": "RetroYTM (native) 0.2.15 for the Nokia 808.\n\nWhat is new since 0.2.14:\n- **Sort** on song lists and album/playlist pages: Recently liked (Default on other lists), Oldest, Title, Artist, Album, Time. Playback follows the order you see, and your choice is remembered.\n- **Liked music now opens newest-liked first**, like your account, and loads all your likes (not just the first batch).\n- **Select several songs**: long press a song or tap Select, tick songs, then Download, add to Queue or add to a Playlist in one go. \"Download all\" for a whole list.\n- A new card-style header on song lists, a small mark on songs that are downloaded.\n- Playlist and album pages can now load more songs.\n\n## What you need to install\n- A **Nokia 808 PureView** (Symbian Belle). Only the 808 is tested; other Belle/Anna 360x640 touch phones (700, 701, X7, C7, C6-01, N8) are untested and may work, older or non-touch phones will not (see the README).\n- **Open C (`pips.sis`)** only if an install on a phone other than the 808 complains about a missing component. The 808 has it built in. Download: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/pips.sis\n- **Only this file: `RetroYTM-Native-0.2.15.sis`.** No Python for S60 and no other package is needed (it depends only on the platform, \"S60 3rd Edition\").\n- It is self-signed: allow installs of all software in App. mgr. settings, then open the file from the file manager. The 808 refuses silent installs from a PC. Updating over an older native version works; if the installer closes right away, restart the phone and try again.\n- A data connection for streaming. Music on the phone works offline.\n- It is a separate app from the PyS60 RetroYTM; both can be installed.\n\nUnofficial hobby client, not made or endorsed by the music service. Source and notes: https://github.com/manojanasuri16/RetroYTM (`native-app/`).\n",
       "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/native-v0.2.15",
       "assets": [
         {
@@ -633,7 +633,7 @@
       {
         "tag": "native-v0.2.15",
         "published": "2026-12-14T12:39:00Z",
-        "body": "RetroYTM (native) 0.2.15 for the Nokia 808.\n\nWhat is new since 0.2.14:\n- **Sort** on song lists and album/playlist pages: Recently liked (Default on other lists), Oldest, Title, Artist, Album, Time. Playback follows the order you see, and your choice is remembered.\n- **Liked music now opens newest-liked first**, like your account, and loads all your likes (not just the first batch).\n- **Select several songs**: long press a song or tap Select, tick songs, then Download, add to Queue or add to a Playlist in one go. \"Download all\" for a whole list.\n- A new card-style header on song lists, a small mark on songs that are downloaded.\n- Playlist and album pages can now load more songs.\n\n## What you need to install\n- A **Nokia 808 PureView** (Symbian Belle).\n- **Only this file: `RetroYTM-Native-0.2.15.sis`.** No Python for S60 and no other package is needed (it depends only on the platform, \"S60 3rd Edition\").\n- It is self-signed: allow installs of all software in App. mgr. settings, then open the file from the file manager. The 808 refuses silent installs from a PC. Updating over an older native version works; if the installer closes right away, restart the phone and try again.\n- A data connection for streaming. Music on the phone works offline.\n- It is a separate app from the PyS60 RetroYTM; both can be installed.\n\nUnofficial hobby client, not made or endorsed by the music service. Source and notes: https://github.com/manojanasuri16/RetroYTM (`native-app/`).\n",
+        "body": "RetroYTM (native) 0.2.15 for the Nokia 808.\n\nWhat is new since 0.2.14:\n- **Sort** on song lists and album/playlist pages: Recently liked (Default on other lists), Oldest, Title, Artist, Album, Time. Playback follows the order you see, and your choice is remembered.\n- **Liked music now opens newest-liked first**, like your account, and loads all your likes (not just the first batch).\n- **Select several songs**: long press a song or tap Select, tick songs, then Download, add to Queue or add to a Playlist in one go. \"Download all\" for a whole list.\n- A new card-style header on song lists, a small mark on songs that are downloaded.\n- Playlist and album pages can now load more songs.\n\n## What you need to install\n- A **Nokia 808 PureView** (Symbian Belle). Only the 808 is tested; other Belle/Anna 360x640 touch phones (700, 701, X7, C7, C6-01, N8) are untested and may work, older or non-touch phones will not (see the README).\n- **Open C (`pips.sis`)** only if an install on a phone other than the 808 complains about a missing component. The 808 has it built in. Download: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/pips.sis\n- **Only this file: `RetroYTM-Native-0.2.15.sis`.** No Python for S60 and no other package is needed (it depends only on the platform, \"S60 3rd Edition\").\n- It is self-signed: allow installs of all software in App. mgr. settings, then open the file from the file manager. The 808 refuses silent installs from a PC. Updating over an older native version works; if the installer closes right away, restart the phone and try again.\n- A data connection for streaming. Music on the phone works offline.\n- It is a separate app from the PyS60 RetroYTM; both can be installed.\n\nUnofficial hobby client, not made or endorsed by the music service. Source and notes: https://github.com/manojanasuri16/RetroYTM (`native-app/`).\n",
         "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/native-v0.2.15"
       },
       {
@@ -657,7 +657,7 @@
     ]
   },
   "manojanasuri16/RetroBattery": {
-    "fetched": "2026-12-14T12:39:08.887Z",
+    "fetched": "2026-12-14T12:41:06.910Z",
     "latest": {
       "tag": "v0.1.2",
       "name": "RetroBattery 0.1.2: battery card for the Nokia 808 homescreen",
