@@ -33,11 +33,14 @@ installNotes:
   - 'Install **RetroYTM-Native-0.2.14.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
   - 'It is a separate app from the Python RetroYTM; both can be installed.'
 knownIssues:
+  - 'Made with AI (vibe-coded): the code was written by an AI coding assistant under my direction and tested by hand on a real Nokia 808. Expect rough edges.'
   - 'Unofficial hobby client for personal use, not made or endorsed by the music service. It can stop working when the service changes.'
   - 'Nokia 808 only (360x640 touch). Other phones are untested.'
   - 'Google sign-in by cookie is not working right now; browse and stream without an account.'
   - 'With Wi-Fi on, Bluetooth earbuds can have short audio gaps (a phone radio issue, not the app). Turn Wi-Fi off while listening to music on the phone.'
 description: |
+  > **AI disclosure:** this app is AI-assisted (vibe-coded). An AI coding assistant wrote most of the code while I directed, reviewed and tested every build on a real Nokia 808.
+
   **RetroYTM Native** is the fully native rewrite of [RetroYTM](/apps/retroytm/) for the **Nokia 808 PureView**: C++, no Python, no relay. It is built for speed: kinetic scrolling, cached artwork and an instant-feeling UI.
 
   ### Features
