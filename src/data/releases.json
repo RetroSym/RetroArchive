@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-12T22:17:22.082Z",
+    "fetched": "2026-12-14T11:08:01.227Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -12,14 +12,14 @@
           "name": "RetroSend-1.4.2-pys60-2.0.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2-pys60-2.0.sis",
           "size": 57420,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "41d070469654276ca7c97d6267f6fe4daa00da3231e049803c9b4fdcc4141706"
         },
         {
           "name": "RetroSend-1.4.2.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2.sis",
           "size": 61576,
-          "downloads": 3,
+          "downloads": 4,
           "sha256": "0311b407d3736c9f54f67f80d38533c692526e3deed38fae6175e258f0a45eeb"
         },
         {
@@ -95,7 +95,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-12T22:17:24.945Z",
+    "fetched": "2026-12-14T11:08:01.652Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -107,21 +107,21 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 68,
+          "downloads": 224,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 73,
+          "downloads": 231,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
-          "downloads": 67,
+          "downloads": 224,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
@@ -143,7 +143,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-12T22:17:23.198Z",
+    "fetched": "2026-12-14T11:08:01.434Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -155,7 +155,7 @@
           "name": "RetroTele.sis",
           "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.22.1/RetroTele.sis",
           "size": 1600372,
-          "downloads": 3,
+          "downloads": 6,
           "sha256": "9a0c93659052b07a665d0cbd63ee68106b7bb804f163b97f6d32a2351a39ccc4"
         },
         {
@@ -231,7 +231,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-12T22:17:23.540Z",
+    "fetched": "2026-12-14T11:08:01.477Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -243,7 +243,7 @@
           "name": "RetroTorch.sis",
           "url": "https://github.com/manojanasuri16/RetroTorch/releases/download/v1.4.1/RetroTorch.sis",
           "size": 40804,
-          "downloads": 9,
+          "downloads": 10,
           "sha256": "1211624fdc4911ade75e4eef16229762abaeadc6555abf59132a6c8c23bee1be"
         },
         {
@@ -283,7 +283,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-11T15:30:22.001Z",
+    "fetched": "2026-12-14T11:07:40.569Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -323,7 +323,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-12T22:17:23.870Z",
+    "fetched": "2026-12-14T11:08:01.520Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -369,7 +369,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-12T22:17:22.827Z",
+    "fetched": "2026-12-14T11:08:01.391Z",
     "latest": {
       "tag": "v1.1.2",
       "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
@@ -426,7 +426,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-12T22:17:21.702Z",
+    "fetched": "2026-12-14T11:08:01.182Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -460,7 +460,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-12T22:17:24.609Z",
+    "fetched": "2026-12-14T11:08:01.610Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
@@ -500,7 +500,7 @@
           "name": "SymbioLink.sis",
           "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/SymbioLink.sis",
           "size": 148856,
-          "downloads": 3,
+          "downloads": 5,
           "sha256": "c7dc093f442ea4f1417ec692fc43023dac218342af561746bcd66ea602fbc6c1"
         }
       ]
@@ -551,31 +551,51 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-12T22:17:21.359Z",
+    "fetched": "2026-12-14T11:08:01.134Z",
     "latest": {
-      "tag": "v0.9.1",
-      "name": "RetroBuds 0.9.1: Nokia 808 touch UI",
-      "published": "2026-12-09T10:24:53Z",
-      "body": "Galaxy Buds client for Nokia N79, N82 and 808 (Python for S60).\n\n- Home with battery rings around the earbuds and one big noise-control button (ANC, Ambient, Off). Sound page with 6 EQ presets, voice detect and ambient amplify. Find my earbuds with a big Start / Stop.\n- Touch works with the Python for S60 2.0 build (RetroBuds-0.9.1-pys60-2.0.sis, needs the 2.0 runtime). The normal build works with keys and the Options menu on 1.4.5.\n- Bluetooth scan and pairing use a native module (btscan) in both builds.\n\nNot tested on a Nokia 808 yet. Noise-control audible effect and the 2.0 build on real hardware are unconfirmed.\n",
-      "url": "https://github.com/manojanasuri16/RetroBuds/releases/tag/v0.9.1",
+      "tag": "v0.11.1",
+      "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
+      "published": "2026-12-14T11:07:16Z",
+      "body": "Two apps in this release.\n\n**RetroBuds 808 (native) 0.1.3** - new. A native app for the Nokia 808 that uses the full 360x640 screen and needs no Python. Tested on a real 808 with Galaxy Buds2 Pro: connects by itself to paired buds, noise control (ANC / Off / Ambient), equalizer, touch gestures, hold actions and hold cycles, Exit. Install `RetroBuds-808-0.1.3.sis`. Do not run it together with the Python app.\n\n**RetroBuds (PyS60) 0.11.1** - N79, N82 and 808.\n- Five pages: Home, Sound, Touch controls, Settings, Find my earbuds, with grouped sections.\n- Touch controls: single, double, triple tap, touch and hold, call gestures, hold action per earbud, hold cycles, voice detect duration, seamless connection, sound sync.\n- First run shows a pairing guide; once the buds are paired in the phone Bluetooth settings the app finds and connects to them.\n- Fixes: seamless connection and call audio switch were sent inverted; equalizer and noise mode were read from the wrong bytes.\n- N79 and N82 builds (`RetroBuds-0.11.1.sis`) were built but the new UI was not run on those phones. Needs the Python for S60 runtime (1.4.5 for `RetroBuds-0.11.1.sis`, 2.0 for the `-pys60-2.0` file). If an update is refused with -30478, uninstall the old version first.\n",
+      "url": "https://github.com/manojanasuri16/RetroBuds/releases/tag/v0.11.1",
       "assets": [
         {
-          "name": "RetroBuds-0.9.1-pys60-2.0.sis",
-          "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.9.1/RetroBuds-0.9.1-pys60-2.0.sis",
-          "size": 21640,
-          "downloads": 2,
-          "sha256": "8854e689b90a0ddf9eafe4550fe29b78ea7a1ff7db6250b06f9c7b4b9cfe56f2"
+          "name": "RetroBuds-0.11.1-pys60-2.0.sis",
+          "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.11.1/RetroBuds-0.11.1-pys60-2.0.sis",
+          "size": 27284,
+          "downloads": 0,
+          "sha256": "1aa4102580e315910ef6b08f9a4176aa07b043855d6a95ea401b35abdec4a28a"
         },
         {
-          "name": "RetroBuds-0.9.1.sis",
-          "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.9.1/RetroBuds-0.9.1.sis",
-          "size": 26992,
-          "downloads": 2,
-          "sha256": "3e2bd278d117f32971a54597eece49250b656716cdcc9ea812662d17c3328c5e"
+          "name": "RetroBuds-0.11.1.sis",
+          "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.11.1/RetroBuds-0.11.1.sis",
+          "size": 31472,
+          "downloads": 0,
+          "sha256": "ada2bc1922a84442e1964715c5cdac6668884108635f5c41c28ffa68bfa04250"
+        },
+        {
+          "name": "RetroBuds-808-0.1.3.sis",
+          "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.11.1/RetroBuds-808-0.1.3.sis",
+          "size": 22092,
+          "downloads": 0,
+          "sha256": "4799a65aeedd24f406c302e83a3ed15808f9a7c656bd12d51b97edca641c182d"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.11.1/SHA256SUMS.txt",
+          "size": 274,
+          "downloads": 0,
+          "sha256": "28babbea70f2f4755797c151160de0183b770f4c64c949010275bd245a507e8d"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v0.11.1",
+        "published": "2026-12-14T11:07:16Z",
+        "body": "Two apps in this release.\n\n**RetroBuds 808 (native) 0.1.3** - new. A native app for the Nokia 808 that uses the full 360x640 screen and needs no Python. Tested on a real 808 with Galaxy Buds2 Pro: connects by itself to paired buds, noise control (ANC / Off / Ambient), equalizer, touch gestures, hold actions and hold cycles, Exit. Install `RetroBuds-808-0.1.3.sis`. Do not run it together with the Python app.\n\n**RetroBuds (PyS60) 0.11.1** - N79, N82 and 808.\n- Five pages: Home, Sound, Touch controls, Settings, Find my earbuds, with grouped sections.\n- Touch controls: single, double, triple tap, touch and hold, call gestures, hold action per earbud, hold cycles, voice detect duration, seamless connection, sound sync.\n- First run shows a pairing guide; once the buds are paired in the phone Bluetooth settings the app finds and connects to them.\n- Fixes: seamless connection and call audio switch were sent inverted; equalizer and noise mode were read from the wrong bytes.\n- N79 and N82 builds (`RetroBuds-0.11.1.sis`) were built but the new UI was not run on those phones. Needs the Python for S60 runtime (1.4.5 for `RetroBuds-0.11.1.sis`, 2.0 for the `-pys60-2.0` file). If an update is refused with -30478, uninstall the old version first.\n",
+        "url": "https://github.com/manojanasuri16/RetroBuds/releases/tag/v0.11.1"
+      },
       {
         "tag": "v0.9.1",
         "published": "2026-12-09T10:24:53Z",
@@ -585,7 +605,7 @@
     ]
   },
   "manojanasuri16/RetroYTM": {
-    "fetched": "2026-12-12T22:17:24.225Z",
+    "fetched": "2026-12-14T11:08:01.565Z",
     "latest": {
       "tag": "native-v0.2.3",
       "name": "RetroYTM Native 0.2.3: fast native music client for the Nokia 808",
@@ -597,14 +617,14 @@
           "name": "RetroYTM-Native-0.2.3.sis",
           "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.3/RetroYTM-Native-0.2.3.sis",
           "size": 343536,
-          "downloads": 0,
+          "downloads": 2,
           "sha256": "70abe38d94ba05fc28625c97bfb430ec03b5da79c9a34a864c324d6fb887540b"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.3/SHA256SUMS.txt",
           "size": 92,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "8717b8a8b831ae7a39a06cecf373da25d7acd7b53271963346f3c7a993d480a4"
         }
       ]
@@ -625,7 +645,7 @@
     ]
   },
   "manojanasuri16/RetroBattery": {
-    "fetched": "2026-12-12T22:17:21.012Z",
+    "fetched": "2026-12-14T11:08:01.091Z",
     "latest": {
       "tag": "v0.1.2",
       "name": "RetroBattery 0.1.2: battery card for the Nokia 808 homescreen",

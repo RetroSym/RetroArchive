@@ -1,6 +1,6 @@
 name: RetroBuds
 tagline: Galaxy Buds2 Pro control for old Nokia phones
-summary: 'Controls Samsung Galaxy Buds from a Nokia: battery, noise control, equalizer and find my earbuds, with pairing built in. Needs Python for S60 and a self-signed install; the Nokia 808 touch build is untested.'
+summary: 'Controls Samsung Galaxy Buds from a Nokia: battery, noise control, equalizer, touch gestures and find my earbuds. The Nokia 808 has its own full-screen native app; N79 and N82 need Python for S60.'
 kind: app
 source: mine
 platform: symbian
@@ -10,46 +10,55 @@ author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: manojanasuri16/RetroBuds
-version: 0.9.1
-released: 2026-12-09
+version: 0.11.1
+released: 2026-12-14
 added: 2026-12-09
 featured: true
+catalogVersion: 0.11.1
 icon: retrobuds/icon.png
 requires: [pys60-runtime]
 signing: self-signed
-capabilities: [LocalServices, NetworkServices, ReadUserData, WriteUserData, UserEnvironment, Location]
+capabilities: [LocalServices, NetworkServices, ReadUserData, WriteUserData, UserEnvironment]
 tested:
   - device: n79
     status: partial
-    notes: 'Pairing, connecting and sending commands work on a real N79 with Galaxy Buds2 Pro. The audible effect of noise control was not confirmed. Versions before 0.9.1 were run on the phone; the 0.9.1 touch UI was not.'
+    notes: 'Pairing, connecting and sending commands work on a real N79 with Galaxy Buds2 Pro (versions before 0.9.1). The 0.11.1 UI was built for the N79 but not run on it.'
+  - device: nokia-808
+    status: works
+    notes: 'Native RetroBuds 808 0.1.3 tested on a real Nokia 808 with Galaxy Buds2 Pro: auto-connect, noise control, equalizer, touch gestures, hold actions and hold cycles (read back from the buds), Exit.'
 installNotes:
-  - '**Requires Python for S60 1.4.5: install it first** ([Python for S60 1.4.5](/sdks/pys60-runtime/)). It is not bundled.'
-  - 'Install **RetroBuds-0.9.1.sis** (N79 and N82, key and menu UI). It is self-signed: set *Software installation* to **All** in App. mgr. settings and accept the "untrusted supplier" warning.'
-  - '**Nokia 808 (untested):** touch needs **RetroBuds-0.9.1-pys60-2.0.sis**, which needs the Python for S60 2.0 runtime instead of 1.4.5. Install only one of the two app files.'
-  - 'Open the app, choose *Pair with buds* (the phone asks to accept pairing; passcode 0000), then connect. The app asks once for the buds'' Bluetooth address (`aa:bb:cc:dd:ee:ff`) and remembers it.'
+  - '**Nokia 808:** install **RetroBuds-808-0.1.3.sis**. It is a native app: full 360x640 screen, no Python needed. Pair the buds in the phone Bluetooth settings first, then open the app and it connects by itself.'
+  - '**N79 and N82:** **requires Python for S60 1.4.5: install it first** ([Python for S60 1.4.5](/sdks/pys60-runtime/)), then install **RetroBuds-0.11.1.sis**.'
+  - 'The PyS60 2.0 file (**RetroBuds-0.11.1-pys60-2.0.sis**) is only for the 808 if you want the Python version; it needs the Python for S60 2.0 runtime. Install only one app file.'
+  - 'All files are self-signed: set *Software installation* to **All** in App. mgr. settings and accept the "untrusted supplier" warning. On Belle, if a direct install fails with -46, start it from the Files app.'
+  - 'Do not run the native 808 app and the Python app together: only one of them can hold the Bluetooth link to the buds.'
 knownIssues:
-  - '**Not tested on a Nokia 808 or with the PyS60 2.0 build.** The touch UI is written for a 360x640 screen only. The N82 build (separate native module) is also untested.'
-  - 'The RFCOMM channel is fixed at 20 (change it in the menu). Bluetooth service discovery is denied on the N79, so there is no probing.'
-  - 'The Bluetooth address must be typed in by hand; the default offered is the author''s buds.'
-  - 'Noise control, equalizer and find commands are sent, but the audible noise control effect was not confirmed.'
-  - 'Self-signed installs only allow LocalServices, NetworkServices, ReadUserData, WriteUserData, UserEnvironment and Location.'
+  - 'The PyS60 build on the Nokia 808 runs in a scaled 360x480 window (Belle compat mode), so it leaves empty space at the bottom. The native 808 app does not.'
+  - 'The new 0.11.1 UI was not run on an N79 or N82. The N82 build (separate native module) is untested.'
+  - 'The RFCOMM channel is fixed at 20 (changeable in the PyS60 menu). Bluetooth service discovery is denied on the N79, so there is no probing.'
+  - 'Self-signed installs only allow LocalServices, NetworkServices, ReadUserData, WriteUserData and UserEnvironment.'
 description: |
-  **RetroBuds** is a **Galaxy Buds2 Pro** client for Nokia S60 phones, written in Python for S60 with a small native Bluetooth module (`btscan`) for scanning and pairing.
+  **RetroBuds** is a **Galaxy Buds2 Pro** client for Nokia S60 phones. There are two apps in one project:
+
+  - **RetroBuds 808 (native) 0.1.3** for the Nokia 808 PureView: a C++ app that uses the full 360x640 screen, no Python needed.
+  - **RetroBuds (Python for S60) 0.11.1** for the N79, N82 and 808, with a small native Bluetooth module (`btscan`).
 
   ### Features
 
-  - Battery level for the left earbud, right earbud and case, shown as rings around the earbuds.
-  - **Noise control:** ANC, Ambient and Off, from one big button.
-  - **Equalizer** presets: Balanced, Bass boost, Smooth, Dynamic, Clear, Treble boost; voice detect and amplify-ambient toggles.
+  - Battery level for the left earbud, right earbud and case, shown as rings.
+  - **Noise control:** ANC, Off and Ambient as three tap targets; noise reduction level, ambient level, voice detect.
+  - **Equalizer** presets: Balanced, Bass boost, Smooth, Dynamic, Clear, Treble boost; amplify ambient and hear-own-voice toggles.
+  - **Touch controls:** single tap (play / pause), double tap (next), triple tap (previous), touch and hold, call gestures, hold action per earbud, hold cycles.
+  - **Settings:** voice detect duration, seamless connection, call audio switching, sound sync, ANC with one earbud.
   - **Find my earbuds** with a big Start / Stop.
-  - **Pairing from the phone** through the native module (inquiry scan and pair).
+  - **First run:** a guide sends you to the phone Bluetooth settings to pair the buds; back in the app it finds them and connects by itself.
 
   ### Phones
 
-  - **Nokia N79:** tested on hardware (see below).
+  - **Nokia 808 PureView:** native app tested on hardware (see below).
+  - **Nokia N79:** tested earlier versions on hardware; 0.11.1 not run there.
   - **Nokia N82 (FP1):** supported with a separate native module build; not tested.
-  - **Nokia 808 PureView:** touch UI added in 0.9.1 for the 360x640 screen; **untested on hardware**. Touch works only in the Python for S60 2.0 build, which is untested too. Keys and the Options menu work in the normal build on Python for S60 1.4.5.
 
   ### Status
 
-  On a real N79 the app pairs with Galaxy Buds2 Pro, connects and sends noise control, equalizer and find commands. The audible effect of noise control is unconfirmed. Source and build instructions are in the [GitHub repository](https://github.com/manojanasuri16/RetroBuds).
+  The native 808 app was run on a real Nokia 808 with Galaxy Buds2 Pro. Source and build instructions are in the [GitHub repository](https://github.com/manojanasuri16/RetroBuds).
