@@ -215,7 +215,7 @@ a.scard:hover .go .arr { transform: translateX(4px); }
 .dcard { position: relative; border: 1px solid var(--ink); background: var(--panel); box-shadow: 8px 8px 0 var(--shadow); display: flex; flex-direction: column; transition: transform .2s var(--ease), box-shadow .2s var(--ease); }
 .dcard:hover, .dcard:focus-within { transform: translate(-3px, -3px); box-shadow: 11px 11px 0 var(--blue); }
 .dphoto { background: #fff; border-bottom: 1px solid var(--ink); aspect-ratio: 1 / 1; display: grid; place-items: center; overflow: hidden; position: relative; padding: 34px 18px 10px; }
-.dphoto img { width: 100%; height: 100%; object-fit: contain; transition: transform .4s var(--ease); }
+.dphoto img { position: absolute; top: 34px; left: 18px; width: calc(100% - 36px); height: calc(100% - 44px); object-fit: contain; transition: transform .4s var(--ease); }
 .dcard:hover .dphoto img { transform: scale(1.03); }
 .dcard.main .dphoto .tag { background: var(--red); color: #fff; }
 .dphoto .tag { position: absolute; left: 0; top: 14px; background: var(--ink); color: var(--panel); font: 600 .78rem/1 var(--font-head); letter-spacing: .14em; text-transform: uppercase; padding: 5px 10px; }
