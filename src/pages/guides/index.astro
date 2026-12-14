@@ -9,7 +9,7 @@ const guides = await getGuides();
   <div class="wrap">
     <div class="page-head"><h1><span class="hl">Guides</span></h1><p>Step-by-step how-tos for getting software onto your S60 phone and building your own.</p></div>
     {guides.length === 0 && <p class="empty">No guides yet.</p>}
-    <ul class="rows">
+    <ul class="rows num">
       {guides.map((g) => (
         <li class="row">
           {g.data.updated && <span class="when">Updated {fmtDate(g.data.updated)}</span>}

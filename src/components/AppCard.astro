@@ -17,8 +17,8 @@ const d = item.data;
   </div>
   <Badges d={d} />
   <div class="card-foot">
-    {item.version && <span>v{item.version}</span>}
+    {item.version && <span class="ver">v{item.version}</span>}
     {item.size ? <span>{fmtSize(item.size)}</span> : null}
-    <span>{d.author}</span>
+    <span class="who">{d.author}</span>
   </div>
 </li>

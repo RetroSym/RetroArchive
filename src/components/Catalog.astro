@@ -13,7 +13,8 @@ const tabs = [['all', '/apps/', 'All'], ['mine', '/apps/mine/', 'Mine'], ['games
 </nav>
 {filters && (
   <div class="filters" id="filters" role="search">
-    <div class="frow"><span class="flabel">Search</span><input class="search" id="q" type="search" placeholder="Name, author, keyword" aria-label="Search" /></div>
+    <div class="frow"><span class="flabel">Search</span><input class="search" id="q" type="search" placeholder="Name, author, keyword" aria-label="Search" />
+      <span class="fstat"><span id="fcount" aria-live="polite">{items.length} shown</span><button class="fclear" id="fclear" type="button" hidden>Clear filters</button></span></div>
     <div class="frow" data-group="platform"><span class="flabel">Platform</span>
       <button class="chip" type="button" data-v="symbian" aria-pressed="false">Symbian</button>
       <button class="chip" type="button" data-v="java" aria-pressed="false">Java</button></div>
@@ -52,7 +53,16 @@ const tabs = [['all', '/apps/', 'All'], ['mine', '/apps/mine/', 'Mine'], ['games
       if (h && h.classList.contains('group-h')) h.hidden = !any;
     });
     none.hidden = shown > 0;
+    var active = !!t; for (var k2 in sel) if (sel[k2].length) active = true;
+    count.textContent = shown + (shown === 1 ? ' match' : active ? ' matches' : ' shown');
+    clear.hidden = !active;
   }
+  var count = document.getElementById('fcount'), clear = document.getElementById('fclear');
+  clear.addEventListener('click', function () {
+    q.value = ''; for (var k in sel) sel[k] = [];
+    document.querySelectorAll('.frow .chip').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    apply(); q.focus();
+  });
   document.querySelectorAll('.frow[data-group]').forEach(function (row) {
     var g = row.dataset.group;
     row.addEventListener('click', function (e) {
