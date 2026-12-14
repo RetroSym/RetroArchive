@@ -16,6 +16,17 @@ const devices = await getDevices();
 const devName = (s: string) => devices.find((x) => x.id === s)?.data.name ?? s;
 const signing: Record<string, string> = { signed: 'Signed', 'self-signed': 'Self-signed (install on a phone that allows it)', unsigned: 'Unsigned', 'needs-hack': 'Needs a signing hack / unlocked phone' };
 const links = d.links ?? [];
+// Show the two newest releases; fold the rest so long changelogs don't bury the page.
+const recentLog = item.changelog.slice(0, 2);
+const olderLog = item.changelog.slice(2);
+const jumps = [
+  { id: 'about', label: 'About' },
+  isApp && d.tested?.length > 0 && { id: 'compat', label: 'Compatibility' },
+  d.installNotes?.length > 0 && { id: 'install', label: 'Install' },
+  d.knownIssues?.length > 0 && { id: 'issues', label: 'Known issues' },
+  item.changelog.length > 0 && { id: 'changelog', label: 'Changelog' },
+  { id: 'credits', label: 'Credits' },
+].filter(Boolean) as { id: string; label: string }[];
 ---
 <div class="wrap">
   <div class="crumbs"><a href={url(isApp ? '/apps/' : '/sdks/')}>{isApp ? 'Apps' : 'SDKs & Tools'}</a> / {d.name}</div>
@@ -29,22 +40,24 @@ const links = d.links ?? [];
         </div>
       </div>
       <Badges d={d} />
-      <p class="meta">
-        {item.version && <span>v{item.version}</span>}
-        {item.size ? <span>{fmtSize(item.size)}</span> : null}
-        {item.date && <span>{fmtDate(item.date)}</span>}
-        {item.downloads > 0 && <span>{item.downloads} downloads</span>}
-      </p>
+      {(item.version || item.size || item.date || item.downloads > 0) && (
+        <ul class="meta">
+          {item.version && <li><span>Version</span><b>{item.version}</b></li>}
+          {item.size ? <li><span>Size</span><b>{fmtSize(item.size)}</b></li> : null}
+          {item.date && <li><span>Released</span><b>{fmtDate(item.date)}</b></li>}
+          {item.downloads > 0 && <li><span>Downloads</span><b>{item.downloads.toLocaleString('en-US')}</b></li>}
+        </ul>
+      )}
       <div class="dl">
         {primary
-          ? <a class="btn" href={primary.url} rel="noopener">Download {primary.name}</a>
+          ? <a class="btn" href={primary.url} rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 9l5 5 5-5M3 17h14" fill="none" stroke="currentColor" stroke-width="2.4" /></svg>Download {primary.name}</a>
           : (d.homepage || links[0])
             ? <a class="btn" href={d.homepage ?? links[0].url} rel="noopener">Get it from the source</a>
             : <span class="empty">No download listed yet.</span>}
         {isApp === false && d.rehostable === false && <small>Link only: the licence does not allow re-hosting this file here.</small>}
         {d.signing && <small>Signing: {signing[d.signing]}</small>}
       </div>
-      {item.files.length > 1 || primary?.sha256 ? <><h2 style="font-size:1.1rem;text-transform:uppercase;letter-spacing:.1em;margin-top:22px">All files</h2><Files files={item.files} /></> : null}
+      {item.files.length > 1 || primary?.sha256 ? <><h2 class="files-h">All files</h2><Files files={item.files} /></> : null}
       {reqs.length > 0 && <p class="req"><strong>Requires:</strong> {reqs.map((r, i) => <>{i > 0 && ', '}{r.href ? <a href={url(r.href)}>{r.name} →</a> : r.name}</>)}</p>}
     </div>
     {isApp && <Shots shots={d.screenshots ?? []} name={d.name} />}
@@ -62,11 +75,16 @@ const links = d.links ?? [];
     )}
   </div>
 
+  <nav class="jump" aria-label="On this page">
+    <b>On this page</b>
+    {jumps.map((j) => <a href={`#${j.id}`}>{j.label}</a>)}
+  </nav>
+
   <div class="panels">
-    <section class="panel wide"><h2>About</h2><div class="prose" set:html={md(d.description)} /></section>
+    <section class="panel wide" id="about"><h2>About</h2><div class="prose" set:html={md(d.description)} /></section>
 
     {isApp && d.tested?.length > 0 && (
-      <section class="panel wide"><h2>Compatibility</h2>
+      <section class="panel wide" id="compat"><h2>Compatibility</h2>
         <div class="tablewrap"><table>
           <thead><tr><th>Device</th><th>Firmware</th><th>Status</th><th>Notes</th></tr></thead>
           <tbody>{d.tested.map((t: any) => (
@@ -76,21 +94,29 @@ const links = d.links ?? [];
       </section>
     )}
     {d.installNotes?.length > 0 && (
-      <section class="panel"><h2>Install notes</h2><ol class="prose">{d.installNotes.map((n: string) => <li set:html={mdInline(n)} />)}</ol></section>
+      <section class="panel" id="install"><h2>Install notes</h2><ol class="prose">{d.installNotes.map((n: string) => <li set:html={mdInline(n)} />)}</ol></section>
     )}
     {d.knownIssues?.length > 0 && (
-      <section class="panel"><h2>Known issues</h2><ul class="prose">{d.knownIssues.map((n: string) => <li set:html={mdInline(n)} />)}</ul></section>
+      <section class="panel" id="issues"><h2>Known issues</h2><ul class="prose">{d.knownIssues.map((n: string) => <li set:html={mdInline(n)} />)}</ul></section>
     )}
     {d.guide && <section class="panel"><h2>Guide</h2><p><a href={url(`/guides/${d.guide}/`)}>Read the related guide →</a></p></section>}
     {links.length > 0 && <section class="panel"><h2>Links</h2><ul class="prose">{links.map((l: any) => <li><a href={url(l.url)} rel="noopener">{l.label}</a></li>)}</ul></section>}
     {item.changelog.length > 0 && (
-      <section class="panel wide"><h2>Changelog</h2>
-        {item.changelog.map((c: any) => (
-          <div class="log"><h3>{c.tag}<span>{fmtDate(c.published)}</span></h3><div class="prose" set:html={md(c.body)} /></div>
+      <section class="panel wide" id="changelog"><h2>Changelog</h2>
+        {recentLog.map((c: any, i: number) => (
+          <div class="log"><h3>{c.tag}{i === 0 && <em class="new">Latest</em>}<span>{fmtDate(c.published)}</span></h3><div class="prose" set:html={md(c.body)} /></div>
         ))}
+        {olderLog.length > 0 && (
+          <details class="older">
+            <summary>{olderLog.length} older release{olderLog.length > 1 ? 's' : ''}</summary>
+            {olderLog.map((c: any) => (
+              <div class="log"><h3>{c.tag}<span>{fmtDate(c.published)}</span></h3><div class="prose" set:html={md(c.body)} /></div>
+            ))}
+          </details>
+        )}
       </section>
     )}
-    <section class="panel wide"><h2>Source &amp; credits</h2>
+    <section class="panel wide" id="credits"><h2>Source &amp; credits</h2>
       <dl class="facts">
         <dt>Author</dt><dd>{d.authorUrl ? <a href={d.authorUrl} rel="noopener">{d.author}</a> : d.author}</dd>
         {d.license && <><dt>Licence</dt><dd>{d.license}</dd></>}
@@ -100,7 +126,7 @@ const links = d.links ?? [];
         {d.capabilities?.length > 0 && <><dt>Capabilities</dt><dd>{d.capabilities.join(', ')}</dd></>}
         <dt>Added</dt><dd>{fmtDate(d.added)}</dd>
       </dl>
-      <p style="font-size:.9rem;color:var(--ink-soft)">Something wrong or want it removed? <a href={url('/about/')}>Tell us</a>.</p>
+      <p class="sm">Something wrong or want it removed? <a href={url('/about/')}>Tell us</a>.</p>
     </section>
   </div>
 </div>

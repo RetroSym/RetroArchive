@@ -2,55 +2,99 @@
 import Base from '../layouts/Base.astro';
 import Poster from '../components/Poster.astro';
 import AppCard from '../components/AppCard.astro';
-import { getApps, getSdks, getNews, byAdded } from '../lib/catalog';
-import { url } from '../lib/url';
+import { getApps, getSdks, getNews, getDevices, byAdded, totalDownloads } from '../lib/catalog';
+import { url, media } from '../lib/url';
 import { fmtDate } from '../lib/format';
 const apps = await getApps(); const sdks = await getSdks(); const news = (await getNews()).slice(0, 3);
 const featured = [...apps, ...sdks].filter((i) => i.data.featured);
 const featApps = apps.filter((i) => i.data.featured).slice(0, 6);
 const latest = [...apps].sort(byAdded).slice(0, 6);
+const nApps = apps.filter((a) => a.data.kind === 'app').length;
 const nGames = apps.filter((a) => a.data.kind === 'game').length;
+const downloads = totalDownloads();
+
+// The three phones, in this order, with a short hand-written note each. Specs come from src/content/devices/.
+const devices = await getDevices();
+const phoneNotes: Record<string, { tag: string; plat: string; note: string }> = {
+  n79: { tag: 'Main test phone', plat: 'S60 3rd Edition FP2 · Symbian 9.3', note: 'The main test phone. 240×320, 5 MP camera with dual LED flash. Most apps here are built for it.' },
+  n82: { tag: 'Older edition', plat: 'S60 3rd Edition FP1 · Symbian 9.2', note: 'The older edition. Same screen, xenon flash. My apps install here too; the LED torch needs FP2.' },
+  '808': { tag: 'Touch build', plat: 'Symbian Belle · touch, no keypad', note: '41 MP camera, 360×640 AMOLED. Four of my apps have a touch build for it; all untested on a real 808 so far.' },
+};
+const pick = ['Display', 'Camera', 'CPU', 'Released'];
+const phones = ['n79', 'n82', '808']
+  .map((id) => devices.find((d) => d.id === id))
+  .filter(Boolean)
+  .map((d: any) => ({
+    id: d.id, name: d.data.name,
+    photo: d.data.spin ? media(`${d.data.spin}/00.webp`) : d.data.image ? media(d.data.image) : undefined,
+    specs: pick.map((l) => (d.data.headline ?? []).find((h: any) => h.label === l)).filter(Boolean),
+    ...phoneNotes[d.id],
+  }));
+const tick = ['S60 3rd Edition', 'Symbian 9.3', '.sis', '.sisx', 'Java ME', '.jar', 'PyS60', 'Symbian Belle', 'Nokia N79', 'Nokia N82', 'Nokia 808 PureView', 'MIDP 2.0', '240×320'];
 ---
 <Base nav="">
   <div class="wrap">
     <section class="hero">
-      <div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="led" aria-hidden="true"></span>Nokia N79 · N82 · 808 PureView</p>
         <h1>Retro<br /><span class="hl">Archive</span></h1>
         <p class="sub">Software for Nokia Symbian phones</p>
         <p class="lede">A small, honest archive of Symbian S60v3 and Belle apps, plus Java ME games, tools and guides, for three phones: the Nokia N79, Nokia N82 and Nokia 808 PureView. Download what works, read how to install it, skip the dead links.</p>
+        <form class="hero-search" action={url('/apps/')} method="get" role="search">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2" /><path d="M13 13l5 5" stroke="currentColor" stroke-width="2.4" /></svg>
+          <label class="sr" for="hq">Search apps and games</label>
+          <input id="hq" name="q" type="search" placeholder="Search apps, games, authors…" autocomplete="off" />
+          <button type="submit">Search</button>
+        </form>
         <div class="hero-cta">
-          <a class="btn" href={url('/apps/')}>Browse apps</a>
+          <a class="btn" href={url('/apps/')}>Browse apps <span class="arr" aria-hidden="true">→</span></a>
           <a class="btn btn-blue" href={url('/guides/')}>Read the guides</a>
-          <a class="btn btn-outline" href={url('/opensource/')}>Open source</a>
         </div>
+        <dl class="stats">
+          <div><dt>Apps</dt><dd>{nApps}</dd></div>
+          <div><dt>Games</dt><dd>{nGames}</dd></div>
+          <div><dt>SDKs &amp; tools</dt><dd>{sdks.length}</dd></div>
+          <div><dt>Downloads</dt><dd>{downloads.toLocaleString('en-US')}</dd></div>
+        </dl>
       </div>
       <Poster />
     </section>
+  </div>
 
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      {[0, 1].map(() => <span>{tick.map((t) => <>{t}<i>✦</i></>)}</span>)}
+    </div>
+  </div>
+
+  <div class="wrap">
     <section class="cards3" aria-label="Sections">
-      <article class="scard tan">
-        <div class="count">{apps.filter((a) => a.data.kind === 'app').length} entries</div>
+      <a class="scard tan" href={url('/apps/')}>
+        <span class="big" aria-hidden="true">{nApps}</span>
+        <div class="count">{nApps} entries</div>
         <h2>Apps</h2>
-        <p>Utilities, network and messaging tools, many built for this phone. Mine and the community's.</p>
-        <a class="btn btn-outline" href={url('/apps/')}>Browse apps</a>
-      </article>
-      <article class="scard blue">
+        <p>Utilities, network and messaging tools, many built for these phones. Mine and the community's.</p>
+        <span class="go"><span>Browse apps</span><span class="arr" aria-hidden="true">→</span></span>
+      </a>
+      <a class="scard blue" href={url('/apps/games/')}>
+        <span class="big" aria-hidden="true">{nGames}</span>
         <div class="count">{nGames} entries</div>
         <h2>Games</h2>
         <p>Symbian and Java ME games, tested on 240×320 S60 phones where we can.</p>
-        <a class="btn btn-outline btn-outline-w" href={url('/apps/games/')}>Games</a>
-      </article>
-      <article class="scard char">
+        <span class="go"><span>Play games</span><span class="arr" aria-hidden="true">→</span></span>
+      </a>
+      <a class="scard char" href={url('/sdks/')}>
+        <span class="big" aria-hidden="true">{sdks.length}</span>
         <div class="count">{sdks.length} entries</div>
         <h2>SDKs &amp; Tools</h2>
         <p>Toolchains, runtimes and unlock tools for building and installing your own software.</p>
-        <a class="btn btn-outline btn-outline-c" href={url('/sdks/')}>SDKs &amp; tools</a>
-      </article>
+        <span class="go"><span>Get the tools</span><span class="arr" aria-hidden="true">→</span></span>
+      </a>
     </section>
 
     {(featApps.length > 0 || featured.length > 0) && (
       <section class="sec">
-        <div class="sec-head"><h2>Featured</h2><a href={url('/apps/mine/')}>My apps →</a></div>
+        <div class="sec-head"><h2><span class="n">01</span>Featured</h2><a href={url('/apps/mine/')}>All my apps →</a></div>
         <ul class="grid">
           {featApps.map((i) => <AppCard item={i} />)}
           {featured.filter((i) => i.type === 'sdk').map((i) => <AppCard item={i} />)}
@@ -58,38 +102,37 @@ const nGames = apps.filter((a) => a.data.kind === 'game').length;
       </section>
     )}
 
-    <section class="sec" aria-label="Supported phones">
-      <div class="sec-head"><h2>Phones it runs on</h2></div>
-      <div class="cards3">
-        <article class="scard tan">
-          <div class="count">S60 3rd Edition FP2 · Symbian 9.3</div>
-          <h2>Nokia N79</h2>
-          <p>The main test phone. 240×320, 5 MP camera with dual LED flash. Most apps here are built for it.</p>
-          <a class="btn btn-outline" href={url('/devices/n79/')}>Specs and notes</a>
-        </article>
-        <article class="scard blue">
-          <div class="count">S60 3rd Edition FP1 · Symbian 9.2</div>
-          <h2>Nokia N82</h2>
-          <p>The older edition. Same screen, xenon flash. My apps install here too; the LED torch needs FP2.</p>
-          <a class="btn btn-outline btn-outline-w" href={url('/devices/n82/')}>Specs and notes</a>
-        </article>
-        <article class="scard tan">
-          <div class="count">Symbian Belle · touch, no keypad</div>
-          <h2>Nokia 808 PureView</h2>
-          <p>41 MP camera, 360×640 AMOLED. Four of my apps have a touch build for it; all untested on a real 808 so far.</p>
-          <a class="btn btn-outline" href={url('/devices/808/')}>Specs and notes</a>
-        </article>
-      </div>
-    </section>
+    {phones.length > 0 && (
+      <section class="sec" aria-labelledby="phones-h">
+        <div class="sec-head"><h2 id="phones-h"><span class="n">02</span>Phones it runs on</h2><a href={url('/devices/')}>All devices →</a></div>
+        <div class="devgrid">
+          {phones.map((p) => (
+            <article class="dcard">
+              <div class="dphoto">
+                {p.photo && <img src={p.photo} alt="" width="400" height="450" loading="lazy" />}
+                {p.tag && <span class="tag">{p.tag}</span>}
+              </div>
+              <div class="dbody">
+                <span class="plat">{p.plat}</span>
+                <h3><a href={url(`/devices/${p.id}/`)}>{p.name}</a></h3>
+                {p.note && <p>{p.note}</p>}
+                {p.specs.length > 0 && <ul class="specs4">{p.specs.map((s: any) => <li><span>{s.label}</span><b>{s.value}</b></li>)}</ul>}
+              </div>
+            </article>
+          ))}
+        </div>
+        <p class="credit">Phone photos by <a href="https://www.gsmarena.com/" rel="noopener">GSMArena</a>. Open a phone to spin it around.</p>
+      </section>
+    )}
 
     <section class="sec">
-      <div class="sec-head"><h2>Latest additions</h2><a href={url('/apps/')}>All apps →</a></div>
+      <div class="sec-head"><h2><span class="n">03</span>Latest additions</h2><a href={url('/apps/')}>All apps →</a></div>
       {latest.length ? <ul class="grid">{latest.map((i) => <AppCard item={i} />)}</ul> : <p class="empty">Nothing yet.</p>}
     </section>
 
     {news.length > 0 && (
       <section class="sec">
-        <div class="sec-head"><h2>News</h2><a href={url('/news/')}>All news →</a></div>
+        <div class="sec-head"><h2><span class="n">04</span>News</h2><a href={url('/news/')}>All news →</a></div>
         <ul class="rows">
           {news.map((n) => (
             <li class="row"><span class="when">{fmtDate(n.data.date)}</span><h3><a href={url(`/news/${n.id}/`)}>{n.data.title}</a></h3><p>{n.data.summary}</p></li>

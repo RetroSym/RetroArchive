@@ -25,6 +25,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
   <meta property="og:description" content={description} />
   <meta property="og:type" content="website" />
   <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#E7D6B3" />
   <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
   <link rel="alternate" type="application/rss+xml" title="RetroArchive news" href={url('/rss.xml')} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -53,15 +54,28 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
     </header>
     <main id="main"><slot /></main>
     <footer class="site-foot">
-      <div>
-        <p style="margin:0 0 6px">Unofficial fan archive. Not affiliated with Nokia. <a href={url('/about/')}>About &amp; removals</a></p>
-        <span class="counter" title="Total release downloads">Downloads <span class="lcd">{dl}</span></span>
+      <div class="foot-brand">
+        <a class="logo" href={url('/')}>
+          <svg viewBox="0 0 30 30" aria-hidden="true"><rect x="0" y="0" width="22" height="13" fill="#8a8a86" stroke="#111" /><rect x="8" y="16" width="22" height="13" fill="#bdbdb8" stroke="#111" /></svg>
+          <span>RetroArchive</span>
+        </a>
+        <p>Apps, games, tools and guides for the Nokia N79, N82 and 808 PureView. Tested where it says so, credited always.</p>
       </div>
       <nav aria-label="Footer">
-        <a href={url('/m/')}>Phone site /m</a><a href={url('/opensource/')}>Open source</a><a href={url('/devices/')}>Devices</a><a href={url('/news/')}>News</a>
-        <a href={url('/submit/')}>Submit</a><a href={url('/rss.xml')}>RSS</a>
-        <a href="https://github.com/manojanasuri16/RetroArchive">GitHub</a>
+        <a href={url('/apps/')}>Apps</a><a href={url('/devices/')}>Devices</a>
+        <a href={url('/apps/games/')}>Games</a><a href={url('/news/')}>News</a>
+        <a href={url('/sdks/')}>SDKs</a><a href={url('/submit/')}>Submit</a>
+        <a href={url('/guides/')}>Guides</a><a href={url('/m/')}>Phone site /m</a>
+        <a href={url('/opensource/')}>Open source</a><a href={url('/rss.xml')}>RSS</a>
       </nav>
+      <div class="foot-side">
+        <span class="counter" title="Total release downloads">Downloads <span class="lcd">{dl}</span></span>
+        <a class="top-link" href="#main">Back to top ↑</a>
+      </div>
+      <div class="foot-legal">
+        <span>Unofficial fan archive. Not affiliated with Nokia. <a href={url('/about/')}>About &amp; removals</a></span>
+        <a href="https://github.com/manojanasuri16/RetroArchive">Source on GitHub</a>
+      </div>
     </footer>
   </div>
   <script is:inline>
