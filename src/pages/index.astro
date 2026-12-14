@@ -16,12 +16,12 @@ const downloads = totalDownloads();
 // The three phones, in this order, with a short hand-written note each. Specs come from src/content/devices/.
 const devices = await getDevices();
 const phoneNotes: Record<string, { tag: string; plat: string; note: string }> = {
-  n79: { tag: 'Main test phone', plat: 'S60 3rd Edition FP2 · Symbian 9.3', note: 'The main test phone. 240×320, 5 MP camera with dual LED flash. Most apps here are built for it.' },
+  '808': { tag: 'Main phone', plat: 'Symbian Belle · touch, no keypad', note: 'The main phone from now on. 41 MP camera and a 360×640 AMOLED touch screen. New work is built for it first.' },
+  n79: { tag: 'Test phone', plat: 'S60 3rd Edition FP2 · Symbian 9.3', note: 'The test phone for most apps so far. 240×320, 5 MP camera with dual LED flash.' },
   n82: { tag: 'Older edition', plat: 'S60 3rd Edition FP1 · Symbian 9.2', note: 'The older edition. Same screen, xenon flash. My apps install here too; the LED torch needs FP2.' },
-  '808': { tag: 'Touch build', plat: 'Symbian Belle · touch, no keypad', note: '41 MP camera, 360×640 AMOLED. Four of my apps have a touch build for it; all untested on a real 808 so far.' },
 };
 const pick = ['Display', 'Camera', 'CPU', 'Released'];
-const phones = ['n79', 'n82', '808']
+const phones = ['808', 'n79', 'n82']
   .map((id) => devices.find((d) => d.id === id))
   .filter(Boolean)
   .map((d: any) => ({
@@ -30,16 +30,16 @@ const phones = ['n79', 'n82', '808']
     specs: pick.map((l) => (d.data.headline ?? []).find((h: any) => h.label === l)).filter(Boolean),
     ...phoneNotes[d.id],
   }));
-const tick = ['S60 3rd Edition', 'Symbian 9.3', '.sis', '.sisx', 'Java ME', '.jar', 'PyS60', 'Symbian Belle', 'Nokia N79', 'Nokia N82', 'Nokia 808 PureView', 'MIDP 2.0', '240×320'];
+const tick = ['Nokia 808 PureView', 'Symbian Belle', '360×640', 'PyS60', '.sis', '.sisx', 'Nokia N79', 'Nokia N82', 'S60 3rd Edition', 'Java ME', '.jar', 'MIDP 2.0', '240×320'];
 ---
 <Base nav="">
   <div class="wrap">
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="led" aria-hidden="true"></span>Nokia N79 · N82 · 808 PureView</p>
+        <p class="eyebrow"><span class="led" aria-hidden="true"></span>Nokia 808 PureView · N79 · N82</p>
         <h1>Retro<br /><span class="hl">Archive</span></h1>
         <p class="sub">Software for Nokia Symbian phones</p>
-        <p class="lede">A small, honest archive of Symbian S60v3 and Belle apps, plus Java ME games, tools and guides, for three phones: the Nokia N79, Nokia N82 and Nokia 808 PureView. Download what works, read how to install it, skip the dead links.</p>
+        <p class="lede">A small, honest archive of Symbian S60v3 and Belle apps, plus Java ME games, tools and guides, for three phones: the Nokia 808 PureView, my main phone, plus the Nokia N79 and N82. Download what works, read how to install it, skip the dead links.</p>
         <form class="hero-search" action={url('/apps/')} method="get" role="search">
           <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2" /><path d="M13 13l5 5" stroke="currentColor" stroke-width="2.4" /></svg>
           <label class="sr" for="hq">Search apps and games</label>
@@ -107,7 +107,7 @@ const tick = ['S60 3rd Edition', 'Symbian 9.3', '.sis', '.sisx', 'Java ME', '.ja
         <div class="sec-head"><h2 id="phones-h"><span class="n">02</span>Phones it runs on</h2><a href={url('/devices/')}>All devices →</a></div>
         <div class="devgrid">
           {phones.map((p) => (
-            <article class="dcard">
+            <article class={p.id === '808' ? 'dcard main' : 'dcard'}>
               <div class="dphoto">
                 {p.photo && <img src={p.photo} alt="" width="400" height="450" loading="lazy" />}
                 {p.tag && <span class="tag">{p.tag}</span>}
