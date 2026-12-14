@@ -1,4 +1,4 @@
-name: RetroYTM Native
+name: RetroYTM (native)
 tagline: 'Fast native music client for the Nokia 808: your phone music plus streaming'
 summary: 'Fully native, smooth music player for the Nokia 808: plays music from the phone offline and streams songs over HTTPS with no relay. Nokia 808 only. No Python needed. Unofficial.'
 kind: app
@@ -10,9 +10,9 @@ author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: manojanasuri16/RetroYTM
-version: 0.2.3
-catalogVersion: 0.2.3
-released: 2026-12-13
+version: 0.2.14
+catalogVersion: 0.2.14
+released: 2026-12-14
 added: 2026-12-13
 featured: true
 icon: retroytm-native/icon.png
@@ -20,28 +20,31 @@ screenshots: [retroytm-native/1.jpg, retroytm-native/2.jpg, retroytm-native/3.jp
 signing: self-signed
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment, ReadDeviceData, SwEvent]
 files:
-  - name: RetroYTM-Native-0.2.3.sis
-    url: https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.3/RetroYTM-Native-0.2.3.sis
+  - name: RetroYTM-Native-0.2.14.sis
+    url: https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.14/RetroYTM-Native-0.2.14.sis
     kind: sis
-    size: 343536
-    sha256: 70abe38d94ba05fc28625c97bfb430ec03b5da79c9a34a864c324d6fb887540b
+    size: 350648
+    sha256: 8e5c4801adf18a171848e1e76fa89cfe2ea405e3e93ab7818f8f8a850a22ccdc
 tested:
   - device: '808'
     status: works
-    notes: '0.2.3 plays local and streamed songs on a real Nokia 808 (owner''s phone, 2026-12-13): next track, seek, pause, playback while backgrounded, hardware volume keys.'
+    notes: 'Plays local and streamed songs on a real Nokia 808 (owner''s phone, tested 2026-12-13 to 2026-12-14): next track, seek, pause, playback while backgrounded, hardware volume keys, Bluetooth earbud taps, downloads to a chosen folder, On this phone sections and local covers.'
 installNotes:
-  - 'Install **RetroYTM-Native-0.2.3.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
+  - 'Install **RetroYTM-Native-0.2.14.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
   - 'It is a separate app from the Python RetroYTM; both can be installed.'
 knownIssues:
   - 'Unofficial hobby client for personal use, not made or endorsed by the music service. It can stop working when the service changes.'
   - 'Nokia 808 only (360x640 touch). Other phones are untested.'
   - 'Google sign-in by cookie is not working right now; browse and stream without an account.'
+  - 'With Wi-Fi on, Bluetooth earbuds can have short audio gaps (a phone radio issue, not the app). Turn Wi-Fi off while listening to music on the phone.'
 description: |
   **RetroYTM Native** is the fully native rewrite of [RetroYTM](/apps/retroytm/) for the **Nokia 808 PureView**: C++, no Python, no relay. It is built for speed: kinetic scrolling, cached artwork and an instant-feeling UI.
 
   ### Features
 
-  - Plays all music on the phone (memory card folders) offline, with an A-Z scroll bubble on long lists.
+  - Plays all music on the phone (memory card folders) offline, with an A-Z scroll bubble on long lists. The On this phone page has sections: Shuffle all, All songs, Artists, Albums, Folders and Recently added, with album covers read from the mp3 tags.
+  - Downloads can go to a folder you choose, with the artist and title as the file name.
+  - Bluetooth earbud taps (play/pause, next, previous) control the player.
   - Search, Home and Explore feeds, albums, playlists and radio from the music service over HTTPS ([RetroTLS](https://github.com/manojanasuri16/retrotls-s60) core).
   - Queue, shuffle, repeat, seek, likes, mini and full player, keeps playing in the background.
   - Offline mode: with no network it starts on your phone music and resumes the last song and position.

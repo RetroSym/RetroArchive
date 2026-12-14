@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-14T11:08:01.227Z",
+    "fetched": "2026-12-14T11:56:03.761Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-14T11:08:01.652Z",
+    "fetched": "2026-12-14T11:56:06.796Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -143,7 +143,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-14T11:08:01.434Z",
+    "fetched": "2026-12-14T11:56:04.967Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -231,7 +231,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-14T11:08:01.477Z",
+    "fetched": "2026-12-14T11:56:05.347Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -323,7 +323,7 @@
     ]
   },
   "manojanasuri16/RetroWA": {
-    "fetched": "2026-12-14T11:08:01.520Z",
+    "fetched": "2026-12-14T11:56:05.719Z",
     "latest": {
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
@@ -369,7 +369,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-14T11:08:01.391Z",
+    "fetched": "2026-12-14T11:56:04.597Z",
     "latest": {
       "tag": "v1.1.2",
       "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
@@ -426,7 +426,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-14T11:08:01.182Z",
+    "fetched": "2026-12-14T11:56:03.365Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -460,7 +460,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-14T11:08:01.610Z",
+    "fetched": "2026-12-14T11:56:06.447Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
@@ -551,7 +551,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-14T11:08:01.134Z",
+    "fetched": "2026-12-14T11:56:02.997Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -563,28 +563,28 @@
           "name": "RetroBuds-0.11.1-pys60-2.0.sis",
           "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.11.1/RetroBuds-0.11.1-pys60-2.0.sis",
           "size": 27284,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "1aa4102580e315910ef6b08f9a4176aa07b043855d6a95ea401b35abdec4a28a"
         },
         {
           "name": "RetroBuds-0.11.1.sis",
           "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.11.1/RetroBuds-0.11.1.sis",
           "size": 31472,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "ada2bc1922a84442e1964715c5cdac6668884108635f5c41c28ffa68bfa04250"
         },
         {
           "name": "RetroBuds-808-0.1.3.sis",
           "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.11.1/RetroBuds-808-0.1.3.sis",
           "size": 22092,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "4799a65aeedd24f406c302e83a3ed15808f9a7c656bd12d51b97edca641c182d"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.11.1/SHA256SUMS.txt",
           "size": 274,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "28babbea70f2f4755797c151160de0183b770f4c64c949010275bd245a507e8d"
         }
       ]
@@ -605,31 +605,37 @@
     ]
   },
   "manojanasuri16/RetroYTM": {
-    "fetched": "2026-12-14T11:08:01.565Z",
+    "fetched": "2026-12-14T11:56:06.060Z",
     "latest": {
-      "tag": "native-v0.2.3",
-      "name": "RetroYTM Native 0.2.3: fast native music client for the Nokia 808",
-      "published": "2026-12-12T22:12:11Z",
-      "body": "Fully native RetroYTM for the Nokia 808 (no Python needed).\n\n- Plays music from the phone (F:\\Music etc.) and streams from YouTube Music, with no relay.\n- Fast, smooth touch UI: kinetic scrolling, cached artwork, mini player and full player.\n- Offline mode: starts on \"On this phone\" when there is no network, resumes the last song and position.\n- Fix: a finished local song now moves on to the next one instead of reopening itself.\n- Fix: no more freeze while loading thumbnails.\n\nSelf-signed. Allow installs of all software in App. mgr. settings. Hobby client, unofficial.\n",
-      "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/native-v0.2.3",
+      "tag": "native-v0.2.14",
+      "name": "RetroYTM native 0.2.14: sections, covers, icon",
+      "published": "2026-12-14T11:55:52Z",
+      "body": "RetroYTM (native) 0.2.14 for the Nokia 808. The app is now simply called \"RetroYTM\" in the menu.\n\nWhat is new since 0.2.3:\n- **On this phone** is split into sections: Shuffle all, All songs, Artists, Albums, Folders and Recently added.\n- Album covers for songs on the phone (from the mp3's own tag), in lists and on the player.\n- A proper app icon.\n- Downloads now go to the folder you chose straight away, also for songs you already played; pending ones are copied at startup.\n- Earbud taps (play/pause, next, previous) work, even when the earbuds drift out of sync with the phone.\n- The app lets go of the network 20 seconds after the last request while music plays.\n- Fixes: a song at its end no longer restarts in a loop; a stuck song is restarted automatically.\n\nInstall the .sis on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python needed. Known limit: with Wi-Fi on, Bluetooth earbuds can have short audio gaps (a phone radio issue); turning Wi-Fi off while listening to phone music avoids it.\n",
+      "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/native-v0.2.14",
       "assets": [
         {
-          "name": "RetroYTM-Native-0.2.3.sis",
-          "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.3/RetroYTM-Native-0.2.3.sis",
-          "size": 343536,
-          "downloads": 2,
-          "sha256": "70abe38d94ba05fc28625c97bfb430ec03b5da79c9a34a864c324d6fb887540b"
+          "name": "RetroYTM-Native-0.2.14.sis",
+          "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.14/RetroYTM-Native-0.2.14.sis",
+          "size": 350648,
+          "downloads": 0,
+          "sha256": "8e5c4801adf18a171848e1e76fa89cfe2ea405e3e93ab7818f8f8a850a22ccdc"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.3/SHA256SUMS.txt",
-          "size": 92,
-          "downloads": 1,
-          "sha256": "8717b8a8b831ae7a39a06cecf373da25d7acd7b53271963346f3c7a993d480a4"
+          "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.14/SHA256SUMS.txt",
+          "size": 93,
+          "downloads": 0,
+          "sha256": "b6c9370dc17b3f27fbee1ddba0d6ec892c37ce6e9d3c531bc84709efe4087bbe"
         }
       ]
     },
     "history": [
+      {
+        "tag": "native-v0.2.14",
+        "published": "2026-12-14T11:55:52Z",
+        "body": "RetroYTM (native) 0.2.14 for the Nokia 808. The app is now simply called \"RetroYTM\" in the menu.\n\nWhat is new since 0.2.3:\n- **On this phone** is split into sections: Shuffle all, All songs, Artists, Albums, Folders and Recently added.\n- Album covers for songs on the phone (from the mp3's own tag), in lists and on the player.\n- A proper app icon.\n- Downloads now go to the folder you chose straight away, also for songs you already played; pending ones are copied at startup.\n- Earbud taps (play/pause, next, previous) work, even when the earbuds drift out of sync with the phone.\n- The app lets go of the network 20 seconds after the last request while music plays.\n- Fixes: a song at its end no longer restarts in a loop; a stuck song is restarted automatically.\n\nInstall the .sis on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python needed. Known limit: with Wi-Fi on, Bluetooth earbuds can have short audio gaps (a phone radio issue); turning Wi-Fi off while listening to phone music avoids it.\n",
+        "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/native-v0.2.14"
+      },
       {
         "tag": "native-v0.2.3",
         "published": "2026-12-12T22:12:11Z",
@@ -645,7 +651,7 @@
     ]
   },
   "manojanasuri16/RetroBattery": {
-    "fetched": "2026-12-14T11:08:01.091Z",
+    "fetched": "2026-12-14T11:56:02.609Z",
     "latest": {
       "tag": "v0.1.2",
       "name": "RetroBattery 0.1.2: battery card for the Nokia 808 homescreen",
