@@ -6,7 +6,7 @@ import Badges from './Badges.astro';
 const { item } = Astro.props;
 const d = item.data;
 // 'nokia-808' is an old spelling of '808'
-const devs = [...new Set((d.tested ?? []).filter((t: any) => t.status !== 'broken').map((t: any) => t.device.replace(/^nokia-/, '')))].join(' ');
+const devs = [...new Set([...(d.tested ?? []).filter((t: any) => t.status !== 'broken').map((t: any) => t.device), ...(d.devices ?? [])].map((x: string) => x.replace(/^nokia-/, '')))].join(' ');
 ---
 <li class="card" data-name={d.name.toLowerCase() + ' ' + d.tagline.toLowerCase() + ' ' + d.author.toLowerCase()}
   data-device={devs} data-platform={d.platform ?? ''} data-kind={d.kind} data-source={d.source ?? ''} data-category={d.category ?? ''}>

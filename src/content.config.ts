@@ -44,6 +44,8 @@ const apps = defineCollection({
     requires: z.array(z.string()).default([]),
     signing: z.enum(['signed', 'self-signed', 'unsigned', 'needs-hack']).optional(),
     capabilities: z.array(z.string()).default([]),
+    // phones the app is built for but not tested on; the Device filter counts these too
+    devices: z.array(z.string()).default([]),
     tested: z.array(z.object({
       device: z.string(),
       firmware: z.coerce.string().optional(),
