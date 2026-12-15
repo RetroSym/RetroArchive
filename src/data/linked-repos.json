@@ -486,10 +486,12 @@
       "retrotls-s60",
       "pys60-toolbox",
       "symbian-s60v3-toolchain",
-      "SymbioLink"
+      "SymbioLink",
+      "ytm-core-cpp"
     ],
     "linkedFrom": [
       "RetroArchive:src/content/apps/retroytm.yaml",
+      "RetroArchive:src/content/apps/retroytm-native.yaml",
       "RetroArchive:src/content/devices/808.yaml",
       "retrotls-s60:README.md",
       "pys60-toolbox:README.md"
