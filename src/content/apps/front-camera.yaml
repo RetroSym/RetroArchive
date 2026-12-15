@@ -1,0 +1,21 @@
+name: Front Camera
+tagline: "Use the front camera"
+summary: 'A camera app that uses the phone''s front camera. Needs a phone with a front camera, so it will not work on an N79.'
+kind: app
+source: community
+platform: symbian
+runtime: native
+category: media
+author: Unknown
+license: Unknown
+added: 2026-12-15
+files:
+  - name: FrontCamera.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/front-camera/FrontCamera.sisx
+    kind: sisx
+    size: 231176
+    sha256: b7e0af237816d47fa1421bde382e4d672104b98bf223ab213e1ae6e8f8009066
+installNotes:
+  - 'Install the file directly from the File manager.'
+description: |
+  **Front Camera** uses a phone's front camera. The version is not recorded in the file name. It may need a newer Symbian than the N79's S60 3rd Edition.

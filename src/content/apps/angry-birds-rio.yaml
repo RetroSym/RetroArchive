@@ -1,0 +1,23 @@
+name: Angry Birds Rio
+tagline: "Angry Birds in the Rio setting"
+summary: 'Angry Birds Rio for Symbian. Fling birds to free the caged birds. Built for newer Symbian touch phones, not the N79.'
+kind: game
+source: community
+platform: symbian
+runtime: native
+category: game-action
+author: Rovio
+license: Commercial (no longer sold)
+added: 2026-12-15
+files:
+  - name: AngryBirdsRio.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/angry-birds-rio/AngryBirdsRio.sisx
+    kind: sisx
+    size: 15803928
+    sha256: 4b00b673250c2af8bfea282776dd4c99b46a1d2b49484616f642ea19064e3f72
+installNotes:
+  - 'Install the file directly from the File manager.'
+knownIssues:
+  - 'Commercial or fan-made software mirrored for preservation. Rights belong to the original owners. See [About and removals](/about/).'
+description: |
+  **Angry Birds Rio** for Symbian. The version is not recorded in the file name. It may need a newer Symbian than the N79's S60 3rd Edition.

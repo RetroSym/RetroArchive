@@ -1,0 +1,44 @@
+name: CameraPro Qt 3 NET Edition
+tagline: "Full-control camera app for Symbian^3"
+summary: 'CameraPro Qt 3 NET Edition for Symbian^3 phones, with a separate build for the Nokia 808 PureView. Not for the S60 3rd Edition N79.'
+kind: app
+source: community
+platform: symbian
+runtime: native
+category: media
+author: TeqUnique
+license: Unknown
+version: '1.00'
+added: 2026-12-15
+files:
+  - name: CameraProQt3-NET-1.00.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/camerapro-qt3-net-1.00/CameraProQt3-NET-1.00.sisx
+    kind: sisx
+    size: 766760
+    sha256: 566a85d762e6885938244f412d79bae5353c213e4d1b29022aae3a339c6dc103
+    note: Standard build
+  - name: CameraProQt3-NET-1.00-Fix.sis
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/camerapro-qt3-net-1.00/CameraProQt3-NET-1.00-Fix.sis
+    kind: sis
+    size: 619280
+    sha256: 94b2a5bdfd5fdc66ef3a647e395e88cd870dcce8293a845562125ae7f360c2b8
+    note: Standard build, repacked [Fix] version
+  - name: CameraProQt3-NET-1.00-808.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/camerapro-qt3-net-1.00/CameraProQt3-NET-1.00-808.sisx
+    kind: sisx
+    size: 769020
+    sha256: ae8cb8a3122133611b5320c0c59ab95a5ed8ee4a4017cad831f2e5231ce6523b
+    note: For the Nokia 808 PureView
+  - name: CameraProQt3-NET-1.00-808-Fix.sis
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/camerapro-qt3-net-1.00/CameraProQt3-NET-1.00-808-Fix.sis
+    kind: sis
+    size: 621552
+    sha256: da8a26f42346ea4bca6251c12fbc8edc0bede63d7b0d8f04927529dbbb6cee3c
+    note: For the Nokia 808 PureView, repacked [Fix] version
+installNotes:
+  - 'Install the file directly from the File manager. Use the 808 PureView build on a Nokia 808.'
+  - 'The [Fix] files are the repacked versions from the same package.'
+knownIssues:
+  - 'Built for Symbian^3, so it does not suit the N79. Rights belong to the original owners. See [About and removals](/about/).'
+description: |
+  **CameraPro Qt 3 NET Edition** v1.00 is a camera app by TeqUnique for Symbian^3 phones. The package ships a standard build and a build for the Nokia 808 PureView, each as a plain and a [Fix] file.

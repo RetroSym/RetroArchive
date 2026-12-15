@@ -1,0 +1,23 @@
+name: Fruit Ninja NFC
+tagline: "Slice fruit on an NFC phone"
+summary: 'Fruit Ninja for Symbian NFC phones. Slice fruit with your finger. Built for touch phones, not the N79.'
+kind: game
+source: community
+platform: symbian
+runtime: native
+category: game-action
+author: Halfbrick
+license: Commercial (no longer sold)
+added: 2026-12-15
+files:
+  - name: FruitNinjaNFC.sis
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/fruit-ninja-nfc/FruitNinjaNFC.sis
+    kind: sis
+    size: 18810824
+    sha256: d42a93f037e140410922a52698f7250281a3463cae74970295f0c73895fbfb53
+installNotes:
+  - 'Install the file directly from the File manager.'
+knownIssues:
+  - 'Commercial or fan-made software mirrored for preservation. Rights belong to the original owners. See [About and removals](/about/).'
+description: |
+  **Fruit Ninja NFC** is the Symbian NFC edition of Fruit Ninja. The version is not recorded in the file name. It may need a newer Symbian than the N79's S60 3rd Edition.
