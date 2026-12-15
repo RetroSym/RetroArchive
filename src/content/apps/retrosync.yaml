@@ -19,6 +19,7 @@ icon: retrosync/icon.png
 screenshots: [retrosync/1.png]
 signing: self-signed
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment]
+devices: [n79, n82, '808']
 tested:
   - device: n82
     status: partial
