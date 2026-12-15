@@ -496,17 +496,6 @@
     ]
   },
   {
-    "repo": "manojanasuri16/RetroBattery",
-    "kind": "app",
-    "linksTo": [
-      "manojanasuri16/symbian-dev-kit",
-      "/apps/retrobattery/"
-    ],
-    "linkedFrom": [
-      "src/content/apps/retrobattery.yaml"
-    ]
-  },
-  {
     "repo": "manojanasuri16/belle-hswidget-gcce",
     "kind": "library",
     "linksTo": [
@@ -515,7 +504,6 @@
     ],
     "linkedFrom": [
       "src/data/opensource.json",
-      "src/content/apps/retrobattery.yaml",
       "manojanasuri16/RetroBattery README.md"
     ]
   }

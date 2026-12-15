@@ -419,9 +419,7 @@
       "purpose": "A C bridge around Belle's HsWidgetPublisher, an STLport config fix for GCC 3.4, a script that adds the needed Belle SDK files to the FP2 SDK, an example mmp, and the findings that made it work (link libstdcpp not libstdcppv5, include order, template names).",
       "language": "C++ (Symbian)",
       "license": "MIT",
-      "usedBy": [
-        "retrobattery"
-      ],
+      "usedBy": [],
       "status": [
         {
           "level": "808",
