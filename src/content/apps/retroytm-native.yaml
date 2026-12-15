@@ -10,27 +10,21 @@ author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: manojanasuri16/RetroYTM
-version: 0.2.16
-catalogVersion: 0.2.16
-released: 2026-12-14
+version: 0.2.17
+catalogVersion: 0.2.17
+released: 2026-12-15
 added: 2026-12-13
 featured: true
 icon: retroytm-native/icon.png
 screenshots: [retroytm-native/1.jpg, retroytm-native/2.jpg, retroytm-native/3.jpg, retroytm-native/4.jpg]
 signing: self-signed
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment, ReadDeviceData, SwEvent]
-files:
-  - name: RetroYTM-Native-0.2.16.sis
-    url: https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.16/RetroYTM-Native-0.2.16.sis
-    kind: sis
-    size: 372212
-    sha256: f738b6d60e3e8c0cdacffe941ba3bff6ec4817ac10fbfacb350dc3b306495c91
 tested:
   - device: '808'
     status: works
     notes: 'Plays local and streamed songs on a real Nokia 808 (owner''s phone, tested 2026-12-13 to 2026-12-14): next track, seek, pause, playback while backgrounded, hardware volume keys, Bluetooth earbud taps, downloads to a chosen folder, On this phone sections, local covers, sort chips and multi-select download (0.2.15, tested 2026-12-14) and landscape rotation (0.2.16, tested on the 808 on 2026-12-14).'
 installNotes:
-  - 'Install **RetroYTM-Native-0.2.16.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
+  - 'Install **RetroYTM-Native-0.2.17.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
   - 'It is a separate app from the Python RetroYTM; both can be installed.'
   - 'Open C (pips.sis) is built into the 808. On another phone, if the install complains about a missing component, install [pips.sis](https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/pips.sis) first (see the [Python for S60 2.0.0 page](/sdks/pys60-2-runtime/)).'
 knownIssues:
@@ -45,6 +39,8 @@ description: |
 
   - Plays all music on the phone (memory card folders) offline, with an A-Z scroll bubble on long lists. The On this phone page has sections: Shuffle all, All songs, Artists, Albums, Folders and Recently added, with album covers read from the mp3 tags.
   - Sort song lists (Recently liked, Oldest, Title, Artist, Album, Time) and select several songs to download, queue or add to a playlist at once. Liked music opens newest-liked first.
+  - Equaliser (new in 0.2.17): the phone's own sound effects, with an 8 band equaliser, presets and a Custom preset, bass boost, stereo widening and loudness. Open it from the EQ button on Now Playing as a quick sheet, or full screen.
+  - Smooth, polished look (0.2.17): rounded cards, pills, sliders, icons and artwork corners drawn with smooth edges, artists as circles, dark menu sheets and one amber accent.
   - Landscape layout and a Screen rotation setting (Auto / Portrait / Landscape), made for landscape phones like the Nokia E6.
   - Downloads can go to a folder you choose, with the artist and title as the file name.
   - Bluetooth earbud taps (play/pause, next, previous) control the player.
@@ -57,4 +53,4 @@ description: |
   - [ytm-core-cpp](https://github.com/manojanasuri16/ytm-core-cpp) 0.1.0: the portable C++98 core (API parsers, JSON, HLS, ID3, romanisation).
   - [retrotls-s60](https://github.com/manojanasuri16/retrotls-s60): HTTPS/TLS.
 
-  Source and build notes are in the [GitHub repository](https://github.com/manojanasuri16/RetroYTM) (`native-app/`). The screenshots are real captures from the phone.
+  Source and build notes are in the [GitHub repository](https://github.com/manojanasuri16/RetroYTM) (`native-app/`). The screenshots are real captures from the phone, taken on 0.2.16 before the 0.2.17 look.

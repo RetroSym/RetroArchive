@@ -11,12 +11,19 @@ authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: manojanasuri16/RetroYTM
 version: 0.2.0
+catalogVersion: 0.2.0
 released: 2026-12-11
 added: 2026-12-11
 featured: true
 icon: retroytm/icon.png
 screenshots: [retroytm/1.png, retroytm/2.png, retroytm/3.png, retroytm/4.png, retroytm/5.png, retroytm/6.png]
 requires: [pys60-2-runtime]
+files:
+  - name: RetroYTM.sis
+    url: https://github.com/manojanasuri16/RetroYTM/releases/download/v0.2.0/RetroYTM.sis
+    kind: sis
+    size: 134048
+    sha256: 563d4513c6d3f71bb3541a44cae879b060e65f392b1c5040caf2fd8995bdc224
 signing: self-signed
 capabilities: [LocalServices, NetworkServices, ReadUserData, WriteUserData, UserEnvironment]
 tested:
