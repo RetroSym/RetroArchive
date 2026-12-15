@@ -336,7 +336,7 @@
       "name": "rs1-sync-engine",
       "repo": "manojanasuri16/rs1-sync-engine",
       "tagline": "RetroSync sync engines: portable C++ with QR scanner, Kotlin server, protocol spec",
-      "purpose": "The RS/1 protocol spec, a portable C++98 sync engine (no STL, builds with GCCE 3.4 and g++) with quirc-based QR pairing, the Kotlin server engine of the Android app, reference Python client and server, and the test suites that run them against each other.",
+      "purpose": "The RS/1 protocol spec, a portable C++98 sync engine (no STL, builds with GCCE 3.4 and g++) with quirc-based QR pairing, the Kotlin server engine of the Android app, finding a moved server on any network (Wi-Fi, hotspot), reference Python client and server, and the test suites that run them against each other.",
       "language": "C++98, C, Kotlin, Python",
       "license": "MIT (quirc: ISC)",
       "usedBy": [
@@ -349,7 +349,7 @@
         },
         {
           "level": "pc",
-          "text": "File sync, folders and mirror-delete verified on a PC against the real protocol: 46 QR, 40 engine, 16 folder, 31 mirror-delete and 37 Android end-to-end tests, plus Kotlin unit tests."
+          "text": "File sync, folders, mirror-delete and finding a moved server (new Wi-Fi, hotspot, dropped connection) verified on a PC against the real protocol: 46 QR, 40 engine, 14 network, 16 folder, 31 mirror-delete and 37 Android end-to-end tests, plus Kotlin unit tests."
         },
         {
           "level": "none",
