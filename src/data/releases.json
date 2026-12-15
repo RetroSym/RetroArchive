@@ -661,39 +661,5 @@
         "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/v0.2.0"
       }
     ]
-  },
-  "manojanasuri16/RetroBattery": {
-    "fetched": "2026-12-14T15:35:35.902Z",
-    "latest": {
-      "tag": "v0.1.2",
-      "name": "RetroBattery 0.1.2: battery card for the Nokia 808 homescreen",
-      "published": "2026-12-11T15:29:24Z",
-      "body": "First release of RetroBattery, a battery card for the Nokia 808 PureView homescreen (Symbian Belle).\n\n- Big green battery percentage, a progress bar, and \"Charging\" while plugged in. Turns red at 15% or below.\n- Time remaining while unplugged. It learns your phone's real drain rate and saves it, so after the first discharge the estimate is right from the moment you unplug. The very first time it starts from a rough guess (a full charge = about 26 hours).\n- Starts by itself at every boot. Add the \"RetroBattery\" widget from the homescreen's widget list.\n\nInstall: open the .sis, answer Yes to \"not compatible with phone\" (the package has no platform check), install to phone memory, then restart the phone once.\n\nNokia 808 only: it uses Belle's homescreen publishing API, so it does nothing on the N79 or N82.\n\nTested on a white 808: the level and \"Charging\" display. The unplugged time estimate is not verified on the phone yet.\n",
-      "url": "https://github.com/manojanasuri16/RetroBattery/releases/tag/v0.1.2",
-      "assets": [
-        {
-          "name": "RetroBattery-0.1.2.sis",
-          "url": "https://github.com/manojanasuri16/RetroBattery/releases/download/v0.1.2/RetroBattery-0.1.2.sis",
-          "size": 9712,
-          "downloads": 2,
-          "sha256": "9d773cb6ada40da054c03b7d21113818dfd17a830f956b60a1f6950a05e55627"
-        },
-        {
-          "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroBattery/releases/download/v0.1.2/SHA256SUMS.txt",
-          "size": 89,
-          "downloads": 1,
-          "sha256": "8fbccbc05427b108a438a784700ce71a742b893f64be3ca656eb13b779247671"
-        }
-      ]
-    },
-    "history": [
-      {
-        "tag": "v0.1.2",
-        "published": "2026-12-11T15:29:24Z",
-        "body": "First release of RetroBattery, a battery card for the Nokia 808 PureView homescreen (Symbian Belle).\n\n- Big green battery percentage, a progress bar, and \"Charging\" while plugged in. Turns red at 15% or below.\n- Time remaining while unplugged. It learns your phone's real drain rate and saves it, so after the first discharge the estimate is right from the moment you unplug. The very first time it starts from a rough guess (a full charge = about 26 hours).\n- Starts by itself at every boot. Add the \"RetroBattery\" widget from the homescreen's widget list.\n\nInstall: open the .sis, answer Yes to \"not compatible with phone\" (the package has no platform check), install to phone memory, then restart the phone once.\n\nNokia 808 only: it uses Belle's homescreen publishing API, so it does nothing on the N79 or N82.\n\nTested on a white 808: the level and \"Charging\" display. The unplugged time estimate is not verified on the phone yet.\n",
-        "url": "https://github.com/manojanasuri16/RetroBattery/releases/tag/v0.1.2"
-      }
-    ]
   }
 }
