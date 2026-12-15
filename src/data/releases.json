@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-15T08:51:55.320Z",
+    "fetched": "2026-12-15T15:32:18.381Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-15T08:51:58.308Z",
+    "fetched": "2026-12-15T15:32:18.780Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -107,21 +107,21 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 252,
+          "downloads": 253,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 260,
+          "downloads": 261,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
-          "downloads": 253,
+          "downloads": 254,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
@@ -143,7 +143,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-15T08:51:56.459Z",
+    "fetched": "2026-12-15T15:32:18.511Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -231,7 +231,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-15T08:51:56.839Z",
+    "fetched": "2026-12-15T15:32:18.557Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -369,7 +369,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-15T08:51:56.077Z",
+    "fetched": "2026-12-15T15:32:18.466Z",
     "latest": {
       "tag": "v1.2.0",
       "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
@@ -381,7 +381,7 @@
           "name": "RetroSync-1.1.0.sis",
           "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.2.0/RetroSync-1.1.0.sis",
           "size": 134048,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "2093d5500ec7609d90c4407b70c01e78b90ea10b184a10a7a5b7f2406258a3bb"
         },
         {
@@ -446,7 +446,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-15T08:51:54.105Z",
+    "fetched": "2026-12-15T15:32:18.140Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -480,7 +480,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-15T08:51:57.933Z",
+    "fetched": "2026-12-15T15:32:18.732Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
@@ -571,7 +571,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-15T08:51:53.717Z",
+    "fetched": "2026-12-15T15:32:18.091Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -625,7 +625,7 @@
     ]
   },
   "manojanasuri16/RetroYTM": {
-    "fetched": "2026-12-15T08:51:57.523Z",
+    "fetched": "2026-12-15T15:32:18.683Z",
     "latest": {
       "tag": "native-v0.2.17",
       "name": "RetroYTM native 0.2.17: equaliser and smooth look",
@@ -637,7 +637,7 @@
           "name": "RetroYTM-Native-0.2.17.sis",
           "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.17/RetroYTM-Native-0.2.17.sis",
           "size": 406808,
-          "downloads": 2,
+          "downloads": 3,
           "sha256": "0d238238476382cab6b2ab4e716dbfa21767219129e088791a9a5ad6088475b0"
         },
         {
@@ -689,7 +689,7 @@
     ]
   },
   "manojanasuri16/RetroClock": {
-    "fetched": "2026-12-15T08:51:54.474Z",
+    "fetched": "2026-12-15T15:32:18.186Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroClock 0.2.6: alarms ring with sound, also when locked",
@@ -759,6 +759,40 @@
         "published": "2026-12-15T08:51:25Z",
         "body": "Fixes for the Nokia 808.\n\n- New photos show within a few seconds of opening the app (a quick look at the camera folders runs before the full scan, which used to take a minute or two).\n- Coming back from another app is instant: the library and the open photo are kept when nothing changed.\n- Recently Deleted is now a thumbnail grid like the main gallery, with the days left on each picture; tap to pick, then Recover or Delete.\n- The options sheet in the viewer dims the open photo behind it.\n- Videos keep a film tile with their length; the phone has no way for apps to grab a video frame.\n\nInstall: open the .sis on the phone (it is self-signed; allow all software). Requires a Nokia 808 PureView. No Python needed.\n",
         "url": "https://github.com/manojanasuri16/RetroGallery/releases/tag/v0.2.6"
+      }
+    ]
+  },
+  "manojanasuri16/RetroTube": {
+    "fetched": "2026-12-15T15:32:18.600Z",
+    "latest": {
+      "tag": "v0.4.7",
+      "name": "RetroTube 0.4.7: first public release",
+      "published": "2026-12-15T06:04:33Z",
+      "body": "Native YouTube client for the Nokia 808 PureView (Symbian Belle, 360x640 touch screen).\n\n- Home, explore, search, channels, playlists and comments.\n- Streaming with seeking, and downloads.\n- Optional sign-in with a cookie file: put cookie.txt in E:\\Data\\RetroTube\\.\n\nThe installer is self-signed: allow installs of all software in App. mgr. settings.\n\n0.4.7 moves to a new app ID. Remove RetroTube 0.4.6 or older before installing.\n\nUnofficial hobby client, not made or endorsed by YouTube. 0.4.7 is not tested on a phone yet.\n",
+      "url": "https://github.com/manojanasuri16/RetroTube/releases/tag/v0.4.7",
+      "assets": [
+        {
+          "name": "RetroTube-Native-0.4.7.sis",
+          "url": "https://github.com/manojanasuri16/RetroTube/releases/download/v0.4.7/RetroTube-Native-0.4.7.sis",
+          "size": 491832,
+          "downloads": 0,
+          "sha256": "1a18ad39a3243b14bc50285d54d0994ddbc5a9f367dae18d8074144660a19a46"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroTube/releases/download/v0.4.7/SHA256SUMS.txt",
+          "size": 93,
+          "downloads": 1,
+          "sha256": "29f0ff92f685262099c330fb936584b828180664e0852d3e6226d6655d5858ce"
+        }
+      ]
+    },
+    "history": [
+      {
+        "tag": "v0.4.7",
+        "published": "2026-12-15T06:04:33Z",
+        "body": "Native YouTube client for the Nokia 808 PureView (Symbian Belle, 360x640 touch screen).\n\n- Home, explore, search, channels, playlists and comments.\n- Streaming with seeking, and downloads.\n- Optional sign-in with a cookie file: put cookie.txt in E:\\Data\\RetroTube\\.\n\nThe installer is self-signed: allow installs of all software in App. mgr. settings.\n\n0.4.7 moves to a new app ID. Remove RetroTube 0.4.6 or older before installing.\n\nUnofficial hobby client, not made or endorsed by YouTube. 0.4.7 is not tested on a phone yet.\n",
+        "url": "https://github.com/manojanasuri16/RetroTube/releases/tag/v0.4.7"
       }
     ]
   }
