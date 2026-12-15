@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-14T15:35:37.150Z",
+    "fetched": "2026-12-15T04:44:03.101Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -19,7 +19,7 @@
           "name": "RetroSend-1.4.2.sis",
           "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2.sis",
           "size": 61576,
-          "downloads": 4,
+          "downloads": 5,
           "sha256": "0311b407d3736c9f54f67f80d38533c692526e3deed38fae6175e258f0a45eeb"
         },
         {
@@ -95,7 +95,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-14T15:35:41.554Z",
+    "fetched": "2026-12-15T04:44:06.800Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -107,21 +107,21 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 224,
+          "downloads": 251,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 231,
+          "downloads": 259,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
           "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
-          "downloads": 224,
+          "downloads": 252,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
@@ -143,7 +143,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-14T15:35:39.168Z",
+    "fetched": "2026-12-15T04:44:04.418Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -231,7 +231,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-14T15:35:39.597Z",
+    "fetched": "2026-12-15T04:44:04.929Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -283,7 +283,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-14T11:07:40.569Z",
+    "fetched": "2026-12-15T04:44:03.491Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -369,7 +369,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-14T15:35:38.474Z",
+    "fetched": "2026-12-15T04:44:03.923Z",
     "latest": {
       "tag": "v1.1.2",
       "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
@@ -426,7 +426,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-14T15:35:36.708Z",
+    "fetched": "2026-12-15T04:44:02.131Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -460,7 +460,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-14T15:35:41.136Z",
+    "fetched": "2026-12-15T04:44:06.357Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
@@ -551,7 +551,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-14T15:35:36.309Z",
+    "fetched": "2026-12-15T04:44:01.722Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -605,7 +605,7 @@
     ]
   },
   "manojanasuri16/RetroYTM": {
-    "fetched": "2026-12-14T15:35:40.490Z",
+    "fetched": "2026-12-15T04:44:05.905Z",
     "latest": {
       "tag": "native-v0.2.16",
       "name": "RetroYTM native 0.2.16: landscape layout for the Nokia E6",
@@ -617,14 +617,14 @@
           "name": "RetroYTM-Native-0.2.16.sis",
           "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.16/RetroYTM-Native-0.2.16.sis",
           "size": 372212,
-          "downloads": 0,
+          "downloads": 3,
           "sha256": "f738b6d60e3e8c0cdacffe941ba3bff6ec4817ac10fbfacb350dc3b306495c91"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.16/SHA256SUMS.txt",
           "size": 93,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "4a423e797488b15db8a93bfb57bde6c713041fb7a82118732a86662fbf718e08"
         }
       ]
@@ -659,6 +659,40 @@
         "published": "2026-12-11T10:34:56Z",
         "body": "First public release of RetroYTM, an unofficial music client for the Nokia 808 PureView (Python for S60 2.0, touch).\n\n- Search (songs, videos, albums, artists, playlists), home and explore feeds, charts, moods and genres, albums, playlists, artists.\n- Plays whole songs. It streams the audio, saves it as .aac on the card, and starts playing after about 20 s of audio is in. The last 40 songs stay cached.\n- Song radio, play queue (play next, add to queue), next / previous / seek, volume.\n- Local library on the phone: likes, history, own playlists. No account, no sign-in.\n- HTTPS straight from the phone with RetroTLS 0.2.0 (no relay, no PC).\n- The player clients can be changed without a new release: edit E:\\Data\\RetroYTM\\clients.json.\n\nRequires Python for S60 2.0.0 (and Open C): install it first. It is not inside this SIS.\nAt the first start, pick an access point (Wi-Fi works best); the phone's default connection does not start on its own.\nThe SIS is self-signed. Song playback was tested on a real Nokia 808.\n\nUnofficial hobby client for personal use, not affiliated with the music service.\n",
         "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/v0.2.0"
+      }
+    ]
+  },
+  "manojanasuri16/RetroClock": {
+    "fetched": "2026-12-15T04:44:02.616Z",
+    "latest": {
+      "tag": "v0.2.1",
+      "name": "RetroClock 0.2.1: new app IDs, alarms with your own sound",
+      "published": "2026-12-15T04:42:25Z",
+      "body": "RetroClock rings its own alarms. Since 0.2.0 it shows a full-screen page with Snooze and Stop, instead of using the phone's Clock app, and each alarm has its own sound, volume, rising volume and vibrate.\n\n0.2.1 has new app IDs. Switch the alarms of the old RetroClock off, remove it, then install 0.2.1 and set your alarms again.\n\nAfter a phone restart, open RetroClock once; until then alarms ring as a reminder note a minute late.\n",
+      "url": "https://github.com/manojanasuri16/RetroClock/releases/tag/v0.2.1",
+      "assets": [
+        {
+          "name": "RetroClock-0.2.1.sis",
+          "url": "https://github.com/manojanasuri16/RetroClock/releases/download/v0.2.1/RetroClock-0.2.1.sis",
+          "size": 118388,
+          "downloads": 0,
+          "sha256": "b3ef5a5f75ab88c10f9402bc4287a6e1a8d976b5f5494e4b124086aa50ae996f"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroClock/releases/download/v0.2.1/SHA256SUMS.txt",
+          "size": 87,
+          "downloads": 0,
+          "sha256": "df92421e99654982941db83d822c1335bdf2a72c16bd16b9250fce3f0188c599"
+        }
+      ]
+    },
+    "history": [
+      {
+        "tag": "v0.2.1",
+        "published": "2026-12-15T04:42:25Z",
+        "body": "RetroClock rings its own alarms. Since 0.2.0 it shows a full-screen page with Snooze and Stop, instead of using the phone's Clock app, and each alarm has its own sound, volume, rising volume and vibrate.\n\n0.2.1 has new app IDs. Switch the alarms of the old RetroClock off, remove it, then install 0.2.1 and set your alarms again.\n\nAfter a phone restart, open RetroClock once; until then alarms ring as a reminder note a minute late.\n",
+        "url": "https://github.com/manojanasuri16/RetroClock/releases/tag/v0.2.1"
       }
     ]
   }

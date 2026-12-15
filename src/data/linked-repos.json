@@ -506,5 +506,15 @@
       "src/data/opensource.json",
       "manojanasuri16/RetroBattery README.md"
     ]
+  },
+  {
+    "repo": "manojanasuri16/RetroClock",
+    "kind": "app",
+    "linksTo": [
+      "/apps/retroclock/"
+    ],
+    "linkedFrom": [
+      "src/content/apps/retroclock.yaml"
+    ]
   }
 ]
