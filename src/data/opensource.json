@@ -430,6 +430,27 @@
           "text": "Not tested on other Belle phones or with templates other than wideimage."
         }
       ]
+    },
+    {
+      "name": "gallery-core-cpp",
+      "repo": "manojanasuri16/gallery-core-cpp",
+      "tagline": "Portable C++98 core of a photo and video gallery: EXIF, MP4 info, library, thumbnail cache, edit maths",
+      "purpose": "The platform-free core of RetroGallery: a JPEG and EXIF reader that finds the camera's own preview, a full EXIF tag list, an MP4/3GP header parser, the photo library with albums and a binary index, a disk thumbnail cache, a Recently Deleted index, photo edit maths and touch gestures, with no STL so it builds with the old Symbian GCC.",
+      "language": "C++98",
+      "license": "MIT",
+      "usedBy": [
+        "retrogallery"
+      ],
+      "status": [
+        {
+          "level": "n79",
+          "text": "Verified on a real Nokia 808 inside RetroGallery 0.2.6"
+        },
+        {
+          "level": "pc",
+          "text": "11 host test suites pass (AddressSanitizer and UBSan)"
+        }
+      ]
     }
   ]
 }
