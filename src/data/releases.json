@@ -369,24 +369,44 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-15T04:57:55.993Z",
+    "fetched": "2026-12-15T05:02:30.000Z",
     "latest": {
-      "tag": "v1.1.2",
-      "name": "RetroSync 1.1.2: native app 1.0.7, Nokia 808 touch UI",
-      "published": "2026-12-09T10:21:27Z",
-      "body": "Native Nokia app 1.0.7: Nokia 808 support and a new touch home screen.\n\n- Home: a progress ring (\"folder N of M\") while syncing, folder tiles with a state stripe and last result, and a bottom Sync all now / Stop button.\n- First-run wizard (scan QR, choose folders, first sync), a page per folder (direction, ignore list, Sync this folder / Remove), a Computer and pairing page with timed sync, and a card for the delete-on-Android question.\n- Tap, tap again, and drag work on the touch screen. Keys still work on the N79 and N82.\n- Folder presets include `F:\\` media on the 808.\n\nNot tested on a Nokia 808 yet. The progress ring arc direction is untested on a real screen.\n",
-      "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.1.2",
+      "tag": "v1.2.0",
+      "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
+      "published": "2026-12-15T05:00:52Z",
+      "body": "RetroSync 1.2.0 brings native Nokia app 1.1.0 and Android app 1.1.0.\n\n**Works on any network**\n- The Nokia finds your Android phone again when its address changed: on another Wi-Fi, on the Android phone's own hotspot, or after the router gave it a new address. It saves the new address, so the next sync goes straight there.\n- It uses the Wi-Fi the Nokia is already connected to, even a hotspot it has not used before. Mobile data is never used.\n- When the saved address belongs to another network, it looks for the server at once instead of waiting for a timeout.\n- A connection that drops part way is picked up again in the same sync, and files already sent are not sent again.\n- Every Wi-Fi that worked is remembered (up to six). \"Forget saved Wi-Fi networks\" clears them.\n- The Android app keeps serving on its own hotspot, shows the hotspot address, and updates the QR code when the network changes.\n\n**New look**\n- Both apps use the RetroSync colours: black ground, cyan for the main action.\n- Nokia 808: the main screen is one clean list (status, Sync all now, a row per folder, Add folder), drawn at the full 360x640 with smooth corners and icons.\n- Android: new status card with every address and a Wi-Fi or Hotspot label, and a clearer pairing screen.\n\n**Status**\nNative app 1.1.0 has not been run on a phone yet (the Nokia 808 included). The engine and the network handling are tested on a PC. The Python app (1.0.5) and the computer server are unchanged.\n\nUpgrading: install RetroSync-1.1.0.sis over 1.0.x. Install the Android app over 1.0.x.\n",
+      "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.2.0",
       "assets": [
         {
-          "name": "RetroSync-1.0.7.sis",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.2/RetroSync-1.0.7.sis",
-          "size": 124016,
-          "downloads": 2,
-          "sha256": "dc52b152053a1aefe9fd6812356d1e30411d87485fe27413612a770dc36372cc"
+          "name": "RetroSync-1.1.0.sis",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.2.0/RetroSync-1.1.0.sis",
+          "size": 134048,
+          "downloads": 0,
+          "sha256": "2093d5500ec7609d90c4407b70c01e78b90ea10b184a10a7a5b7f2406258a3bb"
+        },
+        {
+          "name": "RetroSync-Android-1.1.0.apk",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.2.0/RetroSync-Android-1.1.0.apk",
+          "size": 1216171,
+          "downloads": 0,
+          "sha256": "9c87110db6f32f78ab9e00df6d2a4bac50f004a1301a3097f80c14ad5b7743c8"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.2.0/SHA256SUMS.txt",
+          "size": 180,
+          "downloads": 0,
+          "sha256": "73297898d2c5c1f6f7a27f2f823ddb220180f6f7420f18cbca069406ab7c24de"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v1.2.0",
+        "published": "2026-12-15T05:00:52Z",
+        "body": "RetroSync 1.2.0 brings native Nokia app 1.1.0 and Android app 1.1.0.\n\n**Works on any network**\n- The Nokia finds your Android phone again when its address changed: on another Wi-Fi, on the Android phone's own hotspot, or after the router gave it a new address. It saves the new address, so the next sync goes straight there.\n- It uses the Wi-Fi the Nokia is already connected to, even a hotspot it has not used before. Mobile data is never used.\n- When the saved address belongs to another network, it looks for the server at once instead of waiting for a timeout.\n- A connection that drops part way is picked up again in the same sync, and files already sent are not sent again.\n- Every Wi-Fi that worked is remembered (up to six). \"Forget saved Wi-Fi networks\" clears them.\n- The Android app keeps serving on its own hotspot, shows the hotspot address, and updates the QR code when the network changes.\n\n**New look**\n- Both apps use the RetroSync colours: black ground, cyan for the main action.\n- Nokia 808: the main screen is one clean list (status, Sync all now, a row per folder, Add folder), drawn at the full 360x640 with smooth corners and icons.\n- Android: new status card with every address and a Wi-Fi or Hotspot label, and a clearer pairing screen.\n\n**Status**\nNative app 1.1.0 has not been run on a phone yet (the Nokia 808 included). The engine and the network handling are tested on a PC. The Python app (1.0.5) and the computer server are unchanged.\n\nUpgrading: install RetroSync-1.1.0.sis over 1.0.x. Install the Android app over 1.0.x.\n",
+        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.2.0"
+      },
       {
         "tag": "v1.1.2",
         "published": "2026-12-09T10:21:27Z",
