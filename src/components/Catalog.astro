@@ -15,6 +15,10 @@ const tabs = [['all', '/apps/', 'All'], ['mine', '/apps/mine/', 'Mine'], ['games
   <div class="filters" id="filters" role="search">
     <div class="frow"><span class="flabel">Search</span><input class="search" id="q" type="search" placeholder="Name, author, keyword" aria-label="Search" />
       <span class="fstat"><span id="fcount" aria-live="polite">{items.length} shown</span><button class="fclear" id="fclear" type="button" hidden>Clear filters</button></span></div>
+    <div class="frow" data-group="device"><span class="flabel">Device</span>
+      <button class="chip" type="button" data-v="n79" aria-pressed="false">N79</button>
+      <button class="chip" type="button" data-v="n82" aria-pressed="false">N82</button>
+      <button class="chip" type="button" data-v="808" aria-pressed="false">808 PureView</button></div>
     <div class="frow" data-group="platform"><span class="flabel">Platform</span>
       <button class="chip" type="button" data-v="symbian" aria-pressed="false">Symbian</button>
       <button class="chip" type="button" data-v="java" aria-pressed="false">Java</button></div>
@@ -40,12 +44,12 @@ const tabs = [['all', '/apps/', 'All'], ['mine', '/apps/mine/', 'Mine'], ['games
 (function () {
   var cards = [].slice.call(document.querySelectorAll('[data-grid] .card'));
   var q = document.getElementById('q'), none = document.getElementById('none');
-  var sel = { platform: [], kind: [], source: [], category: [] };
+  var sel = { device: [], platform: [], kind: [], source: [], category: [] };
   function apply() {
     var t = (q.value || '').toLowerCase().trim(), shown = 0;
     cards.forEach(function (c) {
       var ok = !t || c.dataset.name.indexOf(t) > -1;
-      for (var k in sel) if (ok && sel[k].length && sel[k].indexOf(c.dataset[k]) < 0) ok = false;
+      for (var k in sel) if (ok && sel[k].length && !(' ' + c.dataset[k] + ' ').split(' ').some(function (x) { return sel[k].indexOf(x) > -1; })) ok = false;
       c.hidden = !ok; if (ok) shown++;
     });
     document.querySelectorAll('[data-grid]').forEach(function (g) {
