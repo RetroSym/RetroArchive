@@ -10,7 +10,7 @@ author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: manojanasuri16/RetroClock
-version: 0.2.1
+version: 0.2.6
 released: 2026-12-15
 added: 2026-12-15
 featured: true
@@ -20,12 +20,12 @@ signing: self-signed
 capabilities: [ReadUserData, WriteUserData]
 tested:
   - device: '808'
-    status: partial
-    notes: 'Earlier 0.1.x versions ran on the owner''s Nokia 808. Version 0.2.0 (alarms rung by RetroClock itself, sound page) was copied to the phone but not yet tried, and 0.2.1 only changes its app IDs.'
+    status: works
+    notes: 'Version 0.2.6 was installed and tried on the owner''s Nokia 808: the built-in sounds, songs from the card, the volume keys and an alarm with the phone locked all play. Not tried yet: the Silent profile.'
 installNotes:
   - '**Nokia 808 only (Symbian Belle).** It is built for the 808''s 360 x 640 touch screen.'
-  - 'Copy **RetroClock-0.2.1.sis** to the phone, open it in the file manager and install it to the memory card. It is self-signed and uses only ReadUserData and WriteUserData.'
-  - 'Updating from 0.2.0 or older: 0.2.1 has new app IDs, so the phone treats it as a new app and it can''t read the old settings. Open the old RetroClock and switch its alarms off, remove it in Settings > Application manager, then install 0.2.1 and set your alarms again.'
+  - 'Copy **RetroClock-0.2.6.sis** to the phone, open it in the file manager and install it to the memory card. It is self-signed and uses only ReadUserData and WriteUserData.'
+  - 'Updating from 0.2.1 or newer keeps your alarms and settings: install 0.2.6 over it. From 0.2.0 or older, the phone treats it as a new app (new app IDs) and can''t read the old settings: open the old RetroClock and switch its alarms off, remove it in Settings > Application manager, then install 0.2.6 and set your alarms again.'
 knownIssues:
   - 'After the phone restarts, open RetroClock once. A self-signed app can''t start itself at boot, so until then its alarms ring as a plain reminder note from the phone a minute late (Settings > Backup reminder, on by default).'
   - 'An alarm can''t switch a powered-off phone on.'
@@ -37,8 +37,9 @@ description: |
   ### Alarms
 
   - RetroClock rings its alarms itself, on a full-screen page with the time, a pulsing bell, and **Snooze** and **Stop**. The keylock turns off while an alarm rings.
-  - Each alarm has its own **sound**: Chime, Silent (vibrate only), your own sounds from the phone and memory card, or the phone's built-in tones. Tap a sound to hear it, tap again to stop.
-  - Each alarm has its own **volume** (1 to 10), an optional rising volume, and vibrate on or off.
+  - Each alarm has its own **sound**: six that come with the app (Chime, Bell, Digital, Beacon, Marimba, Birds), Silent (vibrate only), the songs on the phone and memory card (listed as All songs, Artists, Albums and Folders), or the phone's built-in tones. Tap a sound to hear it, tap again to stop.
+  - Each alarm has its own **volume** (1 to 10), an optional rising volume, and vibrate on or off. The volume keys set it on the sound page and make a ringing alarm louder or quieter.
+  - Alarms ring with the screen locked, with no need to slide the lock first.
   - Repeat days, labels, and a snooze you can dismiss early from the alarm card.
   - Settings for snooze length, how long an alarm rings before it stops by itself, and a backup reminder.
 
