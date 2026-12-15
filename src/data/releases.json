@@ -1,6 +1,6 @@
 {
   "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-15T07:20:55.654Z",
+    "fetched": "2026-12-15T08:51:55.320Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-15T07:20:59.204Z",
+    "fetched": "2026-12-15T08:51:58.308Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -143,7 +143,7 @@
     ]
   },
   "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-15T07:20:56.964Z",
+    "fetched": "2026-12-15T08:51:56.459Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -231,7 +231,7 @@
     ]
   },
   "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-15T07:20:57.405Z",
+    "fetched": "2026-12-15T08:51:56.839Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -283,7 +283,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-15T07:20:56.150Z",
+    "fetched": "2026-12-15T08:51:49.420Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -369,7 +369,7 @@
     ]
   },
   "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-15T07:20:56.546Z",
+    "fetched": "2026-12-15T08:51:56.077Z",
     "latest": {
       "tag": "v1.2.0",
       "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
@@ -446,7 +446,7 @@
     ]
   },
   "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-15T07:20:54.744Z",
+    "fetched": "2026-12-15T08:51:54.105Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -480,7 +480,7 @@
     ]
   },
   "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-15T07:20:58.774Z",
+    "fetched": "2026-12-15T08:51:57.933Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
@@ -571,7 +571,7 @@
     ]
   },
   "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-15T07:20:54.338Z",
+    "fetched": "2026-12-15T08:51:53.717Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -625,7 +625,7 @@
     ]
   },
   "manojanasuri16/RetroYTM": {
-    "fetched": "2026-12-15T07:20:58.315Z",
+    "fetched": "2026-12-15T08:51:57.523Z",
     "latest": {
       "tag": "native-v0.2.17",
       "name": "RetroYTM native 0.2.17: equaliser and smooth look",
@@ -644,7 +644,7 @@
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.17/SHA256SUMS.txt",
           "size": 93,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "167156c0aaa079150eef7e133ea8609a575100dee8041c2a77ee4cc1ed14044e"
         }
       ]
@@ -689,7 +689,7 @@
     ]
   },
   "manojanasuri16/RetroClock": {
-    "fetched": "2026-12-15T07:20:55.194Z",
+    "fetched": "2026-12-15T08:51:54.474Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroClock 0.2.6: alarms ring with sound, also when locked",
@@ -701,14 +701,14 @@
           "name": "RetroClock-0.2.6.sis",
           "url": "https://github.com/manojanasuri16/RetroClock/releases/download/v0.2.6/RetroClock-0.2.6.sis",
           "size": 308940,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "74056c10aa75c9d09d916f2971ea291a92682fed5598707e56ada59490c41fb5"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/manojanasuri16/RetroClock/releases/download/v0.2.6/SHA256SUMS.txt",
           "size": 87,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "0ee9a6e94b62c04f4a2af0e7f1c9a93163771dd50a0bbbe3c51abbc542e35d2d"
         }
       ]
@@ -725,6 +725,40 @@
         "published": "2026-12-15T04:42:25Z",
         "body": "RetroClock rings its own alarms. Since 0.2.0 it shows a full-screen page with Snooze and Stop, instead of using the phone's Clock app, and each alarm has its own sound, volume, rising volume and vibrate.\n\n0.2.1 has new app IDs. Switch the alarms of the old RetroClock off, remove it, then install 0.2.1 and set your alarms again.\n\nAfter a phone restart, open RetroClock once; until then alarms ring as a reminder note a minute late.\n",
         "url": "https://github.com/manojanasuri16/RetroClock/releases/tag/v0.2.1"
+      }
+    ]
+  },
+  "manojanasuri16/RetroGallery": {
+    "fetched": "2026-12-15T08:51:48.435Z",
+    "latest": {
+      "tag": "v0.2.6",
+      "name": "RetroGallery 0.2.6: new photos fast, Recently Deleted grid",
+      "published": "2026-12-15T08:51:25Z",
+      "body": "Fixes for the Nokia 808.\n\n- New photos show within a few seconds of opening the app (a quick look at the camera folders runs before the full scan, which used to take a minute or two).\n- Coming back from another app is instant: the library and the open photo are kept when nothing changed.\n- Recently Deleted is now a thumbnail grid like the main gallery, with the days left on each picture; tap to pick, then Recover or Delete.\n- The options sheet in the viewer dims the open photo behind it.\n- Videos keep a film tile with their length; the phone has no way for apps to grab a video frame.\n\nInstall: open the .sis on the phone (it is self-signed; allow all software). Requires a Nokia 808 PureView. No Python needed.\n",
+      "url": "https://github.com/manojanasuri16/RetroGallery/releases/tag/v0.2.6",
+      "assets": [
+        {
+          "name": "RetroGallery-0.2.6.sis",
+          "url": "https://github.com/manojanasuri16/RetroGallery/releases/download/v0.2.6/RetroGallery-0.2.6.sis",
+          "size": 198032,
+          "downloads": 0,
+          "sha256": "ca4b650bdb82e6ff5ae9e0609c061911cb4fb19ef7dd6db38ae43cdec5d598d2"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/manojanasuri16/RetroGallery/releases/download/v0.2.6/SHA256SUMS.txt",
+          "size": 89,
+          "downloads": 0,
+          "sha256": "f8a6a62392996e550a5b808ce6062eb6afa173c7e27335b4e6ba8487bc1e9b0d"
+        }
+      ]
+    },
+    "history": [
+      {
+        "tag": "v0.2.6",
+        "published": "2026-12-15T08:51:25Z",
+        "body": "Fixes for the Nokia 808.\n\n- New photos show within a few seconds of opening the app (a quick look at the camera folders runs before the full scan, which used to take a minute or two).\n- Coming back from another app is instant: the library and the open photo are kept when nothing changed.\n- Recently Deleted is now a thumbnail grid like the main gallery, with the days left on each picture; tap to pick, then Recover or Delete.\n- The options sheet in the viewer dims the open photo behind it.\n- Videos keep a film tile with their length; the phone has no way for apps to grab a video frame.\n\nInstall: open the .sis on the phone (it is self-signed; allow all software). Requires a Nokia 808 PureView. No Python needed.\n",
+        "url": "https://github.com/manojanasuri16/RetroGallery/releases/tag/v0.2.6"
       }
     ]
   }

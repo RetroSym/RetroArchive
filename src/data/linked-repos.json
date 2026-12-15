@@ -518,5 +518,28 @@
     "linkedFrom": [
       "src/content/apps/retroclock.yaml"
     ]
+  },
+  {
+    "repo": "manojanasuri16/RetroGallery",
+    "kind": "app",
+    "linksTo": [
+      "gallery-core-cpp",
+      "site:https://manojanasuri16.github.io/RetroArchive/"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/content/apps/retrogallery.yaml"
+    ]
+  },
+  {
+    "repo": "manojanasuri16/gallery-core-cpp",
+    "kind": "library",
+    "linksTo": [
+      "symbian-s60v3-toolchain"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/content/apps/retrogallery.yaml",
+      "RetroArchive:src/data/opensource.json",
+      "RetroGallery:README.md"
+    ]
   }
 ]

@@ -1,0 +1,55 @@
+name: RetroGallery
+tagline: 'A fast dark photo and video gallery for the Nokia 808 PureView'
+summary: 'Browse, view, edit and share the 808 PureView photos and videos with a fast grid, pinch zoom, a full photo editor and a 30-day Recently Deleted. Nokia 808 only: it needs the touch screen.'
+kind: app
+source: mine
+platform: symbian
+runtime: native
+category: media
+author: Manoj Anasuri
+authorUrl: https://github.com/manojanasuri16
+license: MIT
+repo: manojanasuri16/RetroGallery
+version: 0.2.6
+catalogVersion: 0.2.6
+released: 2026-12-15
+added: 2026-12-15
+featured: true
+icon: retrogallery/icon.png
+files:
+  - name: RetroGallery-0.2.6.sis
+    url: https://github.com/manojanasuri16/RetroGallery/releases/download/v0.2.6/RetroGallery-0.2.6.sis
+    kind: sis
+    size: 198032
+    sha256: ca4b650bdb82e6ff5ae9e0609c061911cb4fb19ef7dd6db38ae43cdec5d598d2
+signing: self-signed
+capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment, ReadDeviceData, SwEvent]
+tested:
+  - device: '808'
+    status: works
+    notes: 'Runs on a real Nokia 808 (owner''s tests, 2026-12-14 and 2026-12-15, 0.2.0 to 0.2.6).'
+installNotes:
+  - '**Nokia 808 PureView only** (the interface needs a touch screen). No Python needed.'
+  - 'Install **RetroGallery-0.2.6.sis** by opening it on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings and accept the warning.'
+  - 'Its cache and settings live in `E:\Data\RetroGallery\` and the log is `E:\retrogallery_log.txt`.'
+knownIssues:
+  - 'Videos show a film tile with their length, not a picture from the video: the phone gives apps no way to grab a frame.'
+  - 'Plays the video formats the phone''s own decoders support; other files show a message.'
+  - 'Touch UI for the 360x640 screen only. Other phones are untested.'
+description: |
+  **RetroGallery** is a fast, dark photo and video gallery for the **Nokia 808 PureView**, written in native C++ for Symbian Belle.
+
+  ### Features
+
+  - Grid with 4 photos per row, a timeline and albums by folder, with smooth scrolling and a thumbnail cache on disk. New photos show within a few seconds of opening the app.
+  - Photo viewer with pinch and double-tap zoom, pan, swipe to the next photo, pull down to close, a strip of small pictures, slideshow, favourites, rename, hide and share.
+  - Details panel with the camera, exposure, lens, location and a "Show all EXIF" screen.
+  - Delete goes to Recently Deleted for 30 days, shown as a thumbnail grid with the days left, with restore.
+  - Photo editor: looks, 11 adjustment dials, crop with aspect presets, rotate, flip and straighten, curves per channel, colour mix by hue band, undo and redo, copy and paste edits. Saving writes a copy beside the original and never changes it.
+  - Video player for the formats the phone's own decoders play, laid out like the Videos app.
+
+  ### Reusable parts of this app
+
+  - [gallery-core-cpp](https://github.com/manojanasuri16/gallery-core-cpp) 0.1.0: the portable C++98 core (EXIF, MP4 info, library, thumbnail cache, trash, edit maths, gestures).
+
+  Source and build notes are in the [GitHub repository](https://github.com/manojanasuri16/RetroGallery) (`native-app/`). There are no screenshots yet.
