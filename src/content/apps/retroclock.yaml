@@ -1,0 +1,57 @@
+name: RetroClock
+tagline: 'Clock app for the Nokia 808: alarms with your own sound, world clock, timers, stopwatch and bedtime'
+summary: 'A dark, modern clock app for the Nokia 808 with alarms that ring with your own sound and volume, a world clock, timers, a stopwatch and bedtime. After the phone restarts, open it once so its alarms ring. Nokia 808 (Symbian Belle) only.'
+kind: app
+source: mine
+platform: symbian
+runtime: native
+category: utility
+author: Manoj Anasuri
+authorUrl: https://github.com/manojanasuri16
+license: MIT
+repo: manojanasuri16/RetroClock
+version: 0.2.0
+released: 2026-12-15
+added: 2026-12-15
+featured: true
+icon: retroclock/icon.png
+screenshots: [retroclock/1.png, retroclock/2.png, retroclock/3.png, retroclock/4.png, retroclock/5.png, retroclock/6.png, retroclock/7.png, retroclock/8.png]
+signing: self-signed
+capabilities: [ReadUserData, WriteUserData]
+tested:
+  - device: '808'
+    status: partial
+    notes: 'Earlier 0.1.x versions ran on the owner''s Nokia 808. Version 0.2.0 (alarms rung by RetroClock itself, sound page) has not been tested on the phone yet.'
+installNotes:
+  - '**Nokia 808 only (Symbian Belle).** It is built for the 808''s 360 x 640 touch screen.'
+  - 'Copy **RetroClock-0.2.0.sis** to the phone, open it in the file manager and install it to the memory card. It is self-signed and uses only ReadUserData and WriteUserData.'
+  - 'Updating from 0.1.x: your alarms are moved over on the first start, and the old entries in the phone''s Clock app are removed.'
+knownIssues:
+  - 'After the phone restarts, open RetroClock once. A self-signed app can''t start itself at boot, so until then its alarms ring as a plain reminder note from the phone a minute late (Settings > Backup reminder, on by default).'
+  - 'An alarm can''t switch a powered-off phone on.'
+  - 'If two alarms are set for the same minute, only the first rings.'
+  - 'Not yet confirmed on the phone: whether alarm sounds play in the Silent profile.'
+description: |
+  **RetroClock** is a clock app for the **Nokia 808 PureView**, in the style of a modern phone clock: a dark theme, smooth shapes and its own large stroked digits.
+
+  ### Alarms
+
+  - RetroClock rings its alarms itself, on a full-screen page with the time, a pulsing bell, and **Snooze** and **Stop**. The keylock turns off while an alarm rings.
+  - Each alarm has its own **sound**: Chime, Silent (vibrate only), your own sounds from the phone and memory card, or the phone's built-in tones. Tap a sound to hear it, tap again to stop.
+  - Each alarm has its own **volume** (1 to 10), an optional rising volume, and vibrate on or off.
+  - Repeat days, labels, and a snooze you can dismiss early from the alarm card.
+  - Settings for snooze length, how long an alarm rings before it stops by itself, and a backup reminder.
+
+  ### Also in the app
+
+  - **World clock** with its own table of 246 cities and 2026 daylight-saving rules.
+  - **Timers** that ring with a chime and vibration, with a backup alarm in case the app is closed.
+  - **Stopwatch** with laps, and a **Bedtime** page with a schedule and reminder.
+
+  ### How alarms ring
+
+  Each alarm is saved in the phone's alarm service in RetroClock's own category, set so that the phone shows nothing for it. When it is due, the alarm service wakes RetroClock, which rings it with your sound and volume. A small helper program installed with the app opens RetroClock if it is closed.
+
+  It is native C++ (Avkon), built with the S60 3rd Edition FP2 (3.2) SDK and GCCE. The screenshots are previews rendered on a PC from the app's real drawing code, not photos of the phone.
+
+  Source and build instructions are in the [GitHub repository](https://github.com/manojanasuri16/RetroClock).
