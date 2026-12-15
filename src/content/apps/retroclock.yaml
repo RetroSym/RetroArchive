@@ -10,7 +10,7 @@ author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: manojanasuri16/RetroClock
-version: 0.2.0
+version: 0.2.1
 released: 2026-12-15
 added: 2026-12-15
 featured: true
@@ -21,11 +21,11 @@ capabilities: [ReadUserData, WriteUserData]
 tested:
   - device: '808'
     status: partial
-    notes: 'Earlier 0.1.x versions ran on the owner''s Nokia 808. Version 0.2.0 (alarms rung by RetroClock itself, sound page) has not been tested on the phone yet.'
+    notes: 'Earlier 0.1.x versions ran on the owner''s Nokia 808. Version 0.2.0 (alarms rung by RetroClock itself, sound page) was copied to the phone but not yet tried, and 0.2.1 only changes its app IDs.'
 installNotes:
   - '**Nokia 808 only (Symbian Belle).** It is built for the 808''s 360 x 640 touch screen.'
-  - 'Copy **RetroClock-0.2.0.sis** to the phone, open it in the file manager and install it to the memory card. It is self-signed and uses only ReadUserData and WriteUserData.'
-  - 'Updating from 0.1.x: your alarms are moved over on the first start, and the old entries in the phone''s Clock app are removed.'
+  - 'Copy **RetroClock-0.2.1.sis** to the phone, open it in the file manager and install it to the memory card. It is self-signed and uses only ReadUserData and WriteUserData.'
+  - 'Updating from 0.2.0 or older: 0.2.1 has new app IDs, so the phone treats it as a new app and it can''t read the old settings. Open the old RetroClock and switch its alarms off, remove it in Settings > Application manager, then install 0.2.1 and set your alarms again.'
 knownIssues:
   - 'After the phone restarts, open RetroClock once. A self-signed app can''t start itself at boot, so until then its alarms ring as a plain reminder note from the phone a minute late (Settings > Backup reminder, on by default).'
   - 'An alarm can''t switch a powered-off phone on.'
