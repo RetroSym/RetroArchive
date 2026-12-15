@@ -1,0 +1,23 @@
+name: Assassin's Creed HD
+tagline: "Assassin's Creed for Symbian touch phones"
+summary: 'Assassin''s Creed HD for Symbian. A big 160 MB install built for newer Symbian touch phones, not the N79.'
+kind: game
+source: community
+platform: symbian
+runtime: native
+category: game-action
+author: Gameloft
+license: Commercial (no longer sold)
+added: 2026-12-15
+files:
+  - name: AssassinsCreedHD.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/assassins-creed-hd/AssassinsCreedHD.sisx
+    kind: sisx
+    size: 168403196
+    sha256: 53111a6c922e95a0dff814927273034ed6fada941c129d4affdf3ebfdcab6408
+installNotes:
+  - 'Install the file directly from the File manager.'
+knownIssues:
+  - 'Commercial or fan-made software mirrored for preservation. Rights belong to the original owners. See [About and removals](/about/).'
+description: |
+  **Assassin's Creed HD** for Symbian, a large (about 160 MB) HD build. The version is not recorded in the file name. It may need a newer Symbian than the N79's S60 3rd Edition.

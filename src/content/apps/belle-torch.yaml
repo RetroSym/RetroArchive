@@ -1,0 +1,21 @@
+name: Belle Torch
+tagline: "A torch app for Symbian Belle"
+summary: 'A small torch app for Symbian Belle phones. Built for newer Symbian, not the N79.'
+kind: app
+source: community
+platform: symbian
+runtime: native
+category: utility
+author: Unknown
+license: Unknown
+added: 2026-12-15
+files:
+  - name: BelleTorch.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/belle-torch/BelleTorch.sisx
+    kind: sisx
+    size: 61640
+    sha256: a219fea26093d7f67b0d23b32f1887d075501f17ae37c00c467b42fd88713eb0
+installNotes:
+  - 'Install the file directly from the File manager.'
+description: |
+  **Belle Torch** is a small torch app for Symbian Belle. The version is not recorded in the file name. It may need a newer Symbian than the N79's S60 3rd Edition.

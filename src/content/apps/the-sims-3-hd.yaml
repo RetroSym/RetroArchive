@@ -1,0 +1,23 @@
+name: The Sims 3 HD
+tagline: "The Sims 3 for Symbian touch phones"
+summary: 'The Sims 3 HD for Symbian. A 48 MB install built for newer Symbian touch phones, not the N79.'
+kind: game
+source: community
+platform: symbian
+runtime: native
+category: game-strategy
+author: EA Mobile
+license: Commercial (no longer sold)
+added: 2026-12-15
+files:
+  - name: TheSims3HD.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/the-sims-3-hd/TheSims3HD.sisx
+    kind: sisx
+    size: 50290168
+    sha256: 2379ad89f4a215fa49e524b05942e719b4bbe6cbfa023468456c3e649b3193f2
+installNotes:
+  - 'Install the file directly from the File manager.'
+knownIssues:
+  - 'Commercial or fan-made software mirrored for preservation. Rights belong to the original owners. See [About and removals](/about/).'
+description: |
+  **The Sims 3 HD** for Symbian. The version is not recorded in the file name. It may need a newer Symbian than the N79's S60 3rd Edition.

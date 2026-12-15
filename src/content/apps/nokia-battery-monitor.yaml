@@ -1,0 +1,21 @@
+name: Nokia Battery Monitor
+tagline: "Battery status and tips"
+summary: 'Nokia''s Battery Monitor for Symbian. Shows battery status and power use. May need a newer Symbian than the N79.'
+kind: app
+source: community
+platform: symbian
+runtime: native
+category: system
+author: Nokia
+license: Freeware
+added: 2026-12-15
+files:
+  - name: NokiaBatteryMonitor.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/nokia-battery-monitor/NokiaBatteryMonitor.sisx
+    kind: sisx
+    size: 459600
+    sha256: acb763a06cbbf7b009347a74f567547005238d79f2921bb7ab73f580c8ae2c51
+installNotes:
+  - 'Install the file directly from the File manager.'
+description: |
+  **Nokia Battery Monitor** shows battery information. The version is not recorded in the file name. It may need a newer Symbian than the N79's S60 3rd Edition.

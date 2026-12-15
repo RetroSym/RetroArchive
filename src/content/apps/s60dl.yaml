@@ -1,0 +1,21 @@
+name: S60DL
+tagline: "S60DL 3.2.0 for S60"
+summary: 'S60DL 3.2.0, an S60 installer file. What it does is not recorded here, so check before installing.'
+kind: app
+source: community
+platform: symbian
+runtime: native
+category: utility
+author: Unknown
+license: Unknown
+added: 2026-12-15
+files:
+  - name: S60DL-3.2.0.sis
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/s60dl-3.2.0/S60DL-3.2.0.sis
+    kind: sis
+    size: 623724
+    sha256: 7e3bc26b3c2418f02f0ff1c04d2f5922d74ed0c4cb92146297a99ad300791e2f
+installNotes:
+  - 'Install the file directly from the File manager.'
+description: |
+  **S60DL 3.2.0** is an S60 installer file. What it does and the author is not recorded in the file name.

@@ -1,0 +1,21 @@
+name: Easy StopWatch
+tagline: "A simple stopwatch"
+summary: 'A simple stopwatch app for Symbian phones.'
+kind: app
+source: community
+platform: symbian
+runtime: native
+category: utility
+author: Unknown
+license: Unknown
+added: 2026-12-15
+files:
+  - name: EasyStopWatch.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/easy-stopwatch/EasyStopWatch.sisx
+    kind: sisx
+    size: 888640
+    sha256: 578bb5b8609eae0d13d0af862730037d877b8d81581b4083efde16b63b4a58d6
+installNotes:
+  - 'Install the file directly from the File manager.'
+description: |
+  **Easy StopWatch** is a simple stopwatch. The version is not recorded in the file name. It may need a newer Symbian than the N79's S60 3rd Edition.

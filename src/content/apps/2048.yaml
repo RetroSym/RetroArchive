@@ -1,0 +1,21 @@
+name: "2048"
+tagline: "The sliding-tile number puzzle"
+summary: 'The 2048 tile puzzle for Symbian. Slide tiles to merge matching numbers. Built for newer Symbian phones, so it may not run on an N79.'
+kind: game
+source: community
+platform: symbian
+runtime: native
+category: game-puzzle
+author: Unknown
+license: Unknown
+added: 2026-12-15
+files:
+  - name: 2048.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/2048/2048.sisx
+    kind: sisx
+    size: 107908
+    sha256: 90154e3e5aeeb501b6bbcd3d64e5a23ffa86814cf145e9099682092f6f236974
+installNotes:
+  - 'Install the file directly from the File manager.'
+description: |
+  **2048** is the sliding-tile number puzzle. The version is not recorded in the file name. It may need a newer Symbian than the N79's S60 3rd Edition.

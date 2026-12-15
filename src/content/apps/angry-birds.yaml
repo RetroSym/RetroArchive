@@ -1,0 +1,23 @@
+name: Angry Birds
+tagline: "Fling birds at the pigs"
+summary: 'Rovio''s Angry Birds for Symbian. Fling birds at the pigs to knock down their shelters. Built for newer Symbian touch phones, not the N79.'
+kind: game
+source: community
+platform: symbian
+runtime: native
+category: game-action
+author: Rovio
+license: Commercial (no longer sold)
+added: 2026-12-15
+files:
+  - name: AngryBirds.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/angry-birds/AngryBirds.sisx
+    kind: sisx
+    size: 12387204
+    sha256: 05efd0772361f96dca40c034d395d70c3e884ccc9cfd82f14eae2833b76c5fdd
+installNotes:
+  - 'Install the file directly from the File manager.'
+knownIssues:
+  - 'Commercial or fan-made software mirrored for preservation. Rights belong to the original owners. See [About and removals](/about/).'
+description: |
+  **Angry Birds** for Symbian. The version is not recorded in the file name. It may need a newer Symbian than the N79's S60 3rd Edition.

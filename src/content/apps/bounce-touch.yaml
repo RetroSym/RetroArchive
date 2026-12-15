@@ -1,0 +1,23 @@
+name: Bounce Touch
+tagline: "Bounce for touch screens"
+summary: 'Bounce Touch for Symbian touch phones. Guide the ball through levels. Built for touch screens, so it will not suit the N79.'
+kind: game
+source: community
+platform: symbian
+runtime: native
+category: game-arcade
+author: Nokia
+license: Commercial (no longer sold)
+added: 2026-12-15
+files:
+  - name: BounceTouch.sis
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/bounce-touch/BounceTouch.sis
+    kind: sis
+    size: 2995920
+    sha256: 0ef6b509e4b55f7ae09624967fbb423158dbc844cb102940f597292d21748c0a
+installNotes:
+  - 'Install the file directly from the File manager.'
+knownIssues:
+  - 'Commercial or fan-made software mirrored for preservation. Rights belong to the original owners. See [About and removals](/about/).'
+description: |
+  **Bounce Touch** is the touch-screen Bounce game. The version is not recorded in the file name. It may need a newer Symbian than the N79's S60 3rd Edition.

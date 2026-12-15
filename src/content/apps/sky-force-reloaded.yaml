@@ -15,6 +15,12 @@ files:
     kind: sis
     size: 1177460
     sha256: a2658d0551822caaef83bf4f12617291730d2fd7d19d2f33cf79f529d62f8b2a
+  - name: SkyForceReloaded.sisx
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/sky-force-reloaded/SkyForceReloaded.sisx
+    kind: sisx
+    size: 1726752
+    sha256: 0755749428863ec9c26b9d4c23a1a044a0551c51ee53aae2651dda08aafd4cd7
+    note: Second build, .sisx
 tested:
   - device: n79
     status: works
