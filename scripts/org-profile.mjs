@@ -57,10 +57,6 @@ Not every app has run on every phone listed. Each repo says what was tested and 
 
 ${libs.join('\n')}
 
-## Find things
-
-- **[RetroArchive](${site})**: apps, games and SDKs for the N79, N82 and 808, with a filter by phone.
-
 ## Licence
 
 Most repos are MIT. Each repo has its own LICENSE file. Apps are unofficial hobby projects, not made or endorsed by the services they connect to.
