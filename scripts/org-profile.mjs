@@ -42,6 +42,8 @@ Native apps and tools for old Nokia Symbian phones: the **N79** and **N82** (S60
 
 Everything here is built on Linux with an open toolchain and tested on real phones where the repo says so. Downloads, screenshots and install guides are on **[RetroArchive](${site})**.
 
+> **[SymbioLink](https://github.com/${ORG}/SymbioLink)**: adb and scrcpy for Symbian. \`pip install symbiolink\` · [Demo](https://retrosym.github.io/SymbioLink/demo.html) · [PyPI](https://pypi.org/p/symbiolink)
+
 ## Apps
 
 | App | What it does | Phones |
