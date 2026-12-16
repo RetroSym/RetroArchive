@@ -150,7 +150,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/symbian-unlock-guide",
+    "repo": "RetroSym/symbian-unlock-guide",
     "kind": "guide",
     "linksTo": [],
     "linkedFrom": [
@@ -454,7 +454,7 @@
     "kind": "app",
     "linksTo": [
       "RetroSym/symbian-s60v3-toolchain",
-      "manojanasuri16/symbian-unlock-guide",
+      "RetroSym/symbian-unlock-guide",
       "RetroSym/RetroSend",
       "RetroSym/RetroTele",
       "RetroSym/localsend-py22",

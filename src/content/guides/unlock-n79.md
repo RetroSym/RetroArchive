@@ -6,7 +6,7 @@ tags: [unlock, hack, easyhackkit, n79, rompatcher]
 updated: 2026-11-22
 ---
 
-This guide condenses the [symbian-unlock-guide](https://github.com/manojanasuri16/symbian-unlock-guide) repository, which covers the N79 and N82 with EasyHackKit 2.0. The full guide has device notes, troubleshooting and a glossary. Read it before you start.
+This guide condenses the [symbian-unlock-guide](https://github.com/RetroSym/symbian-unlock-guide) repository, which covers the N79 and N82 with EasyHackKit 2.0. The full guide has device notes, troubleshooting and a glossary. Read it before you start.
 
 **Only do this on a phone you own.** On Symbian, "hacking" means removing Platform Security. It lets the phone install unsigned apps and reach the protected folders. The phone then stops checking signatures, so only install files you trust. Disabling this security is at your own risk. Carrier unlocking is not part of it.
 
