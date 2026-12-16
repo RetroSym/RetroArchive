@@ -23,7 +23,7 @@ files:
 description: |
   **Python for S60 2.0.0** runs Python 2.5 scripts and apps. It is a separate runtime from [Python for S60 1.4.5](/sdks/pys60-runtime/) (Python 2.2), and apps are built for one or the other.
 
-  In this archive it is needed by the touch builds for the **Nokia 808 PureView**: [RetroYTM](/apps/retroytm/) (808 only) and the `*-pys60-2.0.sis` builds of [RetroSend](/apps/retrosend/), [SymbioLink](/apps/symbiolink/) and [RetroBuds](/apps/retrobuds/).
+  In this archive it is needed by the touch builds for the **Nokia 808 PureView**: [RetroYTM](/apps/retroytm/) (808 only) the `*-pys60-2.0.sis` builds of [RetroSend](/apps/retrosend/) and [RetroBuds](/apps/retrobuds/), and `SymbioLink-Anna-Belle.sis` from [SymbioLink](/apps/symbiolink/).
 
   ### Files
 

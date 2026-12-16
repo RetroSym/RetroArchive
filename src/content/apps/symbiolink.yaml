@@ -1,6 +1,6 @@
 name: SymbioLink
 tagline: 'adb and scrcpy for Symbian: files, screenshots, live mirror and keypad from your PC'
-summary: 'Control and mirror your Symbian phone from a Linux PC, like adb and scrcpy for Android: files, screen mirror, keypad, installs and logs over Wi-Fi or USB. Needs a developer-unlocked phone (Open4All). Touch phones need the PyS60 2.0 build.'
+summary: 'Control and mirror your Symbian phone from a Linux PC, like adb and scrcpy: files, live screen, keys, touch and logs over Wi-Fi or USB. Needs Open4All. S60v3 and Anna/Belle have separate builds.'
 kind: app
 source: mine
 platform: symbian
@@ -11,8 +11,8 @@ authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: RetroSym/SymbioLink
 homepage: https://pypi.org/project/symbiolink/
-version: 0.7.4
-released: 2026-12-11
+version: 0.7.7
+released: 2026-12-16
 added: 2026-11-29
 featured: true
 requires: [pys60-runtime]
@@ -38,34 +38,36 @@ tested:
     status: works
     notes: 'USB (PC Suite mode) and Wi-Fi: device info, screenshots (not black), file transfer, clipboard, taps and swipes, keys, typing with digits, contacts and SMS list, camera, pairing, and every option of the touch UI with the PyS60 2.0 build.'
 installNotes:
-  - '**Requires Python for S60 1.4.5: install it first** ([Python for S60 1.4.5](/sdks/pys60-runtime/), direct download [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis)). It is no longer bundled. If an update over an older bundled install is refused (error -30478 / Update error), uninstall the app first, then install the new package.'
-  - '**Needs a developer-unlocked phone:** the package asks for system capabilities (`SwEvent` for keys, `TrustedUI` for silent installs, `PowerMgmt`, `CommDD` for the USB cable) that a stock phone refuses. Apply **Open4All** with RomPatcher+ (set it to apply at every start) before installing; see the [unlock guide](/guides/unlock-n79/). If Open4All is off when you install, you get "Access not granted".'
-  - 'On the PC (Linux, Python 3.9+): `pipx install symbiolink`. This gives you `symdb` and `symcast` and carries the phone installer: `symdb sis-path` prints where `SymbioLink.sis` is.'
-  - 'Install **SymbioLink.sis** to **phone memory (C:)**, on the same drive as Python for S60 (start at boot also needs C:). After that, `symdb install SymbioLink.sis` updates it from the PC with no taps on the phone.'
-  - 'For the USB cable (Linux, once): `symdb setup-udev --install`, then set the phone''s connection mode to **PC Suite**.'
-  - 'Open SymbioLink on the phone. It asks once which Wi-Fi network to use and remembers it (Options, Wi-Fi network to change it). Then on the PC: `symcast --usb` or `symcast <phone IP>`, and `symdb connect <phone IP>` for the command line.'
+  - '**1. Unlock the phone.** Turn on **Open4All** (RomPatcher+) before installing. S60v3: see the [unlock guide](/guides/unlock-n79/). Anna/Belle need custom firmware or RomPatcher+ with Open4All. Without it you get "Access not granted".'
+  - '**2. Install Python.** S60v3: [Python for S60 1.4.5](/sdks/pys60-runtime/). Anna/Belle: [Python for S60 2.0](/sdks/pys60-2-runtime/).'
+  - '**3. Install SymbioLink** on the same drive as Python. S60v3: **SymbioLink-S60v3.sis** (app name "SymbioLink S60v3"). Anna/Belle: **SymbioLink-Anna-Belle.sis** (app name "SymbioLink Belle").'
+  - '**4. On the PC** (Linux, Python 3.9+): `pipx install symbiolink`. For the USB cable, once: `symdb setup-udev --install`, then set the phone to **PC Suite** mode.'
+  - '**5. Connect.** Open SymbioLink on the phone, then `symcast --usb` or `symcast <phone IP>`.'
+  - '**Updating:** `pipx upgrade symbiolink`, then `symdb install-app` and open the installer it names in Files. If an update from 0.6.2 or older is refused (-30478), uninstall SymbioLink once.'
 knownIssues:
-  - '**Nokia 808 PureView:** works since 0.7.4. Install the PyS60 2.0 runtime and `SymbioLink-pys60-2.0.sis` for finger input in the app; the PyS60 1.4.5 build installs too but its screens only react to keys. Silent installs from the PC (`symdb install`) are refused on the 808 (-46), so install updates from the phone. The 808 Wi-Fi can doze: if `symdb` says No route to host, run any USB command or wake the phone.'
+  - '**Nokia 808:** silent installs from the PC (`symdb install`) are refused (-46), so install from the phone. Its Wi-Fi can doze: if `symdb` says No route to host, wake the phone or run a USB command.'
   - 'Mirroring is capped at about 10 fps by the phone''s JPEG encoding.'
   - 'The keypad autolock blocks injected keys until the phone is unlocked (LSK then `*`).'
   - 'In the Offline profile the phone itself asks whether to allow Wi-Fi each time SymbioLink starts; use another profile to avoid it.'
   - 'Installing SymbioLink on a different drive than Python for S60 does not work yet; use phone memory.'
   - '`symdb reboot` is not available (no restart API in the public S60 3rd SDKs).'
-  - 'One client at a time and no authentication: use it on your own network or cable.'
+  - 'One client at a time. Pairing is required over Wi-Fi but traffic is not encrypted: use your own network or the cable.'
   - 'USB needs Linux and the udev rule. Windows and macOS PCs are not tested.'
 description: |
-  **SymbioLink** is what `adb` and `scrcpy` are for Android, made for Symbian S60 3rd Edition phones (FP1 and FP2). A small server runs on the phone (Python for S60 1.4.5 plus a native module and a USB relay), and two tools run on your Linux PC:
+  **SymbioLink** is what `adb` and `scrcpy` are for Android, made for Symbian S60 3rd Edition (FP1 and FP2) and Anna/Belle phones. A small server runs on the phone (Python for S60 plus a native module and a USB relay), and two tools run on your Linux PC:
 
   - **`symdb`**, an adb-style command line: `connect`, `push`, `pull`, `shell ls/mkdir/rm/info/battery`, `screencap`, `input key/text`, silent `install` and `uninstall`, `shell pm list`, `shell am start`, `shell ps`, `shell kill`, `logcat`, `wait-for-device`, `bootstart`, `wifi`, `setup-udev`.
   - **`symcast`**, a live screen mirror (PyQt5) with full keypad control: your keyboard is mapped to the phone keys, there is a clickable keypad, text typing, screenshots and recording.
 
-  Since 0.5 it is built for hands-off use, including by scripts and AI agents: one small installer (Python for S60 1.4.5 installed separately), silent installs, self-update from the PC, start at boot, a remembered Wi-Fi network and an optional port setting in the app.
+  Since 0.5 it is built for hands-off use, including by scripts and AI agents: one small installer per phone family (Python installed separately), silent installs, self-update from the PC, start at boot, a remembered Wi-Fi network and an optional port setting in the app.
 
   It works over **Wi-Fi** (TCP 47020, with UDP discovery) or the **USB cable** in PC Suite mode (Linux, with a udev rule). Install the PC side with `pipx install symbiolink` ([PyPI](https://pypi.org/project/symbiolink/)).
 
   Measured on real phones: mirror about 8-10 fps, file transfer about 130 KB/s up and 250-300 KB/s down, about 55 ms per request.
 
-  Tested on a Nokia N79 and a Nokia N82, over Wi-Fi and USB. The touch-screen **Nokia 808 PureView** works too (tested with 0.7.4, finger input through the PyS60 2.0 build `SymbioLink-pys60-2.0.sis`). The PC package on PyPI is 0.7.4 and the phone installer `SymbioLink.sis` in the same release is built with it.
+  Tested on a Nokia N79 and N82 (S60v3) and a Nokia 808 PureView (Belle), over Wi-Fi and USB.
+
+  [Watch the 20-second demo](https://retrosym.github.io/SymbioLink/demo.html).
 
   **Screenshots:** these are the `symcast` window on the PC, mirroring a real phone: the home screen over USB with the keypad, the menu over Wi-Fi, the key help overlay, and Messaging.
 
