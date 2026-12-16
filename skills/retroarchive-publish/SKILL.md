@@ -1,6 +1,6 @@
 ---
 name: retroarchive-publish
-description: Add or update an app, game or SDK on RetroArchive (https://manojanasuri16.github.io/RetroArchive/), the owner's retro site for Nokia N79 Symbian and Java ME software. Use when the user says "add this to RetroArchive", "publish/list/update on RetroArchive", "put this on the retro site", "release a new version and update the site", or hands over .sis/.sisx/.jar/.jad files to add. Checks the current state of the project, finds anything native or reusable inside it and publishes that as its own open-source repo, brings README, description, release notes and version up to date, releases on GitHub, writes the site entries (app page, Open source page, vault listing), deploys, and then updates every linked repo and the link registry.
+description: Add or update an app, game or SDK on RetroArchive (https://retrosym.github.io/RetroArchive/), the owner's retro site for Nokia N79 Symbian and Java ME software. Use when the user says "add this to RetroArchive", "publish/list/update on RetroArchive", "put this on the retro site", "release a new version and update the site", or hands over .sis/.sisx/.jar/.jad files to add. Checks the current state of the project, finds anything native or reusable inside it and publishes that as its own open-source repo, brings README, description, release notes and version up to date, releases on GitHub, writes the site entries (app page, Open source page, vault listing), deploys, and then updates every linked repo and the link registry.
 ---
 
 # Add or update an entry on RetroArchive
@@ -27,7 +27,7 @@ When the owner hands over a project of their own, do all of this in order, and s
 ## 0. Locate the site repo
 ```bash
 SITE="${RETROARCHIVE_HOME:-$HOME/RetroArchive}"
-[ -d "$SITE/.git" ] && git -C "$SITE" pull --ff-only || gh repo clone manojanasuri16/RetroArchive "$SITE"
+[ -d "$SITE/.git" ] && git -C "$SITE" pull --ff-only || gh repo clone RetroSym/RetroArchive "$SITE"
 cd "$SITE" && [ -d node_modules ] || npm ci
 ```
 Read `src/content.config.ts` for the exact schema, and look at an existing entry in `src/content/apps/` (for example `retrosend.yaml` for own apps, `snake-iii.yaml` for third-party). Check whether the entry already exists (`ls src/content/apps src/content/sdks`): if so you are updating, keep its `added:` date and `featured`.
@@ -102,7 +102,7 @@ After `npm run build`, check it reached the phone catalogue: `grep -P "^(app|gam
 ## RetroStore (ABANDONED 2026-12-16) and catalog.txt
 **RetroStore is abandoned and hidden (`hidden: true`).** Never mention it in any app entry, README, release note, org profile, Open source page or link list, never link `/apps/retrostore/`, never rebuild or release it, and never list it as "installable from" anywhere. Nobody had it installed. `catalog.txt` is still generated and keeps its `RETROSTORE 1` header (file format name, do not rename); the `summary` field stays required by the schema. The notes below are history only.
 
-RetroStore (`/home/manoja/nokia_n79/retrostore`, repo `manojanasuri16/RetroStore`, site entry `src/content/apps/retrostore.yaml`, UID `0xE7A3D5CE`) is an S60 app that lists and installs everything on this site. It reads `https://manojanasuri16.github.io/RetroArchive/catalog.txt`, generated at build time by `src/pages/catalog.txt.ts` from the same data as the pages (first `sisx`/`sis`/`jar` file of each app: name, version, size, sha256, source, platform, tagline, URL, icon URL, summary). Because old Symbian cannot do HTTPS, the phone reads it through a plain-HTTP relay (`retrostore/relay/relay.py`, also published as `s60-http-relay`) that serves `/catalog.txt` and proxies `/get?u=` for URLs under `https://github.com/manojanasuri16/` only.
+RetroStore (`/home/manoja/nokia_n79/retrostore`, repo `manojanasuri16/RetroStore`, site entry `src/content/apps/retrostore.yaml`, UID `0xE7A3D5CE`) is an S60 app that lists and installs everything on this site. It reads `https://retrosym.github.io/RetroArchive/catalog.txt`, generated at build time by `src/pages/catalog.txt.ts` from the same data as the pages (first `sisx`/`sis`/`jar` file of each app: name, version, size, sha256, source, platform, tagline, URL, icon URL, summary). Because old Symbian cannot do HTTPS, the phone reads it through a plain-HTTP relay (`retrostore/relay/relay.py`, also published as `s60-http-relay`) that serves `/catalog.txt` and proxies `/get?u=` for URLs under `https://github.com/manojanasuri16/` only.
 What this means for every listing run:
 - **New or updated entries appear in the store automatically** on the next site deploy. So give each app/game a short `tagline`, a `summary`, a 256 px `icon` (the phone grid shows it), a real `version`, and an installable file (`.sis/.sisx/.jar`) first in `files:` or in the release assets; entries without one are skipped silently. Check the new slug in `dist/catalog.txt` after `npm run build` (`grep -P "^(app|game)\t<slug>\t" dist/catalog.txt`).
 - **Download URLs must stay under `github.com/manojanasuri16/`**, or the relay will refuse them (403). If a new file host is ever used, add its prefix to `ALLOW` in `relay.py` and tell the user to redeploy the relay.
@@ -128,7 +128,7 @@ SITE_BASE=/RetroArchive npm run build   # and check no internal link lacks the p
 grep -rhoE '(href|src)="/[^/"][^"]*"' dist --include=*.html | grep -v '="/RetroArchive' | head
 git add -A && git commit -m "Add/update <name> <version>" && git push
 gh run watch $(gh run list --limit 1 --json databaseId --jq '.[0].databaseId') --exit-status
-curl -s -o /dev/null -w '%{http_code}\n' https://manojanasuri16.github.io/RetroArchive/apps/<slug>/
+curl -s -o /dev/null -w '%{http_code}\n' https://retrosym.github.io/RetroArchive/apps/<slug>/
 ```
 Also check the phone page `/m/apps/<slug>/` exists. Report: live URL, version, download links, repos created or updated (with URLs), which other repos/pages were updated and what the registry now lists, what was changed in the README/notes, and anything left unknown (author, version, screenshots, tested status) so the owner can fill it in.
 

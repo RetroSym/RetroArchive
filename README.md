@@ -1,6 +1,6 @@
 # RetroArchive
 
-**Live site: https://manojanasuri16.github.io/RetroArchive/**
+**Live site: https://retrosym.github.io/RetroArchive/**
 
 A static website (Astro 5, no client framework) listing Symbian S60v3 and Java ME software for the Nokia 808 PureView (the main phone), N79 and N82: my apps, a community archive, and SDKs/tools. Works without JavaScript; a tiny vanilla script adds catalog filtering, search and the dark-mode toggle. A separate lite site at `/m/` is built for the N79's own browser.
 
@@ -26,9 +26,9 @@ This writes a stub in `src/content/`. Fill it in following the schema in `src/co
 
 ## Deploy on GitHub Pages
 
-1. Push to `main` on `manojanasuri16/RetroArchive`.
+1. Push to `main` on `RetroSym/RetroArchive`.
 2. Settings, Pages, Source: GitHub Actions.
-3. `.github/workflows/deploy.yml` builds on every push, daily (to refresh release data) and on manual dispatch. It uses repository variables `SITE_URL` (default `https://manojanasuri16.github.io`) and `SITE_BASE` (default `/RetroArchive`). For a custom domain at the root set `SITE_URL` to the domain and `SITE_BASE` to `/`.
+3. `.github/workflows/deploy.yml` builds on every push, daily (to refresh release data) and on manual dispatch. It uses repository variables `SITE_URL` (default `https://retrosym.github.io`) and `SITE_BASE` (default `/RetroArchive`). For a custom domain at the root set `SITE_URL` to the domain and `SITE_BASE` to `/`.
 
 ## Deploy on Cloudflare Pages (or Netlify)
 
