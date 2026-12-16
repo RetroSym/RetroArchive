@@ -22,7 +22,8 @@ for (const a of all) {
   const old = byRepo.get(a.repo);
   if (!old || (a.runtime === 'native' && old.runtime !== 'native')) byRepo.set(a.repo, a);
 }
-const apps = [...byRepo.values()].sort((a, b) => a.repo.localeCompare(b.repo, 'en', { sensitivity: 'base' }));
+// SymbioLink has its own highlight block above the table.
+const apps = [...byRepo.values()].filter((a) => a.repo !== `${ORG}/SymbioLink`).sort((a, b) => a.repo.localeCompare(b.repo, 'en', { sensitivity: 'base' }));
 
 const phones = (a) => {
   const ids = new Set([...(a.devices || []), ...(a.tested || []).filter((t) => t.status !== 'broken').map((t) => t.device)]
@@ -41,6 +42,18 @@ const text = `![RetroSym: native apps and tools for Symbian phones](https://raw.
 Native apps and tools for old Nokia Symbian phones: the **N79** and **N82** (S60 3rd Edition) and the **Nokia 808 PureView** (Symbian Belle).
 
 Everything here is built on Linux with an open toolchain and tested on real phones where the repo says so. Downloads, screenshots and install guides are on **[RetroArchive](${site})**.
+
+## ⭐ SymbioLink: adb and scrcpy for Symbian
+
+Control your old Nokia from your computer: copy files, take screenshots, mirror the screen and use the keypad, over USB or Wi-Fi.
+
+<a href="https://retrosym.github.io/SymbioLink/demo.html"><img src="https://github.com/RetroSym/SymbioLink/raw/main/docs/media/demo-play.jpg" width="720" alt="Watch the SymbioLink demo video"></a>
+
+\`pip install symbiolink\`
+
+[Watch the demo](https://retrosym.github.io/SymbioLink/demo.html) · [GitHub](https://github.com/RetroSym/SymbioLink) · [PyPI](https://pypi.org/p/symbiolink)
+
+Works on S60 3rd Edition and Symbian^3 phones. Needs a hacked phone (Open4All).
 
 ## Apps
 
