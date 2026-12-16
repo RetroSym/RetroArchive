@@ -174,7 +174,7 @@
     },
     {
       "name": "symbian-unlock-guide",
-      "repo": "manojanasuri16/symbian-unlock-guide",
+      "repo": "RetroSym/symbian-unlock-guide",
       "tagline": "Step-by-step guide to unlocking Symbian phones with EasyHackKit 2.0",
       "purpose": "Personal, repeatable walkthrough for removing Platform Security restrictions so an old Nokia can install unsigned apps again, with device notes, troubleshooting and a glossary.",
       "language": "Markdown (documentation)",

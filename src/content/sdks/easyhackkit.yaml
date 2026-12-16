@@ -20,9 +20,9 @@ description: |
 
   The kit runs on the phone. It installs SafeManager, ROMPatcher+ and two patches (Install Server and Open4All). Its help file is by Alireza Elahi (2025).
 
-  The kit is hosted here for preservation. Step-by-step instructions for the N79 are in the [unlock guide](/guides/unlock-n79/). The guide is also in the [unlock guide repository](https://github.com/manojanasuri16/symbian-unlock-guide).
+  The kit is hosted here for preservation. Step-by-step instructions for the N79 are in the [unlock guide](/guides/unlock-n79/). The guide is also in the [unlock guide repository](https://github.com/RetroSym/symbian-unlock-guide).
 
   Only use this on a phone you own. Disabling Platform Security is at your own risk.
 links:
   - label: Unlock guide repository
-    url: https://github.com/manojanasuri16/symbian-unlock-guide
+    url: https://github.com/RetroSym/symbian-unlock-guide
