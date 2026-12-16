@@ -22,7 +22,8 @@ for (const a of all) {
   const old = byRepo.get(a.repo);
   if (!old || (a.runtime === 'native' && old.runtime !== 'native')) byRepo.set(a.repo, a);
 }
-const apps = [...byRepo.values()].sort((a, b) => a.repo.localeCompare(b.repo, 'en', { sensitivity: 'base' }));
+// SymbioLink has its own strip above the table, so it is not repeated as a row.
+const apps = [...byRepo.values()].filter((a) => a.repo !== `${ORG}/SymbioLink`).sort((a, b) => a.repo.localeCompare(b.repo, 'en', { sensitivity: 'base' }));
 
 const phones = (a) => {
   const ids = new Set([...(a.devices || []), ...(a.tested || []).filter((t) => t.status !== 'broken').map((t) => t.device)]
