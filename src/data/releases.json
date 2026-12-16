@@ -1,6 +1,6 @@
 {
   "RetroSym/RetroSend": {
-    "fetched": "2026-12-16T06:06:06.753Z",
+    "fetched": "2026-12-16T07:00:21.687Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -19,7 +19,7 @@
           "name": "RetroSend-1.4.2.sis",
           "url": "https://github.com/RetroSym/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2.sis",
           "size": 61576,
-          "downloads": 5,
+          "downloads": 6,
           "sha256": "0311b407d3736c9f54f67f80d38533c692526e3deed38fae6175e258f0a45eeb"
         },
         {
@@ -95,7 +95,7 @@
     ]
   },
   "RetroSym/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-16T06:06:07.092Z",
+    "fetched": "2026-12-16T07:00:25.537Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -143,7 +143,7 @@
     ]
   },
   "RetroSym/RetroTele": {
-    "fetched": "2026-12-16T06:06:06.871Z",
+    "fetched": "2026-12-16T07:00:22.812Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
@@ -155,7 +155,7 @@
           "name": "RetroTele.sis",
           "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.22.1/RetroTele.sis",
           "size": 1600372,
-          "downloads": 6,
+          "downloads": 7,
           "sha256": "9a0c93659052b07a665d0cbd63ee68106b7bb804f163b97f6d32a2351a39ccc4"
         },
         {
@@ -231,7 +231,7 @@
     ]
   },
   "RetroSym/RetroTorch": {
-    "fetched": "2026-12-16T06:06:06.908Z",
+    "fetched": "2026-12-16T07:00:23.406Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -243,7 +243,7 @@
           "name": "RetroTorch.sis",
           "url": "https://github.com/RetroSym/RetroTorch/releases/download/v1.4.1/RetroTorch.sis",
           "size": 40804,
-          "downloads": 10,
+          "downloads": 11,
           "sha256": "1211624fdc4911ade75e4eef16229762abaeadc6555abf59132a6c8c23bee1be"
         },
         {
@@ -369,7 +369,7 @@
     ]
   },
   "RetroSym/RetroSync": {
-    "fetched": "2026-12-16T06:06:06.833Z",
+    "fetched": "2026-12-16T07:00:22.410Z",
     "latest": {
       "tag": "v1.2.0",
       "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
@@ -381,7 +381,7 @@
           "name": "RetroSync-1.1.0.sis",
           "url": "https://github.com/RetroSym/RetroSync/releases/download/v1.2.0/RetroSync-1.1.0.sis",
           "size": 134048,
-          "downloads": 3,
+          "downloads": 4,
           "sha256": "2093d5500ec7609d90c4407b70c01e78b90ea10b184a10a7a5b7f2406258a3bb"
         },
         {
@@ -446,7 +446,7 @@
     ]
   },
   "RetroSym/RetroCamKey": {
-    "fetched": "2026-12-16T06:06:06.486Z",
+    "fetched": "2026-12-16T07:00:20.283Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -458,7 +458,7 @@
           "name": "RetroCamKey.sis",
           "url": "https://github.com/RetroSym/RetroCamKey/releases/download/v0.1.0/RetroCamKey.sis",
           "size": 13452,
-          "downloads": 17,
+          "downloads": 18,
           "sha256": "cc0a3563765ab08356a9a8961a18831653d836a15cb7a97aaa434863045a5511"
         },
         {
@@ -480,7 +480,7 @@
     ]
   },
   "RetroSym/SymbioLink": {
-    "fetched": "2026-12-16T06:06:07.058Z",
+    "fetched": "2026-12-16T07:00:25.122Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
@@ -520,7 +520,7 @@
           "name": "SymbioLink.sis",
           "url": "https://github.com/RetroSym/SymbioLink/releases/download/v0.7.4/SymbioLink.sis",
           "size": 148856,
-          "downloads": 5,
+          "downloads": 6,
           "sha256": "c7dc093f442ea4f1417ec692fc43023dac218342af561746bcd66ea602fbc6c1"
         }
       ]
@@ -571,7 +571,7 @@
     ]
   },
   "RetroSym/RetroBuds": {
-    "fetched": "2026-12-16T06:06:06.435Z",
+    "fetched": "2026-12-16T07:00:19.908Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -590,7 +590,7 @@
           "name": "RetroBuds-0.11.1.sis",
           "url": "https://github.com/RetroSym/RetroBuds/releases/download/v0.11.1/RetroBuds-0.11.1.sis",
           "size": 31472,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "ada2bc1922a84442e1964715c5cdac6668884108635f5c41c28ffa68bfa04250"
         },
         {
@@ -625,7 +625,7 @@
     ]
   },
   "RetroSym/RetroYTM": {
-    "fetched": "2026-12-16T06:06:07.021Z",
+    "fetched": "2026-12-16T07:00:24.687Z",
     "latest": {
       "tag": "native-v0.2.17",
       "name": "RetroYTM native 0.2.17: equaliser and smooth look",
@@ -637,7 +637,7 @@
           "name": "RetroYTM-Native-0.2.17.sis",
           "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.17/RetroYTM-Native-0.2.17.sis",
           "size": 406808,
-          "downloads": 3,
+          "downloads": 4,
           "sha256": "0d238238476382cab6b2ab4e716dbfa21767219129e088791a9a5ad6088475b0"
         },
         {
@@ -689,7 +689,7 @@
     ]
   },
   "RetroSym/RetroClock": {
-    "fetched": "2026-12-16T06:06:06.533Z",
+    "fetched": "2026-12-16T07:00:20.766Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroClock 0.2.6: alarms ring with sound, also when locked",
@@ -701,7 +701,7 @@
           "name": "RetroClock-0.2.6.sis",
           "url": "https://github.com/RetroSym/RetroClock/releases/download/v0.2.6/RetroClock-0.2.6.sis",
           "size": 308940,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "74056c10aa75c9d09d916f2971ea291a92682fed5598707e56ada59490c41fb5"
         },
         {
@@ -763,7 +763,7 @@
     ]
   },
   "RetroSym/RetroTube": {
-    "fetched": "2026-12-16T06:06:06.944Z",
+    "fetched": "2026-12-16T07:00:23.769Z",
     "latest": {
       "tag": "v0.4.7",
       "name": "RetroTube 0.4.7: first public release",
@@ -775,7 +775,7 @@
           "name": "RetroTube-Native-0.4.7.sis",
           "url": "https://github.com/RetroSym/RetroTube/releases/download/v0.4.7/RetroTube-Native-0.4.7.sis",
           "size": 491832,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "1a18ad39a3243b14bc50285d54d0994ddbc5a9f367dae18d8074144660a19a46"
         },
         {

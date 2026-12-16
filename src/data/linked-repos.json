@@ -8,7 +8,7 @@
       "mtproto-py22",
       "opus-symbian-s60",
       "pys60-toolbox",
-      "site:https://manojanasuri16.github.io/RetroArchive/",
+      "site:https://retrosym.github.io/RetroArchive/",
       "symbian-s60v3-media-notes",
       "symbian-unlock-guide",
       "telegram-call-engine-c",
@@ -35,7 +35,7 @@
       "RetroTorch",
       "localsend-py22",
       "pys60-toolbox",
-      "site:https://manojanasuri16.github.io/RetroArchive/",
+      "site:https://retrosym.github.io/RetroArchive/",
       "symbian-s60v3-toolchain",
       "symbian-unlock-guide"
     ],
@@ -57,7 +57,7 @@
       "RetroSend",
       "RetroTele",
       "pys60-toolbox",
-      "site:https://manojanasuri16.github.io/RetroArchive/",
+      "site:https://retrosym.github.io/RetroArchive/",
       "symbian-s60v3-toolchain",
       "symbian-torch-pyd",
       "symbian-unlock-guide"
@@ -76,7 +76,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/RetroArchive",
+    "repo": "RetroSym/RetroArchive",
     "kind": "site",
     "linksTo": [
       "RetroArchive-files",
@@ -122,7 +122,7 @@
       "mtproto-py22",
       "opus-symbian-s60",
       "pys60-toolbox",
-      "site:https://manojanasuri16.github.io/RetroArchive/",
+      "site:https://retrosym.github.io/RetroArchive/",
       "symbian-dev-kit",
       "symbian-s60v3-media-notes",
       "symbian-torch-pyd",
@@ -168,7 +168,7 @@
     "kind": "library",
     "linksTo": [
       "RetroSend",
-      "site:https://manojanasuri16.github.io/RetroArchive/",
+      "site:https://retrosym.github.io/RetroArchive/",
       "symbian-s60v3-toolchain"
     ],
     "linkedFrom": [
@@ -184,7 +184,7 @@
     "linksTo": [
       "RetroTorch",
       "localsend-py22",
-      "site:https://manojanasuri16.github.io/RetroArchive/",
+      "site:https://retrosym.github.io/RetroArchive/",
       "symbian-s60v3-toolchain"
     ],
     "linkedFrom": [
@@ -200,7 +200,7 @@
       "RetroTele",
       "mtproto-py22",
       "opus-symbian-s60",
-      "site:https://manojanasuri16.github.io/RetroArchive/",
+      "site:https://retrosym.github.io/RetroArchive/",
       "symbian-s60v3-media-notes",
       "symbian-s60v3-toolchain",
       "telegram-call7-c"
@@ -219,7 +219,7 @@
     "linksTo": [
       "RetroTele",
       "telegram-call-engine-c",
-      "site:https://manojanasuri16.github.io/RetroArchive/opensource/"
+      "site:https://retrosym.github.io/RetroArchive/opensource/"
     ],
     "linkedFrom": [
       "RetroArchive:src/content/apps/retrotele.yaml",
@@ -234,7 +234,7 @@
     "linksTo": [
       "RetroTele",
       "pys60-toolbox",
-      "site:https://manojanasuri16.github.io/RetroArchive/",
+      "site:https://retrosym.github.io/RetroArchive/",
       "symbian-s60v3-toolchain",
       "telegram-call-engine-c"
     ],
@@ -250,7 +250,7 @@
     "kind": "library",
     "linksTo": [
       "RetroTele",
-      "site:https://manojanasuri16.github.io/RetroArchive/",
+      "site:https://retrosym.github.io/RetroArchive/",
       "symbian-s60v3-media-notes",
       "symbian-s60v3-toolchain"
     ],
@@ -267,7 +267,7 @@
     "linksTo": [
       "RetroTele",
       "pys60-toolbox",
-      "site:https://manojanasuri16.github.io/RetroArchive/",
+      "site:https://retrosym.github.io/RetroArchive/",
       "symbian-s60v3-toolchain",
       "symbian-unlock-guide"
     ],
@@ -287,7 +287,7 @@
       "RetroTele",
       "RetroTorch",
       "RetroYTM",
-      "site:https://manojanasuri16.github.io/RetroArchive/",
+      "site:https://retrosym.github.io/RetroArchive/",
       "symbian-s60v3-toolchain",
       "symbian-unlock-guide"
     ],
@@ -356,7 +356,7 @@
     "kind": "app",
     "linksTo": [
       "s60-http-relay",
-      "site:https://manojanasuri16.github.io/RetroArchive/"
+      "site:https://retrosym.github.io/RetroArchive/"
     ],
     "linkedFrom": [
       "RetroArchive:src/content/apps/retrostore.yaml",
@@ -380,7 +380,7 @@
     "kind": "app",
     "linksTo": [
       "retrowa-relay",
-      "site:https://manojanasuri16.github.io/RetroArchive/"
+      "site:https://retrosym.github.io/RetroArchive/"
     ],
     "linkedFrom": [
       "RetroArchive:src/content/apps/retrowa.yaml",
@@ -404,7 +404,7 @@
     "kind": "app",
     "linksTo": [
       "rs1-sync-engine",
-      "site:https://manojanasuri16.github.io/RetroArchive/"
+      "site:https://retrosym.github.io/RetroArchive/"
     ],
     "linkedFrom": [
       "RetroArchive:src/content/apps/retrosync.yaml",
@@ -458,7 +458,7 @@
       "RetroSym/RetroSend",
       "RetroSym/RetroTele",
       "RetroSym/localsend-py22",
-      "site:https://manojanasuri16.github.io/RetroArchive/guides/unlock-n79/",
+      "site:https://retrosym.github.io/RetroArchive/guides/unlock-n79/",
       "pypi:symbiolink"
     ],
     "linkedFrom": [
@@ -472,7 +472,7 @@
     "kind": "app",
     "linksTo": [
       "RetroSym/pys60-toolbox",
-      "site:https://manojanasuri16.github.io/RetroArchive/devices/808/"
+      "site:https://retrosym.github.io/RetroArchive/devices/808/"
     ],
     "linkedFrom": [
       "src/content/apps/retrobuds.yaml",
@@ -524,7 +524,7 @@
     "kind": "app",
     "linksTo": [
       "gallery-core-cpp",
-      "site:https://manojanasuri16.github.io/RetroArchive/"
+      "site:https://retrosym.github.io/RetroArchive/"
     ],
     "linkedFrom": [
       "RetroArchive:src/content/apps/retrogallery.yaml"
