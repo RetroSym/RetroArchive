@@ -6,10 +6,14 @@
   "scripts": {
     "dev": "astro dev",
     "sync": "node scripts/sync-releases.mjs",
-    "prebuild": "node scripts/sync-releases.mjs",
+    "prebuild": "node scripts/sync-releases.mjs && node scripts/repo-names.mjs --warn",
     "build": "astro build",
     "preview": "astro preview",
-    "new": "node scripts/new-entry.mjs"
+    "new": "node scripts/new-entry.mjs",
+    "profile": "node scripts/org-profile.mjs --push",
+    "profile:check": "node scripts/org-profile.mjs --check",
+    "repos:check": "node scripts/repo-names.mjs",
+    "repos:fix": "node scripts/repo-names.mjs --fix"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",

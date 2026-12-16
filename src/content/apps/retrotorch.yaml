@@ -18,6 +18,7 @@ screenshots: [retrotorch/1.png, retrotorch/2.png]
 requires: [pys60-runtime]
 signing: self-signed
 capabilities: [LocalServices, NetworkServices, ReadUserData, WriteUserData, UserEnvironment]
+devices: [n79, n82]
 tested:
   - device: n79
     status: works

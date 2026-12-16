@@ -20,8 +20,9 @@ When the owner hands over a project of their own, do all of this in order, and s
 - **GitHub org `RetroSym`** owns the public face: every Retro* app, SymbioLink, the open-source libraries, the toolchain, `symbian-unlock-guide` and the site repo `RetroSym/RetroArchive` (site: https://retrosym.github.io/RetroArchive/). **New own apps and extracted repos are created under `RetroSym/`, never under `manojanasuri16/`.**
 - **Stay on `manojanasuri16/` by choice:** `RetroArchive-files`, `RetroArchive-vault` (downloads of third-party files, see Case B), `RetroWA`, `RetroGallery`, the Android apps and private repos. Never move the vault into the org (takedown risk).
 - **Local layout:** apps live in `/home/manoja/nokia_n79/<app>` (`~/Dev/symbian/<app>` is a symlink), extracted repos in `/home/manoja/nokia_n79/opensource/<repo>`. Set `origin` to `https://github.com/RetroSym/<repo>.git`.
-- **Per new app, one checklist:** repo under RetroSym -> release with the .sis -> site YAML (`repo: RetroSym/<Repo>`, `devices:`, `summary`) -> build + deploy -> add it to the org profile README (`RetroSym/.github`, `profile/README.md`, apps table) -> UID in `UIDS.md` -> `linked-repos.json` + `opensource.json` if reusable parts. Do not mention RetroStore anywhere.
-- **Org profile README** is a hand-kept list: when an app or library is added, add its row there too, or it will be missing from https://github.com/RetroSym.
+- **Per new app, one checklist:** repo under RetroSym -> release with the .sis -> site YAML (`repo: RetroSym/<Repo>`, `devices:`, `summary`) -> build + deploy -> run `npm run profile` (regenerates and pushes the org profile README from the catalogue; CI does it too when the repo secret `ORG_PROFILE_TOKEN` is set) -> UID in `UIDS.md` -> `linked-repos.json` + `opensource.json` if reusable parts. Do not mention RetroStore anywhere.
+- **Org profile README is generated** (`scripts/org-profile.mjs`) from the site YAML (`source: mine`, not hidden, repo under RetroSym) and `opensource.json`. Never edit it by hand. A phone shows only if the entry has `devices:` or a non-broken `tested:`. `npm run profile:check` shows drift.
+- **Renames and moves:** `npm run repos:check` asks GitHub whether each repo named in the site files was renamed or transferred; `npm run repos:fix` rewrites the files. The build runs the check as a warning. After a rename, also fix the READMEs of the repos that link to it (grep the old name) and run `npm run profile`.
 
 ## Safety rules
 - Never add Claude as author, co-author or collaborator, and never add attribution lines to commits, PR text, READMEs or release notes (the owner's standing rule).
@@ -130,6 +131,7 @@ After steps above, make sure everything that should point at the new things does
 ```bash
 cd "$SITE"
 npm run sync          # refreshes src/data/releases.json from GitHub (set GITHUB_TOKEN=$(gh auth token) if rate limited)
+npm run repos:fix      # follow any repo rename or transfer
 npm run build         # must pass with no error; fix schema errors before going on
 SITE_BASE=/RetroArchive npm run build   # and check no internal link lacks the prefix:
 grep -rhoE '(href|src)="/[^/"][^"]*"' dist --include=*.html | grep -v '="/RetroArchive' | head

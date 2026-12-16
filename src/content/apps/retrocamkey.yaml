@@ -17,6 +17,7 @@ featured: true
 icon: retrocamkey/icon.png
 signing: self-signed
 capabilities: [SwEvent]
+devices: [n79, n82]
 tested:
   - device: n79
     status: partial
