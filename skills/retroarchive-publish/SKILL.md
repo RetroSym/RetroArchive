@@ -99,7 +99,9 @@ Every entry in `src/content/apps/` must have `summary:` right under `tagline:`. 
 - When behaviour or requirements change in a new release, update `summary` too.
 After `npm run build`, check it reached the phone catalogue: `grep -P "^(app|game)\t<slug>\t" dist/catalog.txt | awk -F'\t' '{print NF, $13}'` should print 13 and the text.
 
-## RetroStore (the phone app store) and catalog.txt
+## RetroStore (ABANDONED 2026-12-16) and catalog.txt
+**RetroStore is abandoned and hidden (`hidden: true`).** Never mention it in any app entry, README, release note, org profile, Open source page or link list, never link `/apps/retrostore/`, never rebuild or release it, and never list it as "installable from" anywhere. Nobody had it installed. `catalog.txt` is still generated and keeps its `RETROSTORE 1` header (file format name, do not rename); the `summary` field stays required by the schema. The notes below are history only.
+
 RetroStore (`/home/manoja/nokia_n79/retrostore`, repo `manojanasuri16/RetroStore`, site entry `src/content/apps/retrostore.yaml`, UID `0xE7A3D5CE`) is an S60 app that lists and installs everything on this site. It reads `https://manojanasuri16.github.io/RetroArchive/catalog.txt`, generated at build time by `src/pages/catalog.txt.ts` from the same data as the pages (first `sisx`/`sis`/`jar` file of each app: name, version, size, sha256, source, platform, tagline, URL, icon URL, summary). Because old Symbian cannot do HTTPS, the phone reads it through a plain-HTTP relay (`retrostore/relay/relay.py`, also published as `s60-http-relay`) that serves `/catalog.txt` and proxies `/get?u=` for URLs under `https://github.com/manojanasuri16/` only.
 What this means for every listing run:
 - **New or updated entries appear in the store automatically** on the next site deploy. So give each app/game a short `tagline`, a `summary`, a 256 px `icon` (the phone grid shows it), a real `version`, and an installable file (`.sis/.sisx/.jar`) first in `files:` or in the release assets; entries without one are skipped silently. Check the new slug in `dist/catalog.txt` after `npm run build` (`grep -P "^(app|game)\t<slug>\t" dist/catalog.txt`).
