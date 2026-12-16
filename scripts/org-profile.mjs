@@ -36,7 +36,7 @@ const libs = os.filter((r) => r.repo.startsWith(ORG + '/') && !byRepo.has(r.repo
   .map((r) => `- [${r.name}](https://github.com/${r.repo}): ${r.tagline.replace(/\.$/, '')}`);
 
 const site = 'https://retrosym.github.io/RetroArchive/';
-const text = `# RetroSym
+const text = `![RetroSym: native apps and tools for Symbian phones](https://raw.githubusercontent.com/${ORG}/.github/main/profile/banner.svg)
 
 Native apps and tools for old Nokia Symbian phones: the **N79** and **N82** (S60 3rd Edition) and the **Nokia 808 PureView** (Symbian Belle).
 
