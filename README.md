@@ -33,3 +33,7 @@ This writes a stub in `src/content/`. Fill it in following the schema in `src/co
 ## Deploy on Cloudflare Pages (or Netlify)
 
 Connect the repo with build command `npm run build` and output directory `dist`. Set env `SITE_URL` to the site URL and leave `SITE_BASE` unset (`/`). `public/_headers` sets MIME types for `.jad`, `.jar`, `.sis` and `.sisx` in case files are hosted on the same site later. Rebuild daily with a deploy hook to refresh release data.
+
+## Credit
+
+If you build on this, a link back to this repository is appreciated.
