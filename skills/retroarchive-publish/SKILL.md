@@ -16,6 +16,13 @@ When the owner hands over a project of their own, do all of this in order, and s
 5. **Propagate**: update every other repo and page that should now mention something new (section "Propagate and keep the link registry"), and update the registry.
 6. Build, deploy, verify (the last section) and report.
 
+## Where things live (owners, since 2026-12-16)
+- **GitHub org `RetroSym`** owns the public face: every Retro* app, SymbioLink, the open-source libraries, the toolchain, `symbian-unlock-guide` and the site repo `RetroSym/RetroArchive` (site: https://retrosym.github.io/RetroArchive/). **New own apps and extracted repos are created under `RetroSym/`, never under `manojanasuri16/`.**
+- **Stay on `manojanasuri16/` by choice:** `RetroArchive-files`, `RetroArchive-vault` (downloads of third-party files, see Case B), `RetroWA`, `RetroGallery`, the Android apps and private repos. Never move the vault into the org (takedown risk).
+- **Local layout:** apps live in `/home/manoja/nokia_n79/<app>` (`~/Dev/symbian/<app>` is a symlink), extracted repos in `/home/manoja/nokia_n79/opensource/<repo>`. Set `origin` to `https://github.com/RetroSym/<repo>.git`.
+- **Per new app, one checklist:** repo under RetroSym -> release with the .sis -> site YAML (`repo: RetroSym/<Repo>`, `devices:`, `summary`) -> build + deploy -> add it to the org profile README (`RetroSym/.github`, `profile/README.md`, apps table) -> UID in `UIDS.md` -> `linked-repos.json` + `opensource.json` if reusable parts. Do not mention RetroStore anywhere.
+- **Org profile README** is a hand-kept list: when an app or library is added, add its row there too, or it will be missing from https://github.com/RetroSym.
+
 ## Safety rules
 - Never add Claude as author, co-author or collaborator, and never add attribution lines to commits, PR text, READMEs or release notes (the owner's standing rule).
 - Commit as the owner: `git config user.name "Manoj Anasuri"; git config user.email manojanasuri16@gmail.com` (per repo, only if unset).
@@ -37,7 +44,7 @@ Read `src/content.config.ts` for the exact schema, and look at an existing entry
 ### A1. Check the current state (in the app's repo)
 ```bash
 git status --short; git log --oneline -15; git describe --tags --abbrev=0
-gh release list -R manojanasuri16/<Repo> --limit 3
+gh release list -R RetroSym/<Repo> --limit 3
 ```
 Find the code's VERSION constant (for PyS60 apps: `pys60/<app>.py`), the README, the docs folder, build scripts (`pys60/build_sis.sh`, `native/build.sh`) and the test runner (`pys60/tests/run.sh`). Compare: does the README describe what the code does now? Is the version ahead of the last release? Are there commits since the last tag? Report this to the user in a short list.
 
@@ -55,7 +62,7 @@ Find the code's VERSION constant (for PyS60 apps: `pys60/<app>.py`), the README,
 - Commit, tag `vX.Y.Z`, push, then `gh release create vX.Y.Z <sis> [other assets] SHA256SUMS.txt --title "<App> X.Y.Z: <short summary>" --notes-file <notes>`. Only the intended assets go in (no keys, no test files).
 
 ### A3. Write or update the site entry
-Create with `npm run new -- app <slug>` or edit the existing YAML. For own apps use `source: mine`, `repo: manojanasuri16/<Repo>`, `featured: true`, **no `files:` block** (the sync fills files, version, size, downloads and changelog from the release). Fill from the repo:
+Create with `npm run new -- app <slug>` or edit the existing YAML. For own apps use `source: mine`, `repo: RetroSym/<Repo>`, `featured: true`, **no `files:` block** (the sync fills files, version, size, downloads and changelog from the release). Fill from the repo:
 - `tagline` (one line), **`summary`** (required, see "The concise summary" below), `description` (markdown: what it does, feature bullets, requirements), `category`, `runtime` (`pys60`, `native`, `midp`), `requires` (e.g. `[pys60-runtime]`), `signing`, `capabilities` (from the build script), `installNotes`, `knownIssues`.
 - **`devices:` (every entry, required for the Device filter on /apps/).** List every phone the app is built for, by id: `n79`, `n82`, `'808'` (quote 808). The filter shows an app under a device if it is in `devices:` or in a non-broken `tested:` entry; an app with neither disappears when any device chip is picked. `devices:` is "built for", `tested:` is "really ran". Set it from the README and the platform check (S60 3rd FP1/FP2 apps: `[n79, n82]`, add `'808'` if Belle/touch is supported; 808-only apps: `['808']`). Never add a `tested:` entry just to get the tag. After `npm run build` check: `grep -o 'data-device="[^"]*"' dist/apps/index.html` shows the new app with the right ids.
 - `tested:` only with real N79 results the user gave (or that the repo's notes record). `status`: works | partial | broken.
@@ -76,11 +83,11 @@ YAML rules that bit before: quote any `tagline` or value containing a colon or a
 Goal: anything reusable that the owner built should become its own public repo so others (also on other devices) can use it. Do this after the app is tested and before the site entry is finalised.
 
 **This check is never optional.** Run it every time an app is published or updated, including apps that were just built by subagents (a portable engine, a protocol server or client library, a test harness, a packaging tool, a native module are the usual finds). Even when nothing qualifies, say so in the final report ("open-source check: nothing new, because ..."). When something qualifies, the full chain is: new repo under `/home/manoja/nokia_n79/opensource/<repo>/` -> public GitHub repo + release -> `src/data/opensource.json` entry on the Open source tab -> cross-link from the app page -> INDEX.md. Do not ask first; the owner has standing approval for this chain (still scrub secrets first, no Claude attribution).
-1. **Find candidates** by reading the project, not by guessing: `native/` (C/C++ modules, .mmp files), protocol or crypto code, packaging/build/test tools, host test-suites, protocol or hardware findings in `docs/`, anything with its own tests. App UI code and glue are usually not reusable: leave them. Check `gh repo list manojanasuri16 --limit 100` and `/home/manoja/nokia_n79/opensource/INDEX.md` first, so you update an existing repo instead of creating a duplicate, and avoid over-fragmenting (combine small related things).
+1. **Find candidates** by reading the project, not by guessing: `native/` (C/C++ modules, .mmp files), protocol or crypto code, packaging/build/test tools, host test-suites, protocol or hardware findings in `docs/`, anything with its own tests. App UI code and glue are usually not reusable: leave them. Check `gh repo list RetroSym --limit 100` and `/home/manoja/nokia_n79/opensource/INDEX.md` first, so you update an existing repo instead of creating a duplicate, and avoid over-fragmenting (combine small related things).
 2. **Work in a fresh copy** under `/home/manoja/nokia_n79/opensource/<repo>/` with a new `git init` (never copy the app's history), and never modify the app's own repo for this step.
 3. **Scrub before the first push.** Grep the whole tree for: api_id/api_hash, tokens, phone numbers, IMEI, emails, real IP addresses, user ids, session files, captured call/network data, logs, signing keys and certs (`*.pem`, `*.key`, `cert/`), fingerprints of the owner's devices, contact names. Replace with synthetic placeholders or delete. Test vectors from real captures must be removed or contain only protocol constants (say so in the README). No Claude attribution anywhere.
 4. **Run the tests** that exist in the copied tree and report real results. Rebuild Symbian binaries from the new layout only if you can; otherwise say it was not rebuilt there. Never claim "tested on N79" unless the app's own notes or the owner say so; separate "verified on a real N79 inside the app" from "only on PC" in the README.
-5. **Write the repo**: README (what and why, honest status, supported devices, layout, build with the owner's toolchain repo link, tests, API overview with short examples, limitations, credits and third-party notices), LICENSE (MIT unless third-party rules or the owner say otherwise; third-party code keeps its own licence files and a THIRD-PARTY note), `.gitignore`, `docs/`, description and topics. Create: `gh repo create manojanasuri16/<name> --public --source . --push`.
+5. **Write the repo**: README (what and why, honest status, supported devices, layout, build with the owner's toolchain repo link, tests, API overview with short examples, limitations, credits and third-party notices), LICENSE (MIT unless third-party rules or the owner say otherwise; third-party code keeps its own licence files and a THIRD-PARTY note), `.gitignore`, `docs/`, description and topics. Create: `gh repo create RetroSym/<name> --public --source . --push`.
 6. **Release**: tag and `gh release create` with useful assets (source zip is automatic; add built .pyd/.sis/tools only when built and checked), notes in plain language. For app releases, attach the app's .sis and `SHA256SUMS.txt`.
 7. Append the repo to `/home/manoja/nokia_n79/opensource/INDEX.md` (re-read before writing; append, never overwrite).
 
