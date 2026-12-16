@@ -24,7 +24,6 @@ installNotes:
   - '**Needs a relay first.** Run [retrowa-relay](https://github.com/RetroSym/retrowa-relay) on a PC or server (Node.js, plus ffmpeg and ImageMagick for voice notes, stickers and video), then link it to your WhatsApp account once by QR code or pairing code.'
   - 'Install **PythonForS60_1_4_5_3rdEd.sis** first (once). See the [Python for S60 guide](/guides/install-pys60/).'
   - 'Install **RetroWA.sis**. It is self-signed and uses only user-grantable capabilities. Set *Software installation* to **All** in App. mgr. settings; the phone may still need to be unlocked ([Easy Hack Kit](/sdks/easyhackkit/) with **Open4All rp+**) to install self-signed software. Without it: "Update error" or "requested application access not granted".'
-  - 'RetroWA is also installable from [RetroStore](/apps/retrostore/), the app store for this site, which lists it with the other apps.'
   - 'In RetroWA Settings enter your relay address and token, and choose an access point.'
 knownIssues:
   - 'Version 0.3.0 changed the app UID to E7A3D5F2: uninstall any older RetroWA before installing.'

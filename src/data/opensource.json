@@ -294,12 +294,10 @@
       "name": "s60-http-relay",
       "repo": "RetroSym/s60-http-relay",
       "tagline": "Plain-HTTP relay and Python 2.2 client for phones without modern HTTPS",
-      "purpose": "A small allow-listed relay (Python 3, standard library) that serves HTTPS content over plain HTTP, plus httpc.py, a blocking HTTP/1.0 client with progress and cancel for Python for S60 1.4.5. Extracted from RetroStore.",
+      "purpose": "A small allow-listed relay (Python 3, standard library) that serves HTTPS content over plain HTTP, plus httpc.py, a blocking HTTP/1.0 client with progress and cancel for Python for S60 1.4.5.",
       "language": "Python 3 (relay), Python 2.2 (client)",
       "license": "MIT",
-      "usedBy": [
-        "retrostore"
-      ],
+      "usedBy": [],
       "status": [
         {
           "level": "pc",
@@ -365,13 +363,12 @@
       "language": "C, C++ (Symbian), Python 2.2 / 2.5",
       "license": "MIT (BearSSL: MIT)",
       "usedBy": [
-        "retrostore",
         "retroytm"
       ],
       "status": [
         {
           "level": "n79",
-          "text": "Verified on a real Nokia N79: github.io and GitHub release downloads (with the redirect), expired and wrong-host certificates refused, and RetroStore 0.7.0 downloads up to 2 MB."
+          "text": "Verified on a real Nokia N79: github.io and GitHub release downloads (with the redirect), expired and wrong-host certificates refused, and downloads up to 2 MB."
         },
         {
           "level": "808",
