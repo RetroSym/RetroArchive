@@ -8,7 +8,7 @@ runtime: pys60
 category: utility
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
-repo: manojanasuri16/RetroTorch
+repo: RetroSym/RetroTorch
 version: 1.4.1
 released: 2026-11-29
 added: 2026-11-22
@@ -57,6 +57,6 @@ description: |
   - Morse messages: any text, flashed on any light.
   - Crash guard and hardware info screen.
 
-  RetroTorch needs [Python for S60](/sdks/pys60-runtime/) installed. Its source is on [GitHub](https://github.com/manojanasuri16/RetroTorch).
+  RetroTorch needs [Python for S60](/sdks/pys60-runtime/) installed. Its source is on [GitHub](https://github.com/RetroSym/RetroTorch).
 
-  **Reusable parts of this app:** the native LED and lights module is published as [symbian-torch-pyd](https://github.com/manojanasuri16/symbian-torch-pyd) (`torchhw.pyd`), built with the [symbian-s60v3-toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain); the memory-card install fix found here is in the [pys60-toolbox](https://github.com/manojanasuri16/pys60-toolbox). See [Open source](/opensource/).
+  **Reusable parts of this app:** the native LED and lights module is published as [symbian-torch-pyd](https://github.com/RetroSym/symbian-torch-pyd) (`torchhw.pyd`), built with the [symbian-s60v3-toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain); the memory-card install fix found here is in the [pys60-toolbox](https://github.com/RetroSym/pys60-toolbox). See [Open source](/opensource/).

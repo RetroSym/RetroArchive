@@ -9,7 +9,7 @@ category: network
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
-repo: manojanasuri16/RetroSync
+repo: RetroSym/RetroSync
 version: 1.2.0
 catalogVersion: 1.1.0
 released: 2026-12-15
@@ -26,25 +26,25 @@ tested:
     notes: 'QR pairing was confirmed working on a real Nokia N82. File sync and the rest were verified on a PC against the real protocol only, not on a phone.'
 files:
   - name: RetroSync-1.1.0.sis
-    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.2.0/RetroSync-1.1.0.sis
+    url: https://github.com/RetroSym/RetroSync/releases/download/v1.2.0/RetroSync-1.1.0.sis
     kind: sis
     size: 134048
     sha256: 2093d5500ec7609d90c4407b70c01e78b90ea10b184a10a7a5b7f2406258a3bb
     note: 'Native Nokia app (recommended, needs no Python)'
   - name: RetroSync-Android-1.1.0.apk
-    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.2.0/RetroSync-Android-1.1.0.apk
+    url: https://github.com/RetroSym/RetroSync/releases/download/v1.2.0/RetroSync-Android-1.1.0.apk
     kind: other
     size: 1216171
     sha256: 9c87110db6f32f78ab9e00df6d2a4bac50f004a1301a3097f80c14ad5b7743c8
     note: 'Android server app (Android 7 or newer)'
   - name: RetroSync-Python-1.0.5.sis
-    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/RetroSync-Python-1.0.5.sis
+    url: https://github.com/RetroSym/RetroSync/releases/download/v1.1.1/RetroSync-Python-1.0.5.sis
     kind: sis
     size: 26552
     sha256: 99adee15f8ec9c6ce0e7e148a5ae20e55a6fff2ba40583ec0c649ba1bd22843a
     note: 'Older Python version (app only): install Python for S60 1.4.5 first; needs an unlocked phone (Open4All)'
   - name: retrosyncd.py
-    url: https://github.com/manojanasuri16/RetroSync/releases/download/v1.1.1/retrosyncd.py
+    url: https://github.com/RetroSym/RetroSync/releases/download/v1.1.1/retrosyncd.py
     kind: other
     size: 33732
     sha256: c14487554a7e2cbb8c49b60a60357f116314f483fd70b4de5dc00c2f542ac868
@@ -96,4 +96,4 @@ description: |
 
   ### Reusable parts of this app
 
-  The portable C++ sync engine with the QR scanner, the Kotlin server engine, the RS/1 protocol spec and the test suites are published as [rs1-sync-engine](https://github.com/manojanasuri16/rs1-sync-engine) (MIT). See the [Open source page](/opensource/).
+  The portable C++ sync engine with the QR scanner, the Kotlin server engine, the RS/1 protocol spec and the test suites are published as [rs1-sync-engine](https://github.com/RetroSym/rs1-sync-engine) (MIT). See the [Open source page](/opensource/).

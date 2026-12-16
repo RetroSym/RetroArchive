@@ -4,13 +4,13 @@ kind: toolchain
 hostOs: [linux]
 author: Manoj Anasuri
 license: MIT for the scripts and docs. The bundled third-party archives keep their own licences.
-repo: manojanasuri16/symbian-s60v3-toolchain
-homepage: https://github.com/manojanasuri16/symbian-s60v3-toolchain
+repo: RetroSym/symbian-s60v3-toolchain
+homepage: https://github.com/RetroSym/symbian-s60v3-toolchain
 added: 2026-11-22
 featured: false
 links:
   - label: Original open archives (GitHub release)
-    url: https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/tag/archives
+    url: https://github.com/RetroSym/symbian-s60v3-toolchain/releases/tag/archives
   - label: Setup guide
     url: /guides/build-native-on-linux/
 guide: build-native-on-linux

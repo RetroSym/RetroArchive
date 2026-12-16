@@ -9,7 +9,7 @@ category: utility
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
-repo: manojanasuri16/RetroCamKey
+repo: RetroSym/RetroCamKey
 version: 0.1.0
 released: 2026-11-29
 added: 2026-11-29
@@ -37,4 +37,4 @@ description: |
   - **Hold** it for about 0.6 s to take the picture (adjustable from 300 to 1500 ms).
   - By default it only works while the Camera app is in front, so the key behaves normally everywhere else.
 
-  It is a small native app: it captures the key with the window server and sends the camera key events. The key codes were measured on a real N79 with a key-code tester. Source and notes are on [GitHub](https://github.com/manojanasuri16/RetroCamKey).
+  It is a small native app: it captures the key with the window server and sends the camera key events. The key codes were measured on a real N79 with a key-code tester. Source and notes are on [GitHub](https://github.com/RetroSym/RetroCamKey).

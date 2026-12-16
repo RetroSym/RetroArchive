@@ -9,7 +9,7 @@ category: utility
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
-repo: manojanasuri16/RetroClock
+repo: RetroSym/RetroClock
 version: 0.2.6
 released: 2026-12-15
 added: 2026-12-15
@@ -55,4 +55,4 @@ description: |
 
   It is native C++ (Avkon), built with the S60 3rd Edition FP2 (3.2) SDK and GCCE. The screenshots are previews rendered on a PC from the app's real drawing code, not photos of the phone.
 
-  Source and build instructions are in the [GitHub repository](https://github.com/manojanasuri16/RetroClock).
+  Source and build instructions are in the [GitHub repository](https://github.com/RetroSym/RetroClock).

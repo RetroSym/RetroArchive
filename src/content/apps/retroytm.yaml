@@ -9,7 +9,7 @@ category: media
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
-repo: manojanasuri16/RetroYTM
+repo: RetroSym/RetroYTM
 version: 0.2.0
 catalogVersion: 0.2.0
 released: 2026-12-11
@@ -20,7 +20,7 @@ screenshots: [retroytm/1.png, retroytm/2.png, retroytm/3.png, retroytm/4.png, re
 requires: [pys60-2-runtime]
 files:
   - name: RetroYTM.sis
-    url: https://github.com/manojanasuri16/RetroYTM/releases/download/v0.2.0/RetroYTM.sis
+    url: https://github.com/RetroSym/RetroYTM/releases/download/v0.2.0/RetroYTM.sis
     kind: sis
     size: 134048
     sha256: 563d4513c6d3f71bb3541a44cae879b060e65f392b1c5040caf2fd8995bdc224
@@ -40,7 +40,7 @@ knownIssues:
   - 'If a song falls back to a direct stream that the server cuts short, only its start plays ("Only the start of this song is available").'
   - 'Touch UI for the 360x640 screen only. Other phones with Python for S60 2.0 are untested.'
 description: |
-  **RetroYTM** is an unofficial music client for the **Nokia 808 PureView**, written in Python for S60 2.0. It talks HTTPS straight to the music service from the phone with [RetroTLS](https://github.com/manojanasuri16/retrotls-s60), with no relay or PC in between. Inspired by the desktop client ytm-rs. No account and no sign-in: your library stays on the phone.
+  **RetroYTM** is an unofficial music client for the **Nokia 808 PureView**, written in Python for S60 2.0. It talks HTTPS straight to the music service from the phone with [RetroTLS](https://github.com/RetroSym/retrotls-s60), with no relay or PC in between. Inspired by the desktop client ytm-rs. No account and no sign-in: your library stays on the phone.
 
   ### Features
 
@@ -58,7 +58,7 @@ description: |
 
   ### Reusable parts of this app
 
-  - [retrotls-s60](https://github.com/manojanasuri16/retrotls-s60) 0.2.0: HTTPS for PyS60, now with headers, POST, Range and a PyS60 2.0 build (`kf_retrotls.pyd`).
-  - [pys60-toolbox](https://github.com/manojanasuri16/pys60-toolbox) 0.2.0: `py25/rjson.py` (JSON for Python 2.5), `py25/adts.py` (AAC in MP4 to ADTS, HLS packed audio) and a Python 2.5 checker.
+  - [retrotls-s60](https://github.com/RetroSym/retrotls-s60) 0.2.0: HTTPS for PyS60, now with headers, POST, Range and a PyS60 2.0 build (`kf_retrotls.pyd`).
+  - [pys60-toolbox](https://github.com/RetroSym/pys60-toolbox) 0.2.0: `py25/rjson.py` (JSON for Python 2.5), `py25/adts.py` (AAC in MP4 to ADTS, HLS packed audio) and a Python 2.5 checker.
 
-  Source and build instructions are in the [GitHub repository](https://github.com/manojanasuri16/RetroYTM).
+  Source and build instructions are in the [GitHub repository](https://github.com/RetroSym/RetroYTM).

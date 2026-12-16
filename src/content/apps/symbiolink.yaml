@@ -9,7 +9,7 @@ category: system
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
-repo: manojanasuri16/SymbioLink
+repo: RetroSym/SymbioLink
 homepage: https://pypi.org/project/symbiolink/
 version: 0.7.4
 released: 2026-12-11
@@ -69,4 +69,4 @@ description: |
 
   **Screenshots:** these are the `symcast` window on the PC, mirroring a real phone: the home screen over USB with the keypad, the menu over Wi-Fi, the key help overlay, and Messaging.
 
-  **Reusable parts of this app:** the whole project is open source (MIT): the PC library, the SL/1 protocol and the native module are on [GitHub](https://github.com/manojanasuri16/SymbioLink) and listed on the [Open source](/opensource/) page.
+  **Reusable parts of this app:** the whole project is open source (MIT): the PC library, the SL/1 protocol and the native module are on [GitHub](https://github.com/RetroSym/SymbioLink) and listed on the [Open source](/opensource/) page.

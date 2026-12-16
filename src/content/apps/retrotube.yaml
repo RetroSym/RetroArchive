@@ -9,7 +9,7 @@ category: media
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
-repo: manojanasuri16/RetroTube
+repo: RetroSym/RetroTube
 version: 0.4.7
 catalogVersion: 0.4.7
 released: 2026-12-15
@@ -45,7 +45,7 @@ description: |
 
   ### Reusable parts of this app
 
-  - [ytm-core-cpp](https://github.com/manojanasuri16/ytm-core-cpp): the portable C++98 core (JSON, HLS, ID3).
-  - [retrotls-s60](https://github.com/manojanasuri16/retrotls-s60): HTTPS/TLS.
+  - [ytm-core-cpp](https://github.com/RetroSym/ytm-core-cpp): the portable C++98 core (JSON, HLS, ID3).
+  - [retrotls-s60](https://github.com/RetroSym/retrotls-s60): HTTPS/TLS.
 
-  Source and build notes are in the [GitHub repository](https://github.com/manojanasuri16/RetroTube) (`native-app/`). There are no screenshots yet.
+  Source and build notes are in the [GitHub repository](https://github.com/RetroSym/RetroTube) (`native-app/`). There are no screenshots yet.

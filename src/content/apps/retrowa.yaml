@@ -21,7 +21,7 @@ signing: self-signed
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment]
 status: partial
 installNotes:
-  - '**Needs a relay first.** Run [retrowa-relay](https://github.com/manojanasuri16/retrowa-relay) on a PC or server (Node.js, plus ffmpeg and ImageMagick for voice notes, stickers and video), then link it to your WhatsApp account once by QR code or pairing code.'
+  - '**Needs a relay first.** Run [retrowa-relay](https://github.com/RetroSym/retrowa-relay) on a PC or server (Node.js, plus ffmpeg and ImageMagick for voice notes, stickers and video), then link it to your WhatsApp account once by QR code or pairing code.'
   - 'Install **PythonForS60_1_4_5_3rdEd.sis** first (once). See the [Python for S60 guide](/guides/install-pys60/).'
   - 'Install **RetroWA.sis**. It is self-signed and uses only user-grantable capabilities. Set *Software installation* to **All** in App. mgr. settings; the phone may still need to be unlocked ([Easy Hack Kit](/sdks/easyhackkit/) with **Open4All rp+**) to install self-signed software. Without it: "Update error" or "requested application access not granted".'
   - 'RetroWA is also installable from [RetroStore](/apps/retrostore/), the app store for this site, which lists it with the other apps.'
@@ -34,7 +34,7 @@ knownIssues:
   - 'Needs your own relay running on a PC or server.'
   - 'The phone talks to the relay over plain HTTP (old Symbian cannot do modern TLS), so use a trusted LAN.'
 description: |
-  > **Needs your own relay.** The phone does not speak WhatsApp itself. [retrowa-relay](https://github.com/manojanasuri16/retrowa-relay) on a PC or server holds your linked-device WhatsApp session, and the phone talks to it over plain HTTP. WhatsApp can ban accounts using unofficial clients, so use a spare number.
+  > **Needs your own relay.** The phone does not speak WhatsApp itself. [retrowa-relay](https://github.com/RetroSym/retrowa-relay) on a PC or server holds your linked-device WhatsApp session, and the phone talks to it over plain HTTP. WhatsApp can ban accounts using unofficial clients, so use a spare number.
 
   **RetroWA** is a WhatsApp client for Nokia S60 3rd Edition phones (N79 FP2 and N82 FP1), written in Python for S60 1.4.5.
 
@@ -59,4 +59,4 @@ description: |
 
   The screenshots are PC previews rendered from the app's own drawing code with synthetic sample data, not phone photos.
 
-  **Reusable parts of this app** (on the [Open source](/opensource/) page): the [RetroWA relay](https://github.com/manojanasuri16/retrowa-relay), a Node.js bridge using Baileys with a tab-separated text protocol (PROTOCOL.md).
+  **Reusable parts of this app** (on the [Open source](/opensource/) page): the [RetroWA relay](https://github.com/RetroSym/retrowa-relay), a Node.js bridge using Baileys with a tab-separated text protocol (PROTOCOL.md).

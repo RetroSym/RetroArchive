@@ -26,7 +26,7 @@ Wine is not needed.
 ## Step 1: Get the toolchain
 
 ```sh
-git clone https://github.com/manojanasuri16/symbian-s60v3-toolchain.git
+git clone https://github.com/RetroSym/symbian-s60v3-toolchain.git
 cd symbian-s60v3-toolchain
 ```
 

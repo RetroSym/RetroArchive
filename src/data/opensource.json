@@ -4,7 +4,7 @@
   "repos": [
     {
       "name": "ytm-core-cpp",
-      "repo": "manojanasuri16/ytm-core-cpp",
+      "repo": "RetroSym/ytm-core-cpp",
       "tagline": "Portable C++98 core for a music client: API parsers, JSON, HLS, ID3, romanisation",
       "purpose": "The platform-free core of RetroYTM Native: YouTube Music request builders and response parsers, a small JSON library, HLS playlist and ID3 handling, Indic romanisation, and own containers for the old Symbian GCC where the STL does not compile.",
       "language": "C++98",
@@ -25,7 +25,7 @@
     },
     {
       "name": "telegram-call-engine-c",
-      "repo": "manojanasuri16/telegram-call-engine-c",
+      "repo": "RetroSym/telegram-call-engine-c",
       "tagline": "Portable C89 engine for Telegram voice and video calls",
       "purpose": "The call core of RetroTele: Telegram call library 2.7.7 media plane (ICE over the reflector, encrypted transport, RTP/Opus, H.264 RTP, RTCP) plus the older 2.4.4 protocol. No sockets, clock, threads, malloc or floating point inside: you feed it datagrams and a clock.",
       "language": "C (C89)",
@@ -58,7 +58,7 @@
     },
     {
       "name": "telegram-call7-c",
-      "repo": "manojanasuri16/telegram-call7-c",
+      "repo": "RetroSym/telegram-call7-c",
       "tagline": "Portable C89 media plane for Telegram call library 7.0.0",
       "purpose": "The 7.0.0 part of RetroTele's calls: DTLS 1.2 client with our own certificate, SRTP for Opus, the 7.0.0 signalling JSON and a call session that uses the 2.7.7 engine's ICE and reflector code. Plain C, no malloc, threads or OS calls inside: you feed it datagrams and a clock. BearSSL for the crypto.",
       "language": "C (C89)",
@@ -83,7 +83,7 @@
     },
     {
       "name": "localsend-py22",
-      "repo": "manojanasuri16/localsend-py22",
+      "repo": "RetroSym/localsend-py22",
       "tagline": "LocalSend protocol v2 client and server in pure Python 2.2",
       "purpose": "Send and receive files and text with the LocalSend app from Python for S60 1.4.5. It is the protocol core of RetroSend, with a PyS60 socket backend, a PC backend, tests and a command line example.",
       "language": "Python 2.2",
@@ -108,7 +108,7 @@
     },
     {
       "name": "symbian-torch-pyd",
-      "repo": "manojanasuri16/symbian-torch-pyd",
+      "repo": "RetroSym/symbian-torch-pyd",
       "tagline": "torchhw: native PyS60 module for the camera LED torch and phone lights",
       "purpose": "A .pyd extension for Python for S60 1.4.5 that controls the camera LED as a steady torch, the HWRM lights (display, keypad) and ECam flash modes. It is the native part of RetroTorch and a small example of a PyS60 module that talks to asynchronous Symbian services.",
       "language": "Symbian C++ (plus Python examples)",
@@ -129,7 +129,7 @@
     },
     {
       "name": "symbian-s60v3-toolchain",
-      "repo": "manojanasuri16/symbian-s60v3-toolchain",
+      "repo": "RetroSym/symbian-s60v3-toolchain",
       "tagline": "Symbian C++ toolchain for S60 3rd Edition (FP2 and FP1) on modern Linux",
       "purpose": "GnuPoc, GCCE 3.4.3, the S60 3.2 (FP2) SDK, an optional S60 3.1 (FP1) SDK and the PyS60 1.4.5 SDK plug-in, set up by one script, to build native Symbian programs and PyS60 .pyd modules on a current x86_64 Linux. The original archives are kept in its Releases.",
       "language": "Shell scripts",
@@ -151,7 +151,7 @@
     },
     {
       "name": "symbian-dev-kit",
-      "repo": "manojanasuri16/symbian-dev-kit",
+      "repo": "RetroSym/symbian-dev-kit",
       "tagline": "Let an AI coding agent set up and use the Symbian S60 toolchain for you",
       "purpose": "AGENTS.md, a portable agent skill, a 5-minute setup guide and build templates. Clone it, start Claude Code (or Codex, Cursor, Gemini CLI), say \"set up the Symbian toolchain\", and the agent installs the toolchain repo, builds the hello example and knows the signing, UID and packaging pitfalls.",
       "language": "Markdown and shell scripts",
@@ -189,7 +189,7 @@
     },
     {
       "name": "mtproto-py22",
-      "repo": "manojanasuri16/mtproto-py22",
+      "repo": "RetroSym/mtproto-py22",
       "tagline": "Telegram MTProto 2.0 client library for Python 2.2 / PyS60",
       "purpose": "The network and crypto layer of RetroTele: DH key exchange, encrypted requests, TL serializer, SRP two-factor login and a client (chats, sending, files, updates), in pure Python 2.2, plus an optional native crypto module (tgnative) that is far faster on the phone.",
       "language": "Python 2.2 (plus C for the native module)",
@@ -214,7 +214,7 @@
     },
     {
       "name": "opus-symbian-s60",
-      "repo": "manojanasuri16/opus-symbian-s60",
+      "repo": "RetroSym/opus-symbian-s60",
       "tagline": "Opus 1.3.1 fixed-point for Symbian S60 3rd Edition",
       "purpose": "Build scripts and config that produce the Opus codec as a static library (tgopus.lib) with GnuPoc and GCCE 3.4.3, with no patches to Opus, plus a self-test and benchmark. Made for RetroTele voice calls.",
       "language": "C / C++ (Symbian build files)",
@@ -239,7 +239,7 @@
     },
     {
       "name": "symbian-s60v3-media-notes",
-      "repo": "manojanasuri16/symbian-s60v3-media-notes",
+      "repo": "RetroSym/symbian-s60v3-media-notes",
       "tagline": "Camera, H.264 and VoIP audio findings for the Nokia N79",
       "purpose": "What the N79's multimedia stack really does: camera, H.264 (DevVideo) and full-duplex VoIP audio, with error codes, needed capabilities and the small native helper programs used to find out.",
       "language": "Symbian C++ and Markdown notes",
@@ -264,7 +264,7 @@
     },
     {
       "name": "pys60-toolbox",
-      "repo": "manojanasuri16/pys60-toolbox",
+      "repo": "RetroSym/pys60-toolbox",
       "tagline": "PyS60 toolbox: memory-card install fix, Python 2.2 checkers and Python for S60 2.0 helpers",
       "purpose": "rscfix, a tiny installer-run program that lets a PyS60 app work when installed on the memory card, two checkers that catch Python 2.2 syntax and integer traps, notes on Python 2.2 and PyS60, and for Python for S60 2.0 (Python 2.5): a JSON module without recursion, a streaming AAC-in-MP4 to ADTS converter with HLS packed-audio helpers, and a Python 2.5 source checker.",
       "language": "Symbian C++ and Python",
@@ -292,7 +292,7 @@
     },
     {
       "name": "s60-http-relay",
-      "repo": "manojanasuri16/s60-http-relay",
+      "repo": "RetroSym/s60-http-relay",
       "tagline": "Plain-HTTP relay and Python 2.2 client for phones without modern HTTPS",
       "purpose": "A small allow-listed relay (Python 3, standard library) that serves HTTPS content over plain HTTP, plus httpc.py, a blocking HTTP/1.0 client with progress and cancel for Python for S60 1.4.5. Extracted from RetroStore.",
       "language": "Python 3 (relay), Python 2.2 (client)",
@@ -313,7 +313,7 @@
     },
     {
       "name": "retrowa-relay",
-      "repo": "manojanasuri16/retrowa-relay",
+      "repo": "RetroSym/retrowa-relay",
       "tagline": "WhatsApp bridge for old phones: Node.js relay with a simple text-over-HTTP protocol",
       "purpose": "A Node.js bridge using the Baileys library that holds a linked-device WhatsApp session and exposes it to RetroWA over plain HTTP with a tab-separated text protocol (see PROTOCOL.md). Voice notes, stickers and video are converted with ffmpeg and ImageMagick.",
       "language": "JavaScript (Node.js)",
@@ -334,7 +334,7 @@
     },
     {
       "name": "rs1-sync-engine",
-      "repo": "manojanasuri16/rs1-sync-engine",
+      "repo": "RetroSym/rs1-sync-engine",
       "tagline": "RetroSync sync engines: portable C++ with QR scanner, Kotlin server, protocol spec",
       "purpose": "The RS/1 protocol spec, a portable C++98 sync engine (no STL, builds with GCCE 3.4 and g++) with quirc-based QR pairing, the Kotlin server engine of the Android app, finding a moved server on any network (Wi-Fi, hotspot), reference Python client and server, and the test suites that run them against each other.",
       "language": "C++98, C, Kotlin, Python",
@@ -359,7 +359,7 @@
     },
     {
       "name": "retrotls-s60",
-      "repo": "manojanasuri16/retrotls-s60",
+      "repo": "RetroSym/retrotls-s60",
       "tagline": "TLS 1.2 HTTPS for Symbian S60 3rd Edition and Python for S60 2.0",
       "purpose": "A Python for S60 module (retrotls.pyd, and kf_retrotls.pyd for PyS60 2.0) and portable C core built on BearSSL 0.6, so old Nokia phones can use GitHub and other modern HTTPS sites without a relay: eight built-in root CAs, hostname and expiry checks, redirects, chunked bodies, extra headers, POST bodies, Range requests and append mode, worker-thread transfers with progress and cancel.",
       "language": "C, C++ (Symbian), Python 2.2 / 2.5",
@@ -389,7 +389,7 @@
     },
     {
       "name": "SymbioLink",
-      "repo": "manojanasuri16/SymbioLink",
+      "repo": "RetroSym/SymbioLink",
       "tagline": "adb and scrcpy for Symbian S60 3rd Edition phones",
       "purpose": "A device bridge: PyS60 server, native module (screen capture, HAL facts, key injection) and USB relay on the phone; the SL/1 protocol; and a Python PC library with the symdb command line and the symcast mirror and keypad viewer. Installable with pipx install symbiolink.",
       "language": "Python 3, Python 2.2 (PyS60), C++ (Symbian)",
@@ -414,7 +414,7 @@
     },
     {
       "name": "belle-hswidget-gcce",
-      "repo": "manojanasuri16/belle-hswidget-gcce",
+      "repo": "RetroSym/belle-hswidget-gcce",
       "tagline": "Symbian Belle homescreen widgets from the S60 3rd FP2 SDK with GCCE 3.4.3",
       "purpose": "A C bridge around Belle's HsWidgetPublisher, an STLport config fix for GCC 3.4, a script that adds the needed Belle SDK files to the FP2 SDK, an example mmp, and the findings that made it work (link libstdcpp not libstdcppv5, include order, template names).",
       "language": "C++ (Symbian)",
@@ -433,7 +433,7 @@
     },
     {
       "name": "gallery-core-cpp",
-      "repo": "manojanasuri16/gallery-core-cpp",
+      "repo": "RetroSym/gallery-core-cpp",
       "tagline": "Portable C++98 core of a photo and video gallery: EXIF, MP4 info, library, thumbnail cache, edit maths",
       "purpose": "The platform-free core of RetroGallery: a JPEG and EXIF reader that finds the camera's own preview, a full EXIF tag list, an MP4/3GP header parser, the photo library with albums and a binary index, a disk thumbnail cache, a Recently Deleted index, photo edit maths and touch gestures, with no STL so it builds with the old Symbian GCC.",
       "language": "C++98",
