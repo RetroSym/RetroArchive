@@ -8,7 +8,7 @@ runtime: pys60
 category: network
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
-repo: manojanasuri16/RetroSend
+repo: RetroSym/RetroSend
 version: 1.4.2
 released: 2026-12-09
 added: 2026-11-22
@@ -32,7 +32,7 @@ installNotes:
   - 'Install **RetroSend-1.4.2.sis**. You will see one "untrusted supplier" warning because the app is self-signed. Accept it.'
   - 'Choose phone memory or the memory card. On an unlocked phone either works wherever Python is installed. On a phone that is not unlocked, install RetroSend on the same drive as Python. See [memory card installs](/guides/memory-card-installs/).'
   - 'If "Certificate expired" appears while installing Python, set the phone date to 2009, install, then set the date back.'
-  - '**Nokia 808 PureView:** touch needs the Python for S60 2.0 build, **RetroSend-1.4.2-pys60-2.0.sis**, which needs the PyS60 2.0 runtime and PIPS/Open C installed instead of 1.4.5 (see the [RetroSend README](https://github.com/manojanasuri16/RetroSend#readme)). Install only one of the two app files.'
+  - '**Nokia 808 PureView:** touch needs the Python for S60 2.0 build, **RetroSend-1.4.2-pys60-2.0.sis**, which needs the PyS60 2.0 runtime and PIPS/Open C installed instead of 1.4.5 (see the [RetroSend README](https://github.com/RetroSym/RetroSend#readme)). Install only one of the two app files.'
   - 'On the other device, open LocalSend, go to Settings, and turn **Encryption off**. Keep LocalSend open on the same Wi-Fi.'
 knownIssues:
   - 'Runs on all of S60 3rd Edition (FP1 and FP2): the package depends on S60 3rd Edition as a whole, so it installs on the N82 as well as the N79. Tested on an N79 only. The N82 is supported but not re-tested each release. A few FP1 firmwares give Python no tab bar; see the README for the workaround.'
@@ -71,6 +71,6 @@ description: |
 
   RetroSend is written in Python for S60 1.4.5, so it needs [Python for S60](/sdks/pys60-runtime/) installed.
 
-  Source and build instructions are in the [GitHub repository](https://github.com/manojanasuri16/RetroSend).
+  Source and build instructions are in the [GitHub repository](https://github.com/RetroSym/RetroSend).
 
-  **Reusable parts of this app:** the LocalSend protocol core is published separately as [localsend-py22](https://github.com/manojanasuri16/localsend-py22) (pure Python 2.2, with tests and a PC backend), and the memory-card install fix is in the [pys60-toolbox](https://github.com/manojanasuri16/pys60-toolbox). See [Open source](/opensource/).
+  **Reusable parts of this app:** the LocalSend protocol core is published separately as [localsend-py22](https://github.com/RetroSym/localsend-py22) (pure Python 2.2, with tests and a PC backend), and the memory-card install fix is in the [pys60-toolbox](https://github.com/RetroSym/pys60-toolbox). See [Open source](/opensource/).

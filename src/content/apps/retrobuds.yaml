@@ -9,7 +9,7 @@ category: utility
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
-repo: manojanasuri16/RetroBuds
+repo: RetroSym/RetroBuds
 version: 0.11.1
 released: 2026-12-14
 added: 2026-12-09
@@ -61,4 +61,4 @@ description: |
 
   ### Status
 
-  The native 808 app was run on a real Nokia 808 with Galaxy Buds2 Pro. Source and build instructions are in the [GitHub repository](https://github.com/manojanasuri16/RetroBuds).
+  The native 808 app was run on a real Nokia 808 with Galaxy Buds2 Pro. Source and build instructions are in the [GitHub repository](https://github.com/RetroSym/RetroBuds).

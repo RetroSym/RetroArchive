@@ -50,6 +50,6 @@ description: |
 
   ### Reusable parts of this app
 
-  - [gallery-core-cpp](https://github.com/manojanasuri16/gallery-core-cpp) 0.1.0: the portable C++98 core (EXIF, MP4 info, library, thumbnail cache, trash, edit maths, gestures).
+  - [gallery-core-cpp](https://github.com/RetroSym/gallery-core-cpp) 0.1.0: the portable C++98 core (EXIF, MP4 info, library, thumbnail cache, trash, edit maths, gestures).
 
   Source and build notes are in the [GitHub repository](https://github.com/manojanasuri16/RetroGallery) (`native-app/`). There are no screenshots yet.

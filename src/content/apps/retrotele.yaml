@@ -8,7 +8,7 @@ runtime: pys60
 category: messaging
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
-repo: manojanasuri16/RetroTele
+repo: RetroSym/RetroTele
 version: 0.22.1
 released: 2026-12-10
 added: 2026-11-22
@@ -84,10 +84,10 @@ description: |
   - **Profile** of any chat, with the photo, status, username, bio and members.
   - **Fast mode** (on by default) skips the SHA-256 integrity check on received data, which makes loading 2 to 3 times faster. Turn it off in Settings for the full check.
 
-  Requires [Python for S60 1.4.5](/sdks/pys60-runtime/), installed separately. RetroTele's source is on [GitHub](https://github.com/manojanasuri16/RetroTele).
+  Requires [Python for S60 1.4.5](/sdks/pys60-runtime/), installed separately. RetroTele's source is on [GitHub](https://github.com/RetroSym/RetroTele).
 
   The screenshots are PC renderings of the real UI with sample data, not phone captures.
 
   Emoji images are from Twemoji by Twitter, Inc and contributors, under CC-BY 4.0.
 
-  **Reusable parts of this app** (all on the [Open source](/opensource/) page): the [call engine](https://github.com/manojanasuri16/telegram-call-engine-c), the [call library 7.0.0 media plane](https://github.com/manojanasuri16/telegram-call7-c), the [MTProto stack](https://github.com/manojanasuri16/mtproto-py22), [Opus for Symbian](https://github.com/manojanasuri16/opus-symbian-s60), the [N79 media notes](https://github.com/manojanasuri16/symbian-s60v3-media-notes) and the [PyS60 toolbox](https://github.com/manojanasuri16/pys60-toolbox), built with the [toolchain](https://github.com/manojanasuri16/symbian-s60v3-toolchain).
+  **Reusable parts of this app** (all on the [Open source](/opensource/) page): the [call engine](https://github.com/RetroSym/telegram-call-engine-c), the [call library 7.0.0 media plane](https://github.com/RetroSym/telegram-call7-c), the [MTProto stack](https://github.com/RetroSym/mtproto-py22), [Opus for Symbian](https://github.com/RetroSym/opus-symbian-s60), the [N79 media notes](https://github.com/RetroSym/symbian-s60v3-media-notes) and the [PyS60 toolbox](https://github.com/RetroSym/pys60-toolbox), built with the [toolchain](https://github.com/RetroSym/symbian-s60v3-toolchain).

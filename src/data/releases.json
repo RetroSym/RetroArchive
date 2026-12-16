@@ -1,30 +1,30 @@
 {
-  "manojanasuri16/RetroSend": {
-    "fetched": "2026-12-15T15:32:18.381Z",
+  "RetroSym/RetroSend": {
+    "fetched": "2026-12-16T06:04:24.902Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
       "published": "2026-12-11T09:31:51Z",
       "body": "Tested on a real Nokia 808 PureView (Belle) with the Python for S60 2.0 build, installed on E: (mass memory).\n\n**Fixes, mostly for the 808's big touch screen**\n- Text on RetroSend's own screens is measured, so names, status and buttons fit and no longer overlap or get cut.\n- The send/receive progress screen is dark like the rest of the app, with readable progress, speed and result text.\n- During a transfer, the menu shows Stop/Cancel and Hide again (it showed the \"Send photos\" items before).\n- About, Log and \"Can't send to a PC?\" open as scrollable pages instead of notes that were cut off.\n- Settings stays open after you switch an option, so you see the new value. \"Sort by file type\" shows ON/OFF.\n- Devices found by a scan appear on the main screen at once.\n- In the file lists, \"Send one file...\" sends the file (it used to open it in another app).\n- Add by IP fills in your Wi-Fi's address start, for example 192.168.1.\n- Videos also looks in E:\\DCIM, where the 808 camera saves.\n- Change Wi-Fi lists the network in use first. The main screen shows when browser sharing is on.\n\n**Which file**\n- `RetroSend-1.4.2.sis`: Python for S60 1.4.5 (N79, N82 and other S60 3rd Edition phones). Install Python for S60 1.4.5 first.\n- `RetroSend-1.4.2-pys60-2.0.sis`: Python for S60 2.0, with touch (Nokia 808). Install Python for S60 2.0 first.\n\nThe app no longer bundles Python for S60. If a phone with an older bundled install refuses the update (-30478), uninstall RetroSend first.\n",
-      "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.4.2",
+      "url": "https://github.com/RetroSym/RetroSend/releases/tag/v1.4.2",
       "assets": [
         {
           "name": "RetroSend-1.4.2-pys60-2.0.sis",
-          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2-pys60-2.0.sis",
+          "url": "https://github.com/RetroSym/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2-pys60-2.0.sis",
           "size": 57420,
-          "downloads": 2,
+          "downloads": 3,
           "sha256": "41d070469654276ca7c97d6267f6fe4daa00da3231e049803c9b4fdcc4141706"
         },
         {
           "name": "RetroSend-1.4.2.sis",
-          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2.sis",
+          "url": "https://github.com/RetroSym/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2.sis",
           "size": 61576,
           "downloads": 5,
           "sha256": "0311b407d3736c9f54f67f80d38533c692526e3deed38fae6175e258f0a45eeb"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroSend/releases/download/v1.4.2/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroSend/releases/download/v1.4.2/SHA256SUMS.txt",
           "size": 182,
           "downloads": 2,
           "sha256": "615cd548afdfd7f6c1cc108525a8dfe163d42a2329ccdb19a2eb2687c4dbe585"
@@ -36,97 +36,97 @@
         "tag": "v1.4.2",
         "published": "2026-12-11T09:31:51Z",
         "body": "Tested on a real Nokia 808 PureView (Belle) with the Python for S60 2.0 build, installed on E: (mass memory).\n\n**Fixes, mostly for the 808's big touch screen**\n- Text on RetroSend's own screens is measured, so names, status and buttons fit and no longer overlap or get cut.\n- The send/receive progress screen is dark like the rest of the app, with readable progress, speed and result text.\n- During a transfer, the menu shows Stop/Cancel and Hide again (it showed the \"Send photos\" items before).\n- About, Log and \"Can't send to a PC?\" open as scrollable pages instead of notes that were cut off.\n- Settings stays open after you switch an option, so you see the new value. \"Sort by file type\" shows ON/OFF.\n- Devices found by a scan appear on the main screen at once.\n- In the file lists, \"Send one file...\" sends the file (it used to open it in another app).\n- Add by IP fills in your Wi-Fi's address start, for example 192.168.1.\n- Videos also looks in E:\\DCIM, where the 808 camera saves.\n- Change Wi-Fi lists the network in use first. The main screen shows when browser sharing is on.\n\n**Which file**\n- `RetroSend-1.4.2.sis`: Python for S60 1.4.5 (N79, N82 and other S60 3rd Edition phones). Install Python for S60 1.4.5 first.\n- `RetroSend-1.4.2-pys60-2.0.sis`: Python for S60 2.0, with touch (Nokia 808). Install Python for S60 2.0 first.\n\nThe app no longer bundles Python for S60. If a phone with an older bundled install refuses the update (-30478), uninstall RetroSend first.\n",
-        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.4.2"
+        "url": "https://github.com/RetroSym/RetroSend/releases/tag/v1.4.2"
       },
       {
         "tag": "v1.4.1",
         "published": "2026-12-09T10:21:15Z",
         "body": "Nokia 808 support and a new touch home screen.\n\n- New device hub: this phone in the middle, nearby LocalSend devices around it. Tap a device, then pick Photos, Videos, Music, Files, Contacts or Message. Incoming files get a full-screen Accept / Decline.\n- Touch works with the Python for S60 2.0 build (RetroSend-1.4.1-pys60-2.0.sis). The normal build keeps working through the Options menu and keys on the N79 and N82.\n- Memory card `F:` is offered as a folder on the 808.\n- Layout scales to the screen size (240x320 and 360x640).\n\nNot tested on a Nokia 808 yet. The 2.0 build needs the Python for S60 2.0 runtime installed first.\n",
-        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.4.1"
+        "url": "https://github.com/RetroSym/RetroSend/releases/tag/v1.4.1"
       },
       {
         "tag": "v1.2.4",
         "published": "2026-12-02T06:19:46Z",
         "body": "Sending to a PC that blocks the phone now fails with a clear message instead of hanging.\n\n- Connections that get no answer time out after 12 seconds and say a firewall on that device may be blocking port 53317.\n- The \"Couldn't reach\" message now lists what to check on the PC: LocalSend open, Encryption off (restart LocalSend after changing it), firewall allowing port 53317.\n- New **Options → Can't send to a PC?** help screen with the Linux and Windows firewall steps.\n\n**Files**\n\n- `RetroSend-1.2.4-S60v3.sis`: the app. Requires **Python for S60 1.4.5** (install it first, from RetroArchive). Install over the old version; if the phone refuses (-30478), uninstall RetroSend first.\n- `retrosend-1.2.4.py`: the same app as a single script, for the Python Script Shell.\n- `SHA256SUMS.txt`\n",
-        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.2.4"
+        "url": "https://github.com/RetroSym/RetroSend/releases/tag/v1.2.4"
       },
       {
         "tag": "v1.2.2",
         "published": "2026-11-28T10:31:44Z",
         "body": "RetroSend now runs on S60 3rd Edition FP1 phones — the **Nokia N82** and other FP1 models — as well as FP2 phones like the N79.\n\n- FP1 firmware does not always give Python apps a tab bar. When `set_tabs` is not available, **Send** and **Receive** move to the top of the Options menu and the title shows the current screen, so both screens stay reachable.\n- The log and Help now show the phone's S60 version, which makes FP1 reports easier to diagnose.\n\n**Files**\n\n- `RetroSend-1.2.2-S60v3.sis`: the app. Install **Python for S60** first, then this; install new versions over the old one.\n- `PythonForS60_1_4_5_3rdEd.sis`: Nokia's Python for S60 1.4.5 runtime, unchanged.\n- `retrosend-1.2.2.py`: the same app as a single script, for the Python Script Shell.\n- `SHA256SUMS.txt`\n\n**Install**\n\n1. Menu → Applications → App. mgr. → Options → Settings: *Software installation* **All**, *Online certificate check* **Off**.\n2. Install `PythonForS60_1_4_5_3rdEd.sis` first (if it says \"Certificate expired\", set the phone's date to 2009, install, then set it back).\n3. Install `RetroSend-1.2.2-S60v3.sis` and accept the one \"untrusted supplier\" warning.\n\n",
-        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.2.2"
+        "url": "https://github.com/RetroSym/RetroSend/releases/tag/v1.2.2"
       },
       {
         "tag": "v1.2.1",
         "published": "2026-11-22T00:13:37Z",
         "body": "**Tested on a Nokia N79:** RetroTorch, RetroSend and RetroTele all installed on the memory card, with Python for S60 in phone memory.\n\n**Install to phone memory or the memory card.** The installer already let you choose the memory card, but RetroSend then wouldn't start if Python for S60 was on the other drive. Now it does, on an unlocked phone (e.g. the Open4All patch).\n\n- A Python for S60 1.4.5 app on a different drive from Python closes at once: Python's `appuifw` looks for its resource file `appuifwmodule.rsc` on the app's drive. The package now includes that file and a tiny native program that the installer runs once to put it in place.\n- On a phone that isn't unlocked, install RetroSend on the same drive as Python for S60, as before.\n\nThe fix comes from [RetroTorch](https://github.com/manojanasuri16/RetroTorch), where it was tested on a Nokia N79. RetroSend itself works as in 1.2.0.\n\n**Downloads:** same as 1.2.0. `PythonForS60_1_4_5_3rdEd.sis` (install once), `RetroSend-1.2.1-S60v3.sis`, `retrosend-1.2.1.py` (single script for the Script Shell), `SHA256SUMS.txt`.\n\n",
-        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.2.1"
+        "url": "https://github.com/RetroSym/RetroSend/releases/tag/v1.2.1"
       },
       {
         "tag": "v1.2.0",
         "published": "2026-11-21T13:13:50Z",
         "body": "### A cleaner, easier RetroSend\n- **Clearer tabs:** every item has a short hint underneath (e.g. *Send photos / Pick from thumbnails*). The Receive tab starts with a status card showing whether it's ready, your name and your IP.\n- **New transfer screen:** a large progress bar with the file name, *File 2 of 5*, size, speed and time left. *Options → Cancel* stops it, *Right softkey* hides it while it keeps running, and it ends with a clear done or failed result.\n- **Nicer picker and photo grid:** a header with the folder and *3 marked · 4.2 MB*, drawn checkboxes, coloured type badges (IMG / MUS / VID / DIR), highlighted marked files, a scroll bar and key hints at the bottom.\n- **Faster repeat sends:** the device you sent to last is listed first.\n- A short welcome tip on first start.\n\n### Install\n1. **`PythonForS60_1_4_5_3rdEd.sis`**: once, if Python for S60 isn't installed yet. If it says \"Certificate expired\", set the date to 2009, install, then set it back.\n2. **`RetroSend-1.2.0-S60v3.sis`**: install over any earlier version.\n",
-        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.2.0"
+        "url": "https://github.com/RetroSym/RetroSend/releases/tag/v1.2.0"
       },
       {
         "tag": "v1.1.4",
         "published": "2026-11-21T13:05:47Z",
         "body": "### Fixes\n- **Devices are found on the first send.** Before, your Android often appeared only after it had sent something to the phone, because the Wi-Fi didn't pass on RetroSend's multicast \"hello\". Scan now also says hello directly to every address on the network.\n- **Change Wi-Fi no longer closes the app.** It shows RetroSend's own list of Wi-Fi networks, saves your choice, and uses it the next time RetroSend opens (it offers to close the app so you can reopen it).\n\n### Install\n1. **`PythonForS60_1_4_5_3rdEd.sis`**: once, if Python for S60 isn't installed yet. If it says \"Certificate expired\", set the date to 2009, install, then set it back.\n2. **`RetroSend-1.1.4-S60v3.sis`**: install over any earlier version.\n\n`retrosend-1.1.4.py` is the single-file script for the Python Script Shell.\n",
-        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.1.4"
+        "url": "https://github.com/RetroSym/RetroSend/releases/tag/v1.1.4"
       },
       {
         "tag": "v1.1.3",
         "published": "2026-11-21T12:58:04Z",
         "body": "### Fixes\n- **Finding devices:** LocalSend devices are found reliably again, in about 12 seconds. The old network sweep could stall: Python for S60 allows only 16 network requests in flight, and connections to empty addresses can't be cancelled. RetroSend now uses a UDP halving search instead, with no connections to empty addresses. Remembered devices are still re-checked at start.\n- **Send to keeps your files:** after *Scan again*, an *Enter IP address* that fails or is cancelled, or a failed send, you come back to the device list with the same files. A failed send offers *Try again* / *Choose another device* / *Give up*.\n- The IP box remembers the last address you typed.\n- Start-up problems are logged step by step in `E:\\retrosend_log.txt`.\n\n### Install: two files, no more combined package\n1. **`PythonForS60_1_4_5_3rdEd.sis`**: install once. If it says \"Certificate expired\", set the date to 2009, install, then set it back.\n2. **`RetroSend-1.1.3-S60v3.sis`**: install, and later install new versions over it.\n\n> The combined \"with-Python\" package from 1.0.0 to 1.1.1 is gone. Replacing it could remove Python, and then every Python app does nothing when opened. If that happened to you, remove RetroSend and Python for S60 in App. mgr. and install the two files above.\n\n`retrosend-1.1.3.py` is the single-file script for the Python Script Shell.\n",
-        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.1.3"
+        "url": "https://github.com/RetroSym/RetroSend/releases/tag/v1.1.3"
       },
       {
         "tag": "v1.1.1",
         "published": "2026-11-21T12:33:37Z",
         "body": "> **Outdated, use the [latest release](https://github.com/manojanasuri16/RetroSend/releases/latest).** The combined \"with-Python\" package listed below was removed: replacing it could also remove Python for S60, so every Python app stopped opening. Install Python for S60 and RetroSend as two separate files instead.\n\n### Fix\n- **1.1.0 didn't open on some phones.** At every start, the phone compiled the whole 130 KB app as one file, ran out of the 4 MB memory limit, and closed before showing anything. The app is now split into smaller modules, the memory limit is 16 MB, and a tiny starter shows any start-up error on screen (and in `E:\\retrosend_log.txt`) instead of failing silently.\n\nAll 1.1.0 features are included: photo grid, folder and contact sending, browser sharing, opening received files, sorting into Images/Music/Videos, remembered devices, speed and time left, and cancel/stop.\n\n### Which file do I need?\n| File | What it is |\n|---|---|\n| **`RetroSend-1.1.1-S60v3-with-Python.sis`** | **Install this one.** RetroSend plus Nokia's Python for S60 1.4.5 runtime. |\n| `RetroSend-1.1.1-S60v3.sis` | The app alone, if Python for S60 1.4.5 is already installed. |\n| `retrosend-1.1.1.py` | Single-file script for the Python Script Shell. |\n| `PythonForS60_1_4_5_3rdEd.sis` | Nokia's runtime alone, unchanged. |\n\nInstall over 1.0.0 or 1.1.0.\n\n",
-        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.1.1"
+        "url": "https://github.com/RetroSym/RetroSend/releases/tag/v1.1.1"
       },
       {
         "tag": "v1.1.0",
         "published": "2026-11-21T12:26:36Z",
         "body": "> **Outdated, use the [latest release](https://github.com/manojanasuri16/RetroSend/releases/latest).** The combined \"with-Python\" package listed below was removed: replacing it could also remove Python for S60, so every Python app stopped opening. Install Python for S60 and RetroSend as two separate files instead.\n\n### New in 1.1.0\n- **Photo grid:** \"Send a photo\" opens a thumbnail grid. Mark photos with the centre key. Switch to the list view in Options.\n- **Send a whole folder** (Options → Mark whole folder). The folder structure is kept on the other device.\n- **Send contacts** as a `.vcf` file.\n- **Browser sharing:** turn it on in the Receive tab, then open `http://<phone-ip>:53317/` in any browser on the same Wi-Fi to download shared files, or to upload files and text to the phone. No app needed on the other side.\n- **Open received files** in the phone's own viewer or player, plus a **Received files** list of the last 30.\n- **Received photos, music and videos** are saved to `E:\\Images`, `E:\\Music` and `E:\\Videos`, so Gallery and the Music player find them (can be switched off).\n- **Remembers devices** after a restart and re-checks their addresses. Options for each device include *Forget*.\n- **Speed and time left** while sending or receiving.\n- **Cancel sending / Stop receiving** as the first Options item during a transfer.\n- The version is shown under Receive → About.\n\n### Which file do I need?\n| File | What it is |\n|---|---|\n| **`RetroSend-1.1.0-S60v3-with-Python.sis`** | **Install this one.** RetroSend plus Nokia's Python for S60 1.4.5 runtime. |\n| `RetroSend-1.1.0-S60v3.sis` | The app alone, if Python for S60 1.4.5 is already installed. |\n| `retrosend-1.1.0.py` | Script version for the Python Script Shell. |\n| `PythonForS60_1_4_5_3rdEd.sis` | Nokia's runtime alone, unchanged. |\n\nUpgrading from 1.0.0: install over it. Install notes and troubleshooting are in the [README](https://github.com/manojanasuri16/RetroSend#readme).\n\n",
-        "url": "https://github.com/manojanasuri16/RetroSend/releases/tag/v1.1.0"
+        "url": "https://github.com/RetroSym/RetroSend/releases/tag/v1.1.0"
       }
     ]
   },
-  "manojanasuri16/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-15T15:32:18.780Z",
+  "RetroSym/symbian-s60v3-toolchain": {
+    "fetched": "2026-12-16T06:04:29.177Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
       "published": "2026-11-21T23:52:04Z",
       "body": "Original, unmodified archives used by setup.sh (openly licensed ones only). Checksums: SHA256SUMS. The Nokia SDK and API Plug-In Pack are fetched from archive.org; see SOURCES.md.",
-      "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/tag/archives",
+      "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/tag/archives",
       "assets": [
         {
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
-          "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
+          "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
           "downloads": 253,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
-          "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
+          "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
           "downloads": 261,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
-          "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
+          "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
           "downloads": 254,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
           "name": "SHA256SUMS",
-          "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/download/archives/SHA256SUMS",
+          "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/SHA256SUMS",
           "size": 514,
           "downloads": 2,
           "sha256": "cb69ac02f2e507350c38905d5a5ec73b96eb99c4454a698b2ccd88880f3d2885"
@@ -138,29 +138,29 @@
         "tag": "archives",
         "published": "2026-11-21T23:52:04Z",
         "body": "Original, unmodified archives used by setup.sh (openly licensed ones only). Checksums: SHA256SUMS. The Nokia SDK and API Plug-In Pack are fetched from archive.org; see SOURCES.md.",
-        "url": "https://github.com/manojanasuri16/symbian-s60v3-toolchain/releases/tag/archives"
+        "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/tag/archives"
       }
     ]
   },
-  "manojanasuri16/RetroTele": {
-    "fetched": "2026-12-15T15:32:18.511Z",
+  "RetroSym/RetroTele": {
+    "fetched": "2026-12-16T06:04:26.390Z",
     "latest": {
       "tag": "v0.22.1",
       "name": "RetroTele 0.22.1",
       "published": "2026-12-11T00:44:33Z",
       "body": "- Fixes no outgoing mic audio on phones whose microphone delivers audio in chunks other than 20 ms (seen on Nokia N95 8GB, S60 3.1).\n- Much more detailed microphone diagnostics in E:\\retrotele_callaudio.txt (formats, first buffers, per-second levels and frame counts).\n- If install fails with -30478, uninstall the old RetroTele first.",
-      "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.22.1",
+      "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.22.1",
       "assets": [
         {
           "name": "RetroTele.sis",
-          "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.22.1/RetroTele.sis",
+          "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.22.1/RetroTele.sis",
           "size": 1600372,
           "downloads": 6,
           "sha256": "9a0c93659052b07a665d0cbd63ee68106b7bb804f163b97f6d32a2351a39ccc4"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroTele/releases/download/v0.22.1/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.22.1/SHA256SUMS.txt",
           "size": 80,
           "downloads": 2,
           "sha256": "2b1d403e02d51fa9896a0c308d50d56e4c5e49ec51327ddb227cab3f5a9c8440"
@@ -172,83 +172,83 @@
         "tag": "v0.22.1",
         "published": "2026-12-11T00:44:33Z",
         "body": "- Fixes no outgoing mic audio on phones whose microphone delivers audio in chunks other than 20 ms (seen on Nokia N95 8GB, S60 3.1).\n- Much more detailed microphone diagnostics in E:\\retrotele_callaudio.txt (formats, first buffers, per-second levels and frame counts).\n- If install fails with -30478, uninstall the old RetroTele first.",
-        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.22.1"
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.22.1"
       },
       {
         "tag": "v0.22.0",
         "published": "2026-12-10T14:09:22Z",
         "body": "Voice calls now work with current official Telegram apps, which dropped the old 2.7.7 call protocol (they failed with CALL_PROTOCOL_COMPAT_LAYER_INVALID).\n\n- New Telegram call protocol 7.0.0: our own DTLS 1.2 + SRTP stack (native/call7, now published as [telegram-call7-c](https://github.com/manojanasuri16/telegram-call7-c)), running on the N79's 2.7.7 ICE/relay engine. RetroTele offers 7.0.0 and 2.7.7, and the server picks.\n- Tested on the N79 in both directions against Telegram Desktop 7.2.9: the handshake takes about 0.45 s, with clear audio both ways.\n- The startup log now records the phone firmware and screen size.\n\nInstall Python for S60 1.4.5 first. Not tested on the N82 yet.\n\nIf the update is refused with error -30478 (an older install that bundled Python for S60), uninstall RetroTele first, then install this version.\n\nSHA256SUMS.txt is attached; the SIS hash is also listed in the release.\n",
-        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.22.0"
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.22.0"
       },
       {
         "tag": "v0.19.4",
         "published": "2026-11-30T15:19:34Z",
         "body": "RetroTele 0.19.4: Python for S60 is no longer bundled\n\n**Requirements: Python for S60 1.4.5 — install it first:** [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis) (details and install guide: https://manojanasuri16.github.io/RetroArchive/sdks/pys60-runtime/)\n\n- `RetroTele.sis` now holds the app (plus Nokia's VoIP Audio Services, as before) but not the Python runtime. The package declares a dependency on Python for S60 (0x2000b1a0), so the installer warns if it is missing.\n- No app changes otherwise.\n\n**Upgrading from 0.19.3 or older:** those packages embedded Python. If the installer refuses this one (error -30478 / \"Update error\"), uninstall RetroTele first (data in E:\\RetroTele\\ is kept), make sure Python for S60 1.4.5 is installed, then install this package.\n",
-        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.19.4"
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.19.4"
       },
       {
         "tag": "v0.19.3",
         "published": "2026-11-27T08:06:14Z",
         "body": "RetroTele 0.19.3: reactions, typing, archived chats and tidy saving\n\nThis release bundles everything since 0.17.1.\n\nChats\n- Archived is now the first row of the All tab: \"Archived\", the number of chats and an unread badge. Select opens the archived chats, Left/Back returns.\n- The tab bar follows Telegram for Android: All, your own folders, then Unread, Personal, Groups, Channels and Contacts. Folder tabs keep their emoji names.\n- Message times use the phone's own time zone instead of UTC.\n\nWriting\n- Reactions: select a message > React, scroll with left/right, Select sends, and the last slot removes yours. The chips appear under the bubble immediately and update live.\n- A typing indicator both ways: while you write, the other side sees \"typing...\"; their typing now shows in the chat header and in the chat list row, with labels for recording audio/video and sending files.\n- Copy text from the message menu, then Paste in the message box.\n- Send voice notes and round video notes from a recording or clip already on the phone.\n\nMedia\n- Save any file: videos, documents, GIFs and voice notes download with progress, a big-file warning and resume.\n- Saves are organised and keep the sender's file name: pictures in media\\Pictures, videos in media\\Videos, music and voice notes in media\\Sounds, everything else in media\\Files, under E:\\RetroTele or C:\\Data\\RetroTele. Saving the same message twice does not download it again.\n- Save picture (original) saves a photo at its largest size instead of the 320 px chat preview.\n- Open a saved file with the phone's own viewer or player.\n\nNotifications\n- A new message shows a small in-app banner, or a small system note while RetroTele is behind another app. Off / banner / popup in Settings.\n\nFixes\n- Tapping React no longer closes the app: the reaction screen is opened just after the popup menu has closed.\n- Removing a reaction no longer fails with REACTION_INVALID (an empty reaction list was never sent).\n- Save picture (original) no longer does nothing (the full-size photo had no file extension).\n- A coarse \"last seen recently\" from the chat list no longer replaces the online status that arrived from the live update.\n- The others' updates are no longer lost when they arrive wrapped in another update container.\n- E:\\retrotele_log.txt now records the reaction, typing and focus handlers, so they can be checked on the phone.\n\nNotes\n- Voice and video notes are sent from a file: Python for S60 1.4.5 has no microphone recording API. Record with the phone's Recorder (or a video clip) first.\n- Verified on a Nokia N79 up to 0.19.1; the 0.19.3 fixes above still need a run on the phone.\n",
-        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.19.3"
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.19.3"
       },
       {
         "tag": "v0.17.1",
         "published": "2026-11-26T02:04:57Z",
         "body": "RetroTele 0.17.1 adds searching inside a chat, polls you can vote on, and bot buttons, on top of the calls from 0.16.2.\n\n## What is new since 0.16.2\n\n**Chats**\n- Search chats and contacts from the search screen, and search the messages of the open chat with \"Search in chat\"; pick a result to jump to that message.\n- Polls are shown with their current results and can be voted on from the phone; the results update as votes come in.\n- Bot messages with buttons can be answered by picking the button.\n\n**Notifications**\n- Only a chat that is on screen in front counts as read: in the background the message stays unread and its notification is shown.\n\n**Install**\n- One file, RetroTele.sis, installs everything: the app, the Python for S60 1.4.5 runtime and Nokia's VoIP Audio Services, so Telegram calls have two-way audio without extra installs. Phone memory or memory card both work; Nokia's audio service has to end up on the same drive as the app.\n\n## Requirements\n- A hacked Nokia N79 with RomPatcher+ and Open4All (Easy Hack Kit). The call helpers need capabilities a stock phone refuses, so the install fails otherwise.\n- Your own Telegram api_id and api_hash.\n\n## Known limits\n- Headsets (Bluetooth or wired) are not supported in calls; the phone's own microphone and speaker or earpiece are used.\n- Video is small and can be choppy.\n- If call audio ever stays silent, restart the phone (the Nokia VoIP audio service can get stuck).\n\nSHA256SUMS.txt has the checksum of RetroTele.sis.\n",
-        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.17.1"
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.17.1"
       },
       {
         "tag": "v0.16.2",
         "published": "2026-11-24T04:17:14Z",
         "body": "RetroTele 0.16.2 adds Telegram voice and video calls that work with the official Telegram apps, plus a single-file install.\n\n## What is new since 0.13.2\n\n**Voice calls**\n- Call and answer Telegram voice calls with the official apps (call library 2.7.7), in both directions.\n- Sound through the phone speaker or the earpiece; key 2 switches between them.\n- Uses the phone's own microphone, with a mic boost setting and a mute button.\n\n**Video calls**\n- Send your camera video and see the other person's video (software H.264 decoding), in either order.\n- Switch between the front and rear camera, and show or hide your own picture.\n\n**Chats**\n- Image thumbnails, multi-select and caption-free sending when attaching files, plus the file manager and attach-any-file support from the 0.13 releases.\n\n**Install**\n- One file, RetroTele.sis, installs everything: the app, Python for S60 and Nokia's VoIP Audio Services.\n\n## Requirements\n- A hacked Nokia N79 with RomPatcher+ and Open4All (Easy Hack Kit). The call helpers need capabilities a stock phone refuses, so the install fails otherwise.\n- Your own Telegram api_id and api_hash.\n\n## Known limits\n- Headsets (Bluetooth or wired) are not supported in calls; the phone's own microphone and speaker or earpiece are always used.\n- Video is small and can be choppy.\n- The other person's video above 240x480 waits until their app steps down.\n- Video needs call library 2.7.7 (Settings > Call version).\n- If call audio ever stays silent, restart the phone (the Nokia VoIP audio service can get stuck).\n",
-        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.16.2"
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.16.2"
       },
       {
         "tag": "v0.13.2",
         "published": "2026-11-22T15:23:47Z",
         "body": "- **Attach file:** image thumbnails in the file manager, select several files at once (centre = mark, key 0 = send), and sending without a caption works (a Send / Add caption and send menu replaces the caption box).\n- Single RetroTele.sis installs everything. Remove the old RetroTele in App. manager first, then install.",
-        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.13.2"
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.13.2"
       },
       {
         "tag": "v0.13.1",
         "published": "2026-11-22T15:10:06Z",
         "body": "- **Attach file** now opens a proper file manager: drive list (Phone memory C:, Memory card E: with free space), folders with icons, file type icons, size and date, sorting and shortcuts to Images, Videos and Music.\n- Single RetroTele.sis installs everything. Remove the old RetroTele in App. manager first, then install.",
-        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.13.1"
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.13.1"
       },
       {
         "tag": "v0.13.0",
         "published": "2026-11-22T14:58:37Z",
         "body": "**New: attach files.** In a chat, Options > Attach file lets you browse the phone and memory card and send any file: pictures (sent as photos), music, video and every other file type, with an optional caption, a progress line and a Cancel option.\n\nRetroTele.sis is one file that installs everything (app, native crypto, call audio, Nokia's VoIP Audio Services). If an older RetroTele is installed, remove it in App. manager first, then install.",
-        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.13.0"
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.13.0"
       },
       {
         "tag": "v0.12.2",
         "published": "2026-11-22T14:44:12Z",
         "body": "**One file installs everything.** RetroTele.sis now also contains Nokia's VoIP Audio Services (needed for two-way call audio), so there is nothing else to install.\n\n- Telegram chats, folders, pictures, music, voice-free messaging, edit/delete/forward\n- **Telegram voice calls** with official Telegram apps (call protocol 2.7.7), mute, speaker/earpiece/Bluetooth\n- Native crypto, memory-card install, Telegram-style interface\n\nNeeds Python for S60 1.4.5 and your own api_id/api_hash from my.telegram.org. If an older RetroTele, 'RetroTele call audio' or 'VoIP Audio Services' is installed, remove it in App. manager first.",
-        "url": "https://github.com/manojanasuri16/RetroTele/releases/tag/v0.12.2"
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.12.2"
       }
     ]
   },
-  "manojanasuri16/RetroTorch": {
-    "fetched": "2026-12-15T15:32:18.557Z",
+  "RetroSym/RetroTorch": {
+    "fetched": "2026-12-16T06:04:26.881Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
       "published": "2026-11-29T11:32:37Z",
       "body": "Fixes \"Unable to install\" when RetroTorch and RetroTele are both installed on an FP1 phone (Nokia N82).\n\n- The FP1 torch module (torchhw_fp1.pyd) had the same UID as a RetroTele helper, so the phone refused to install one of the two apps. The module now has its own UID.\n- Nothing else changed. Install it over 1.4.0 as an upgrade; you don't need to uninstall first.\n\nWorks on S60 3rd Edition (FP1 and FP2): Nokia N79, N82.\n",
-      "url": "https://github.com/manojanasuri16/RetroTorch/releases/tag/v1.4.1",
+      "url": "https://github.com/RetroSym/RetroTorch/releases/tag/v1.4.1",
       "assets": [
         {
           "name": "RetroTorch.sis",
-          "url": "https://github.com/manojanasuri16/RetroTorch/releases/download/v1.4.1/RetroTorch.sis",
+          "url": "https://github.com/RetroSym/RetroTorch/releases/download/v1.4.1/RetroTorch.sis",
           "size": 40804,
           "downloads": 10,
           "sha256": "1211624fdc4911ade75e4eef16229762abaeadc6555abf59132a6c8c23bee1be"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroTorch/releases/download/v1.4.1/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroTorch/releases/download/v1.4.1/SHA256SUMS.txt",
           "size": 81,
           "downloads": 1,
           "sha256": "4165fa7a2d7eca7b656e552fcecb1d2c3e29e63da84f33baf333c3f03c9ece95"
@@ -260,30 +260,30 @@
         "tag": "v1.4.1",
         "published": "2026-11-29T11:32:37Z",
         "body": "Fixes \"Unable to install\" when RetroTorch and RetroTele are both installed on an FP1 phone (Nokia N82).\n\n- The FP1 torch module (torchhw_fp1.pyd) had the same UID as a RetroTele helper, so the phone refused to install one of the two apps. The module now has its own UID.\n- Nothing else changed. Install it over 1.4.0 as an upgrade; you don't need to uninstall first.\n\nWorks on S60 3rd Edition (FP1 and FP2): Nokia N79, N82.\n",
-        "url": "https://github.com/manojanasuri16/RetroTorch/releases/tag/v1.4.1"
+        "url": "https://github.com/RetroSym/RetroTorch/releases/tag/v1.4.1"
       },
       {
         "tag": "v1.4.0",
         "published": "2026-11-28T10:31:41Z",
         "body": "RetroTorch now runs on S60 3rd Edition FP1 phones — the **Nokia N82** and other FP1 models — as well as FP2 phones like the N79.\n\n**On FP1 phones**\n\n- **No LED torch.** FP1's camera API has no continuous \"video light\", and the N82's flash is a **xenon** tube: it fires for a photo, then has to recharge, so it cannot be held on. The home screen says so, `Options → LED setup` explains it, and a fresh install opens on the **screen light** instead.\n- **Flash bursts still work** through Python for S60's camera module (slower than an LED phone, because a xenon tube needs a second or two between bursts).\n- **Keypad and extra lights** come from the HWRM Light service, in a second native build (`torchhw_fp1.pyd`) that leaves out the camera so it loads on FP1. RetroTorch loads whichever build works.\n- Everything else — the screen light in any colour, the effects, Morse, the auto-off timer — is the same on both.\n\n**Files**\n\n- `RetroTorch.sis`: the app. Install **Python for S60 1.4.5** first.\n- `appuifwmodule.rsc`: only if you install to the memory card on a phone that isn't unlocked (see the README).\n- `SHA256SUMS.txt`\n\n**Install**\n\n1. Menu → Applications → App. mgr. → Options → Settings: *Software installation* **All**, *Online certificate check* **Off**.\n2. Copy `RetroTorch.sis` to the phone and open it in File manager.\n3. Accept the one \"untrusted supplier\" warning.\n\n",
-        "url": "https://github.com/manojanasuri16/RetroTorch/releases/tag/v1.4.0"
+        "url": "https://github.com/RetroSym/RetroTorch/releases/tag/v1.4.0"
       },
       {
         "tag": "v1.3.0",
         "published": "2026-11-22T00:08:28Z",
         "body": "**Tested on a Nokia N79:** RetroTorch, RetroSend and RetroTele all installed on the memory card, with Python for S60 in phone memory.\n\n**Install to phone memory or the memory card.** There's now one `RetroTorch.sis`, and the installer asks where to put it. It works on either drive, wherever Python for S60 is installed.\n\n- A Python for S60 1.4.5 app on a different drive from Python normally closes at once, without a message: Python's `appuifw` looks for its resource file `appuifwmodule.rsc` on the app's drive. RetroTorch now includes that file and a tiny native program that the installer runs once to put it in place. Tested on a Nokia N79, with the app on the memory card and Python in phone memory.\n- That needs an **unlocked phone** (e.g. the Open4All patch). On a phone that isn't unlocked, either install RetroTorch on the same drive as Python, or copy `appuifwmodule.rsc` (attached) into `resource\\apps\\` on the app's drive, over USB in Mass storage mode.\n\n**LED torch**\n- Confirmed working on the N79. LED setup now tries **\"Video mode, video light\"** first, the way that lights the N79's LED, so it should light on the first try.\n- The LED torch is the default light: the app opens straight into it. *Options → Turn on at start* changes that.\n\n**Downloads**\n- `RetroTorch.sis`: the app (needs Python for S60 1.4.5).\n- `appuifwmodule.rsc`: only for memory-card installs on phones that aren't unlocked (see above).\n- `SHA256SUMS.txt`: checksums.\n\nReplaces 1.2.0's `RetroTorch-card.sis`.\n\n",
-        "url": "https://github.com/manojanasuri16/RetroTorch/releases/tag/v1.3.0"
+        "url": "https://github.com/RetroSym/RetroTorch/releases/tag/v1.3.0"
       },
       {
         "tag": "v1.2.0",
         "published": "2026-11-21T23:33:26Z",
         "body": "First release of RetroTorch, a torch app for the Nokia N79 and other S60 3rd Edition phones. Needs Python for S60 1.4.5.\n\n**Downloads**\n- `RetroTorch.sis`: installs to phone memory. Use this one if you're unsure.\n- `RetroTorch-card.sis`: installs to the memory card, plus a 2 KB launcher in phone memory.\n- `SHA256SUMS.txt`: checksums.\n\n**What's in it**\n- **LED torch** as the default light: the camera's dual LED as a steady torch, plus strobe, SOS, Morse and beacon. The app opens straight into it.\n- **Screen light** in 10 colours with brightness, and effects (police, rainbow, candle, disco and more).\n- **Flash bursts**, **keypad light**, the N79's **extra light**, and **all lights** at once.\n- Auto-off timer, Morse messages, Hardware info.\n- **Crash guard:** hardware that makes the app close is switched off at the next start, with a message. *Options → Retry all hardware* turns it back on.\n\n**Not yet confirmed on a phone**\n- **LED torch:** the screen, keypad and extra lights work on an N79. The LED's first setup tries 9 ways to keep it lit, and which one works on the N79 isn't known yet. Answer \"YES\" only when the LED is really on.\n- **`RetroTorch-card.sis`:** a plain memory-card install of a Python for S60 app never starts on the N79. This package adds a launcher in phone memory to work around that, but the workaround hasn't been tested on a phone yet.\n",
-        "url": "https://github.com/manojanasuri16/RetroTorch/releases/tag/v1.2.0"
+        "url": "https://github.com/RetroSym/RetroTorch/releases/tag/v1.2.0"
       }
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-15T08:51:49.420Z",
+    "fetched": "2026-12-16T06:04:25.363Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -328,7 +328,7 @@
       "tag": "v0.4.0",
       "name": "RetroWA 0.4.0: simpler navigation",
       "published": "2026-11-29T11:37:24Z",
-      "body": "Simpler, standard S60 navigation.\n\n- Left softkey is always Options, right softkey is always Back (Exit only on the chat list).\n- Chat list: Up/Down to move, Select to open, Left/Right for the filter chips. Updates and Calls are in Options.\n- In a chat: Select on a message opens a short list (the media action first, then Reply, React, Copy, Forward, Delete, More). Select on the message bar, or any number key, writes a message.\n- Every menu has at most 6 items; the rest is under More, and only things that work right now are shown.\n- Back always returns to exactly where you were.\n- Safer: a failing action no longer freezes the app (it is logged and you land back on the chat list), double key presses do not send twice, and screens show Loading... instead of going blank.\n- Removed things that were never reliable on the phone: sending a GPS location, opening links in the browser (now Copy link), calling a shared contact, the camera shortcut on the chat list, and all number/star/hash shortcuts.\n\nUID stays 0xE7A3D5F2 (same as 0.3.0, so it installs over it). Not yet tested on a phone. Needs your own relay (https://github.com/manojanasuri16/retrowa-relay); unofficial client, accounts can be banned.\n",
+      "body": "Simpler, standard S60 navigation.\n\n- Left softkey is always Options, right softkey is always Back (Exit only on the chat list).\n- Chat list: Up/Down to move, Select to open, Left/Right for the filter chips. Updates and Calls are in Options.\n- In a chat: Select on a message opens a short list (the media action first, then Reply, React, Copy, Forward, Delete, More). Select on the message bar, or any number key, writes a message.\n- Every menu has at most 6 items; the rest is under More, and only things that work right now are shown.\n- Back always returns to exactly where you were.\n- Safer: a failing action no longer freezes the app (it is logged and you land back on the chat list), double key presses do not send twice, and screens show Loading... instead of going blank.\n- Removed things that were never reliable on the phone: sending a GPS location, opening links in the browser (now Copy link), calling a shared contact, the camera shortcut on the chat list, and all number/star/hash shortcuts.\n\nUID stays 0xE7A3D5F2 (same as 0.3.0, so it installs over it). Not yet tested on a phone. Needs your own relay (https://github.com/RetroSym/retrowa-relay); unofficial client, accounts can be banned.\n",
       "url": "https://github.com/manojanasuri16/RetroWA/releases/tag/v0.4.0",
       "assets": [
         {
@@ -351,49 +351,49 @@
       {
         "tag": "v0.4.0",
         "published": "2026-11-29T11:37:24Z",
-        "body": "Simpler, standard S60 navigation.\n\n- Left softkey is always Options, right softkey is always Back (Exit only on the chat list).\n- Chat list: Up/Down to move, Select to open, Left/Right for the filter chips. Updates and Calls are in Options.\n- In a chat: Select on a message opens a short list (the media action first, then Reply, React, Copy, Forward, Delete, More). Select on the message bar, or any number key, writes a message.\n- Every menu has at most 6 items; the rest is under More, and only things that work right now are shown.\n- Back always returns to exactly where you were.\n- Safer: a failing action no longer freezes the app (it is logged and you land back on the chat list), double key presses do not send twice, and screens show Loading... instead of going blank.\n- Removed things that were never reliable on the phone: sending a GPS location, opening links in the browser (now Copy link), calling a shared contact, the camera shortcut on the chat list, and all number/star/hash shortcuts.\n\nUID stays 0xE7A3D5F2 (same as 0.3.0, so it installs over it). Not yet tested on a phone. Needs your own relay (https://github.com/manojanasuri16/retrowa-relay); unofficial client, accounts can be banned.\n",
+        "body": "Simpler, standard S60 navigation.\n\n- Left softkey is always Options, right softkey is always Back (Exit only on the chat list).\n- Chat list: Up/Down to move, Select to open, Left/Right for the filter chips. Updates and Calls are in Options.\n- In a chat: Select on a message opens a short list (the media action first, then Reply, React, Copy, Forward, Delete, More). Select on the message bar, or any number key, writes a message.\n- Every menu has at most 6 items; the rest is under More, and only things that work right now are shown.\n- Back always returns to exactly where you were.\n- Safer: a failing action no longer freezes the app (it is logged and you land back on the chat list), double key presses do not send twice, and screens show Loading... instead of going blank.\n- Removed things that were never reliable on the phone: sending a GPS location, opening links in the browser (now Copy link), calling a shared contact, the camera shortcut on the chat list, and all number/star/hash shortcuts.\n\nUID stays 0xE7A3D5F2 (same as 0.3.0, so it installs over it). Not yet tested on a phone. Needs your own relay (https://github.com/RetroSym/retrowa-relay); unofficial client, accounts can be banned.\n",
         "url": "https://github.com/manojanasuri16/RetroWA/releases/tag/v0.4.0"
       },
       {
         "tag": "v0.3.0",
         "published": "2026-11-29T06:38:41Z",
-        "body": "RetroWA now looks and moves like WhatsApp on Android, in dark by default (light theme in Settings).\n\nWhat changed:\n- Chat list: \"WhatsApp\" title bar with camera and menu icons, search bar, filter chips (All, Unread, Favourites, Groups), an Archived row with its count, a green new-chat button, and bottom tabs for Chats, Updates (Status) and Calls. The old RetroTele-style folder tabs are gone.\n- Conversations: tailed green and grey bubbles with the time and ticks inside, date pills, reply quotes, reactions, a dark wallpaper, and an input bar with emoji, attach, camera and a green mic/send button.\n- Lists, menus and settings use WhatsApp-style dark rows.\n- Keys: 1 / 3 / 9 switch the bottom tabs, 0 starts a new chat, 7 takes a photo, * searches, # opens chat options. The README has the full table.\n\nIMPORTANT: the app UID changed to 0xE7A3D5F2 (earlier builds clashed with other apps). Uninstall any older RetroWA before installing this one.\n\nStill true: needs your own relay (https://github.com/manojanasuri16/retrowa-relay), no WhatsApp calls, unofficial client so accounts can be banned (use a spare number). This version is only tested on a PC so far, not yet on a phone.\n",
+        "body": "RetroWA now looks and moves like WhatsApp on Android, in dark by default (light theme in Settings).\n\nWhat changed:\n- Chat list: \"WhatsApp\" title bar with camera and menu icons, search bar, filter chips (All, Unread, Favourites, Groups), an Archived row with its count, a green new-chat button, and bottom tabs for Chats, Updates (Status) and Calls. The old RetroTele-style folder tabs are gone.\n- Conversations: tailed green and grey bubbles with the time and ticks inside, date pills, reply quotes, reactions, a dark wallpaper, and an input bar with emoji, attach, camera and a green mic/send button.\n- Lists, menus and settings use WhatsApp-style dark rows.\n- Keys: 1 / 3 / 9 switch the bottom tabs, 0 starts a new chat, 7 takes a photo, * searches, # opens chat options. The README has the full table.\n\nIMPORTANT: the app UID changed to 0xE7A3D5F2 (earlier builds clashed with other apps). Uninstall any older RetroWA before installing this one.\n\nStill true: needs your own relay (https://github.com/RetroSym/retrowa-relay), no WhatsApp calls, unofficial client so accounts can be banned (use a spare number). This version is only tested on a PC so far, not yet on a phone.\n",
         "url": "https://github.com/manojanasuri16/RetroWA/releases/tag/v0.3.0"
       },
       {
         "tag": "v0.2.1",
         "published": "2026-11-29T06:08:20Z",
-        "body": "First public release of RetroWA, a WhatsApp client for Nokia S60 3rd Edition phones (N79 and N82).\n\nIt needs a relay running on a PC or server: https://github.com/manojanasuri16/retrowa-relay . The phone only talks to your relay; you link it once with a QR code or pairing code, like WhatsApp Web.\n\nWhat it does: chat list with tabs, emoji drawn as pictures, replies with quotes, reactions, edit, delete, forward, star, photos (gallery or camera), voice notes (record and play), stickers, videos, documents, locations, contact cards, group and contact info with group management, search, new chat, Status viewer, typing and read ticks, and message and call alerts. No WhatsApp calls yet (an incoming call shows a popup with Reject).\n\nPlease read: this is an unofficial client, accounts using unofficial clients can be banned, so use a spare number if you care about the account. The first version was linked and tested on a real N82; the features added after that (0.2.x) have not been run on a phone yet, so expect rough edges. Needs Python for S60 1.4.5 on the phone.\n",
+        "body": "First public release of RetroWA, a WhatsApp client for Nokia S60 3rd Edition phones (N79 and N82).\n\nIt needs a relay running on a PC or server: https://github.com/RetroSym/retrowa-relay . The phone only talks to your relay; you link it once with a QR code or pairing code, like WhatsApp Web.\n\nWhat it does: chat list with tabs, emoji drawn as pictures, replies with quotes, reactions, edit, delete, forward, star, photos (gallery or camera), voice notes (record and play), stickers, videos, documents, locations, contact cards, group and contact info with group management, search, new chat, Status viewer, typing and read ticks, and message and call alerts. No WhatsApp calls yet (an incoming call shows a popup with Reject).\n\nPlease read: this is an unofficial client, accounts using unofficial clients can be banned, so use a spare number if you care about the account. The first version was linked and tested on a real N82; the features added after that (0.2.x) have not been run on a phone yet, so expect rough edges. Needs Python for S60 1.4.5 on the phone.\n",
         "url": "https://github.com/manojanasuri16/RetroWA/releases/tag/v0.2.1"
       }
     ]
   },
-  "manojanasuri16/RetroSync": {
-    "fetched": "2026-12-15T15:32:18.466Z",
+  "RetroSym/RetroSync": {
+    "fetched": "2026-12-16T06:04:25.941Z",
     "latest": {
       "tag": "v1.2.0",
       "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
       "published": "2026-12-15T05:00:52Z",
       "body": "RetroSync 1.2.0 brings native Nokia app 1.1.0 and Android app 1.1.0.\n\n**Works on any network**\n- The Nokia finds your Android phone again when its address changed: on another Wi-Fi, on the Android phone's own hotspot, or after the router gave it a new address. It saves the new address, so the next sync goes straight there.\n- It uses the Wi-Fi the Nokia is already connected to, even a hotspot it has not used before. Mobile data is never used.\n- When the saved address belongs to another network, it looks for the server at once instead of waiting for a timeout.\n- A connection that drops part way is picked up again in the same sync, and files already sent are not sent again.\n- Every Wi-Fi that worked is remembered (up to six). \"Forget saved Wi-Fi networks\" clears them.\n- The Android app keeps serving on its own hotspot, shows the hotspot address, and updates the QR code when the network changes.\n\n**New look**\n- Both apps use the RetroSync colours: black ground, cyan for the main action.\n- Nokia 808: the main screen is one clean list (status, Sync all now, a row per folder, Add folder), drawn at the full 360x640 with smooth corners and icons.\n- Android: new status card with every address and a Wi-Fi or Hotspot label, and a clearer pairing screen.\n\n**Status**\nNative app 1.1.0 has not been run on a phone yet (the Nokia 808 included). The engine and the network handling are tested on a PC. The Python app (1.0.5) and the computer server are unchanged.\n\nUpgrading: install RetroSync-1.1.0.sis over 1.0.x. Install the Android app over 1.0.x.\n",
-      "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.2.0",
+      "url": "https://github.com/RetroSym/RetroSync/releases/tag/v1.2.0",
       "assets": [
         {
           "name": "RetroSync-1.1.0.sis",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.2.0/RetroSync-1.1.0.sis",
+          "url": "https://github.com/RetroSym/RetroSync/releases/download/v1.2.0/RetroSync-1.1.0.sis",
           "size": 134048,
-          "downloads": 2,
+          "downloads": 3,
           "sha256": "2093d5500ec7609d90c4407b70c01e78b90ea10b184a10a7a5b7f2406258a3bb"
         },
         {
           "name": "RetroSync-Android-1.1.0.apk",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.2.0/RetroSync-Android-1.1.0.apk",
+          "url": "https://github.com/RetroSym/RetroSync/releases/download/v1.2.0/RetroSync-Android-1.1.0.apk",
           "size": 1216171,
           "downloads": 1,
           "sha256": "9c87110db6f32f78ab9e00df6d2a4bac50f004a1301a3097f80c14ad5b7743c8"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroSync/releases/download/v1.2.0/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroSync/releases/download/v1.2.0/SHA256SUMS.txt",
           "size": 180,
           "downloads": 1,
           "sha256": "73297898d2c5c1f6f7a27f2f823ddb220180f6f7420f18cbca069406ab7c24de"
@@ -405,65 +405,65 @@
         "tag": "v1.2.0",
         "published": "2026-12-15T05:00:52Z",
         "body": "RetroSync 1.2.0 brings native Nokia app 1.1.0 and Android app 1.1.0.\n\n**Works on any network**\n- The Nokia finds your Android phone again when its address changed: on another Wi-Fi, on the Android phone's own hotspot, or after the router gave it a new address. It saves the new address, so the next sync goes straight there.\n- It uses the Wi-Fi the Nokia is already connected to, even a hotspot it has not used before. Mobile data is never used.\n- When the saved address belongs to another network, it looks for the server at once instead of waiting for a timeout.\n- A connection that drops part way is picked up again in the same sync, and files already sent are not sent again.\n- Every Wi-Fi that worked is remembered (up to six). \"Forget saved Wi-Fi networks\" clears them.\n- The Android app keeps serving on its own hotspot, shows the hotspot address, and updates the QR code when the network changes.\n\n**New look**\n- Both apps use the RetroSync colours: black ground, cyan for the main action.\n- Nokia 808: the main screen is one clean list (status, Sync all now, a row per folder, Add folder), drawn at the full 360x640 with smooth corners and icons.\n- Android: new status card with every address and a Wi-Fi or Hotspot label, and a clearer pairing screen.\n\n**Status**\nNative app 1.1.0 has not been run on a phone yet (the Nokia 808 included). The engine and the network handling are tested on a PC. The Python app (1.0.5) and the computer server are unchanged.\n\nUpgrading: install RetroSync-1.1.0.sis over 1.0.x. Install the Android app over 1.0.x.\n",
-        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.2.0"
+        "url": "https://github.com/RetroSym/RetroSync/releases/tag/v1.2.0"
       },
       {
         "tag": "v1.1.2",
         "published": "2026-12-09T10:21:27Z",
         "body": "Native Nokia app 1.0.7: Nokia 808 support and a new touch home screen.\n\n- Home: a progress ring (\"folder N of M\") while syncing, folder tiles with a state stripe and last result, and a bottom Sync all now / Stop button.\n- First-run wizard (scan QR, choose folders, first sync), a page per folder (direction, ignore list, Sync this folder / Remove), a Computer and pairing page with timed sync, and a card for the delete-on-Android question.\n- Tap, tap again, and drag work on the touch screen. Keys still work on the N79 and N82.\n- Folder presets include `F:\\` media on the 808.\n\nNot tested on a Nokia 808 yet. The progress ring arc direction is untested on a real screen.\n",
-        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.1.2"
+        "url": "https://github.com/RetroSym/RetroSync/releases/tag/v1.1.2"
       },
       {
         "tag": "v1.1.1",
         "published": "2026-11-30T15:20:46Z",
         "body": "RetroSync 1.1.1: the Python app no longer bundles Python for S60\n\n- `RetroSync-Python-1.0.5.sis` is now the app only. **Requirements: Python for S60 1.4.5 — install it first:** [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis) (details: https://manojanasuri16.github.io/RetroArchive/sdks/pys60-runtime/). The package declares a dependency on it, so the installer warns if it is missing.\n- **Upgrading from the Python app 1.0.3/1.0.4** (which embedded Python): if the installer refuses it (error -30478 / \"Update error\"), uninstall RetroSync first, keep or reinstall Python for S60 1.4.5, then install this one.\n- Unchanged from 1.1.0: the native Nokia app `RetroSync-1.0.5.sis` (no Python needed), the Android server `RetroSync-Android-1.0.3.apk` and `retrosyncd.py`.\n",
-        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.1.1"
+        "url": "https://github.com/RetroSym/RetroSync/releases/tag/v1.1.1"
       },
       {
         "tag": "v1.1.0",
         "published": "2026-11-29T06:02:02Z",
         "body": "Two-way folder sync between Nokia S60 3rd Edition phones (N82, N79 and others) and an Android phone or a computer, over Wi-Fi.\n\n**New in 1.1.0**\n- **Android app** (`RetroSync-Android-1.0.3.apk`): your Android phone is the server. Several Nokias can sync to it; each gets its own name, pairing QR and folders (Pictures/RetroSync/<device>/<folder>). No computer needed.\n- **New native Nokia app** (`RetroSync-1.0.5.sis`): written in C++, no Python runtime, much faster to start and to sync. Scan a QR code from the Android app to pair, pick folders with a folder browser or \"Add common folders\" (Images, Videos), and optionally delete files on the Nokia after you delete them on Android (off by default, with safeguards and a trash folder).\n- The earlier Python app is still here as `RetroSync-Python-1.0.4.sis` (includes Python for S60).\n- `retrosyncd.py` is the computer server, unchanged protocol.\n\n**Honest status:** QR pairing was confirmed on a real N82. Everything else in the native app and the Android app was tested on a computer against the real protocol, but not yet fully on phones. Traffic is not encrypted: use a network you trust. Phones sync while the app is open.\n",
-        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.1.0"
+        "url": "https://github.com/RetroSym/RetroSync/releases/tag/v1.1.0"
       },
       {
         "tag": "v1.0.4",
         "published": "2026-11-28T15:47:02Z",
         "body": "Fixes the app not starting (SyntaxError on b\"\" literals, which Python 2.2 on the phone cannot parse).",
-        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.0.4"
+        "url": "https://github.com/RetroSym/RetroSync/releases/tag/v1.0.4"
       },
       {
         "tag": "v1.0.3",
         "published": "2026-11-28T15:43:38Z",
         "body": "One-file install: RetroSync.sis now includes Python for S60 1.4.5 and works from phone memory or the memory card (needs Open4All). Fixes a UID clash with RetroTele. Computer side: retrosyncd.py. RetroSync-app-only.sis is for phones that already have Python.",
-        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.0.3"
+        "url": "https://github.com/RetroSym/RetroSync/releases/tag/v1.0.3"
       },
       {
         "tag": "v1.0.0",
         "published": "2026-11-28T14:06:54Z",
         "body": "First release: two-way folder sync between an S60 3rd Edition Nokia phone and a computer over Wi-Fi.\n\n**Phone (Nokia N79, N82 and other S60 3rd Edition phones):**\n- `PythonForS60_1_4_5_3rdEd.sis` — Nokia's Python runtime, install once\n- `RetroSync.sis` — the app (24 KB, self-signed, installs on a stock phone)\n\n**Computer:** one Python 3 file, `pc/retrosyncd.py` in the repository — no dependencies.\n\nWhat it does: syncs whole folders both ways, keeps both versions when a file changed on both sides, moves deletions to a trash folder instead of removing them, resumes interrupted transfers, and can sync on an interval while the app is open. Point it at a folder Syncthing already syncs and the phone's files join your Syncthing mesh.\n\nNot yet run on a phone — the packaging is built and the protocol is covered by 29 end-to-end tests against the real server, but the first on-device run is still to be reported. Errors appear on screen and in `E:\\retrosync_log.txt`.\n",
-        "url": "https://github.com/manojanasuri16/RetroSync/releases/tag/v1.0.0"
+        "url": "https://github.com/RetroSym/RetroSync/releases/tag/v1.0.0"
       }
     ]
   },
-  "manojanasuri16/RetroCamKey": {
-    "fetched": "2026-12-15T15:32:18.140Z",
+  "RetroSym/RetroCamKey": {
+    "fetched": "2026-12-16T06:04:23.488Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
       "published": "2026-11-29T07:09:56Z",
       "body": "First release. Use the multimedia key of the N79 as a camera key: tap to focus, hold (about 0.6 s) to shoot.\n\n- Works only while Camera is in front (switchable), hold time adjustable\n- Tested on the Nokia N79; built for the N82 (FP1) but not tested there yet\n- Needs Open4All (rp+) for the SwEvent capability\n",
-      "url": "https://github.com/manojanasuri16/RetroCamKey/releases/tag/v0.1.0",
+      "url": "https://github.com/RetroSym/RetroCamKey/releases/tag/v0.1.0",
       "assets": [
         {
           "name": "RetroCamKey.sis",
-          "url": "https://github.com/manojanasuri16/RetroCamKey/releases/download/v0.1.0/RetroCamKey.sis",
+          "url": "https://github.com/RetroSym/RetroCamKey/releases/download/v0.1.0/RetroCamKey.sis",
           "size": 13452,
           "downloads": 17,
           "sha256": "cc0a3563765ab08356a9a8961a18831653d836a15cb7a97aaa434863045a5511"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroCamKey/releases/download/v0.1.0/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroCamKey/releases/download/v0.1.0/SHA256SUMS.txt",
           "size": 82,
           "downloads": 1,
           "sha256": "68e68bcb215bbca0091472f01e85ede8db9f12d63579f55c3de19e42245181fd"
@@ -475,50 +475,50 @@
         "tag": "v0.1.0",
         "published": "2026-11-29T07:09:56Z",
         "body": "First release. Use the multimedia key of the N79 as a camera key: tap to focus, hold (about 0.6 s) to shoot.\n\n- Works only while Camera is in front (switchable), hold time adjustable\n- Tested on the Nokia N79; built for the N82 (FP1) but not tested there yet\n- Needs Open4All (rp+) for the SwEvent capability\n",
-        "url": "https://github.com/manojanasuri16/RetroCamKey/releases/tag/v0.1.0"
+        "url": "https://github.com/RetroSym/RetroCamKey/releases/tag/v0.1.0"
       }
     ]
   },
-  "manojanasuri16/SymbioLink": {
-    "fetched": "2026-12-15T15:32:18.732Z",
+  "RetroSym/SymbioLink": {
+    "fetched": "2026-12-16T06:04:28.729Z",
     "latest": {
       "tag": "v0.7.4",
       "name": "v0.7.4",
       "published": "2026-12-11T08:52:51Z",
       "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.7.3...v0.7.4",
-      "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.7.4",
+      "url": "https://github.com/RetroSym/SymbioLink/releases/tag/v0.7.4",
       "assets": [
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/SymbioLink/releases/download/v0.7.4/SHA256SUMS.txt",
           "size": 271,
           "downloads": 1,
           "sha256": "1fd85f2d15c3f91b719fedf503e99178ac4030dbf2cdb4f293063a7c18945f10"
         },
         {
           "name": "symbiolink-0.7.4-py3-none-any.whl",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/symbiolink-0.7.4-py3-none-any.whl",
+          "url": "https://github.com/RetroSym/SymbioLink/releases/download/v0.7.4/symbiolink-0.7.4-py3-none-any.whl",
           "size": 380991,
           "downloads": 1,
           "sha256": "f9d02f7353d693215c0e2851a2740f5137c82767696f2d4430eac2bb9ae26d9a"
         },
         {
           "name": "symbiolink-0.7.4.tar.gz",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/symbiolink-0.7.4.tar.gz",
+          "url": "https://github.com/RetroSym/SymbioLink/releases/download/v0.7.4/symbiolink-0.7.4.tar.gz",
           "size": 5004116,
           "downloads": 1,
           "sha256": "3f06b170e0a171cbe0fb42b56e12265e204f00c7318bcda602c76e62cc188247"
         },
         {
           "name": "SymbioLink-pys60-2.0.sis",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/SymbioLink-pys60-2.0.sis",
+          "url": "https://github.com/RetroSym/SymbioLink/releases/download/v0.7.4/SymbioLink-pys60-2.0.sis",
           "size": 149228,
           "downloads": 1,
           "sha256": "1bdf59e10d3687f792c2f60d209916c90f40b844e0a0627cd0dd0623ef499270"
         },
         {
           "name": "SymbioLink.sis",
-          "url": "https://github.com/manojanasuri16/SymbioLink/releases/download/v0.7.4/SymbioLink.sis",
+          "url": "https://github.com/RetroSym/SymbioLink/releases/download/v0.7.4/SymbioLink.sis",
           "size": 148856,
           "downloads": 5,
           "sha256": "c7dc093f442ea4f1417ec692fc43023dac218342af561746bcd66ea602fbc6c1"
@@ -530,79 +530,79 @@
         "tag": "v0.7.4",
         "published": "2026-12-11T08:52:51Z",
         "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.7.3...v0.7.4",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.7.4"
+        "url": "https://github.com/RetroSym/SymbioLink/releases/tag/v0.7.4"
       },
       {
         "tag": "v0.7.3",
         "published": "2026-12-11T07:10:11Z",
         "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.7.2...v0.7.3",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.7.3"
+        "url": "https://github.com/RetroSym/SymbioLink/releases/tag/v0.7.3"
       },
       {
         "tag": "v0.7.2",
         "published": "2026-12-09T10:22:09Z",
         "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.6...v0.7.2",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.7.2"
+        "url": "https://github.com/RetroSym/SymbioLink/releases/tag/v0.7.2"
       },
       {
         "tag": "v0.6.6.post2",
         "published": "2026-12-05T04:38:11Z",
         "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.6.post1...v0.6.6.post2",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.6.post2"
+        "url": "https://github.com/RetroSym/SymbioLink/releases/tag/v0.6.6.post2"
       },
       {
         "tag": "v0.6.6.post1",
         "published": "2026-12-05T04:21:13Z",
         "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.6...v0.6.6.post1",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.6.post1"
+        "url": "https://github.com/RetroSym/SymbioLink/releases/tag/v0.6.6.post1"
       },
       {
         "tag": "v0.6.6",
         "published": "2026-12-04T19:13:23Z",
         "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.5...v0.6.6",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.6"
+        "url": "https://github.com/RetroSym/SymbioLink/releases/tag/v0.6.6"
       },
       {
         "tag": "v0.6.5",
         "published": "2026-12-02T06:39:25Z",
         "body": "**Full Changelog**: https://github.com/manojanasuri16/SymbioLink/compare/v0.6.4...v0.6.5",
-        "url": "https://github.com/manojanasuri16/SymbioLink/releases/tag/v0.6.5"
+        "url": "https://github.com/RetroSym/SymbioLink/releases/tag/v0.6.5"
       }
     ]
   },
-  "manojanasuri16/RetroBuds": {
-    "fetched": "2026-12-15T15:32:18.091Z",
+  "RetroSym/RetroBuds": {
+    "fetched": "2026-12-16T06:04:22.796Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
       "published": "2026-12-14T11:07:16Z",
       "body": "Two apps in this release.\n\n**RetroBuds 808 (native) 0.1.3** - new. A native app for the Nokia 808 that uses the full 360x640 screen and needs no Python. Tested on a real 808 with Galaxy Buds2 Pro: connects by itself to paired buds, noise control (ANC / Off / Ambient), equalizer, touch gestures, hold actions and hold cycles, Exit. Install `RetroBuds-808-0.1.3.sis`. Do not run it together with the Python app.\n\n**RetroBuds (PyS60) 0.11.1** - N79, N82 and 808.\n- Five pages: Home, Sound, Touch controls, Settings, Find my earbuds, with grouped sections.\n- Touch controls: single, double, triple tap, touch and hold, call gestures, hold action per earbud, hold cycles, voice detect duration, seamless connection, sound sync.\n- First run shows a pairing guide; once the buds are paired in the phone Bluetooth settings the app finds and connects to them.\n- Fixes: seamless connection and call audio switch were sent inverted; equalizer and noise mode were read from the wrong bytes.\n- N79 and N82 builds (`RetroBuds-0.11.1.sis`) were built but the new UI was not run on those phones. Needs the Python for S60 runtime (1.4.5 for `RetroBuds-0.11.1.sis`, 2.0 for the `-pys60-2.0` file). If an update is refused with -30478, uninstall the old version first.\n",
-      "url": "https://github.com/manojanasuri16/RetroBuds/releases/tag/v0.11.1",
+      "url": "https://github.com/RetroSym/RetroBuds/releases/tag/v0.11.1",
       "assets": [
         {
           "name": "RetroBuds-0.11.1-pys60-2.0.sis",
-          "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.11.1/RetroBuds-0.11.1-pys60-2.0.sis",
+          "url": "https://github.com/RetroSym/RetroBuds/releases/download/v0.11.1/RetroBuds-0.11.1-pys60-2.0.sis",
           "size": 27284,
           "downloads": 1,
           "sha256": "1aa4102580e315910ef6b08f9a4176aa07b043855d6a95ea401b35abdec4a28a"
         },
         {
           "name": "RetroBuds-0.11.1.sis",
-          "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.11.1/RetroBuds-0.11.1.sis",
+          "url": "https://github.com/RetroSym/RetroBuds/releases/download/v0.11.1/RetroBuds-0.11.1.sis",
           "size": 31472,
           "downloads": 1,
           "sha256": "ada2bc1922a84442e1964715c5cdac6668884108635f5c41c28ffa68bfa04250"
         },
         {
           "name": "RetroBuds-808-0.1.3.sis",
-          "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.11.1/RetroBuds-808-0.1.3.sis",
+          "url": "https://github.com/RetroSym/RetroBuds/releases/download/v0.11.1/RetroBuds-808-0.1.3.sis",
           "size": 22092,
           "downloads": 1,
           "sha256": "4799a65aeedd24f406c302e83a3ed15808f9a7c656bd12d51b97edca641c182d"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroBuds/releases/download/v0.11.1/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroBuds/releases/download/v0.11.1/SHA256SUMS.txt",
           "size": 274,
           "downloads": 1,
           "sha256": "28babbea70f2f4755797c151160de0183b770f4c64c949010275bd245a507e8d"
@@ -614,35 +614,35 @@
         "tag": "v0.11.1",
         "published": "2026-12-14T11:07:16Z",
         "body": "Two apps in this release.\n\n**RetroBuds 808 (native) 0.1.3** - new. A native app for the Nokia 808 that uses the full 360x640 screen and needs no Python. Tested on a real 808 with Galaxy Buds2 Pro: connects by itself to paired buds, noise control (ANC / Off / Ambient), equalizer, touch gestures, hold actions and hold cycles, Exit. Install `RetroBuds-808-0.1.3.sis`. Do not run it together with the Python app.\n\n**RetroBuds (PyS60) 0.11.1** - N79, N82 and 808.\n- Five pages: Home, Sound, Touch controls, Settings, Find my earbuds, with grouped sections.\n- Touch controls: single, double, triple tap, touch and hold, call gestures, hold action per earbud, hold cycles, voice detect duration, seamless connection, sound sync.\n- First run shows a pairing guide; once the buds are paired in the phone Bluetooth settings the app finds and connects to them.\n- Fixes: seamless connection and call audio switch were sent inverted; equalizer and noise mode were read from the wrong bytes.\n- N79 and N82 builds (`RetroBuds-0.11.1.sis`) were built but the new UI was not run on those phones. Needs the Python for S60 runtime (1.4.5 for `RetroBuds-0.11.1.sis`, 2.0 for the `-pys60-2.0` file). If an update is refused with -30478, uninstall the old version first.\n",
-        "url": "https://github.com/manojanasuri16/RetroBuds/releases/tag/v0.11.1"
+        "url": "https://github.com/RetroSym/RetroBuds/releases/tag/v0.11.1"
       },
       {
         "tag": "v0.9.1",
         "published": "2026-12-09T10:24:53Z",
         "body": "Galaxy Buds client for Nokia N79, N82 and 808 (Python for S60).\n\n- Home with battery rings around the earbuds and one big noise-control button (ANC, Ambient, Off). Sound page with 6 EQ presets, voice detect and ambient amplify. Find my earbuds with a big Start / Stop.\n- Touch works with the Python for S60 2.0 build (RetroBuds-0.9.1-pys60-2.0.sis, needs the 2.0 runtime). The normal build works with keys and the Options menu on 1.4.5.\n- Bluetooth scan and pairing use a native module (btscan) in both builds.\n\nNot tested on a Nokia 808 yet. Noise-control audible effect and the 2.0 build on real hardware are unconfirmed.\n",
-        "url": "https://github.com/manojanasuri16/RetroBuds/releases/tag/v0.9.1"
+        "url": "https://github.com/RetroSym/RetroBuds/releases/tag/v0.9.1"
       }
     ]
   },
-  "manojanasuri16/RetroYTM": {
-    "fetched": "2026-12-15T15:32:18.683Z",
+  "RetroSym/RetroYTM": {
+    "fetched": "2026-12-16T06:04:28.233Z",
     "latest": {
       "tag": "native-v0.2.17",
       "name": "RetroYTM native 0.2.17: equaliser and smooth look",
       "published": "2026-12-15T06:01:55Z",
       "body": "## What's new\n\n- **Equaliser.** The phone's own sound effects: an 8 band equaliser with presets and Custom, bass boost, stereo widening and loudness. Open it with the EQ button on Now Playing or from full screen.\n- **Smooth, polished look.** Rounded cards, pills, sliders, icons and artwork corners now have smooth edges, artists are shown as circles, menu sheets are dark, and there is one amber accent.\n- **Fix:** the app no longer crashes when settings are saved (for example on a volume key press).\n\n## Install\n\nInstall over 0.2.16. Needs S60 3rd Edition (FP1 and FP2), for example Nokia N79, N82 and 808.\n\nNot yet tried on the phone: reports are welcome.\n\nSHA-256 of `RetroYTM-Native-0.2.17.sis` is in `SHA256SUMS.txt`.\n",
-      "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/native-v0.2.17",
+      "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.17",
       "assets": [
         {
           "name": "RetroYTM-Native-0.2.17.sis",
-          "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.17/RetroYTM-Native-0.2.17.sis",
+          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.17/RetroYTM-Native-0.2.17.sis",
           "size": 406808,
           "downloads": 3,
           "sha256": "0d238238476382cab6b2ab4e716dbfa21767219129e088791a9a5ad6088475b0"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroYTM/releases/download/native-v0.2.17/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.17/SHA256SUMS.txt",
           "size": 93,
           "downloads": 2,
           "sha256": "167156c0aaa079150eef7e133ea8609a575100dee8041c2a77ee4cc1ed14044e"
@@ -654,59 +654,59 @@
         "tag": "native-v0.2.17",
         "published": "2026-12-15T06:01:55Z",
         "body": "## What's new\n\n- **Equaliser.** The phone's own sound effects: an 8 band equaliser with presets and Custom, bass boost, stereo widening and loudness. Open it with the EQ button on Now Playing or from full screen.\n- **Smooth, polished look.** Rounded cards, pills, sliders, icons and artwork corners now have smooth edges, artists are shown as circles, menu sheets are dark, and there is one amber accent.\n- **Fix:** the app no longer crashes when settings are saved (for example on a volume key press).\n\n## Install\n\nInstall over 0.2.16. Needs S60 3rd Edition (FP1 and FP2), for example Nokia N79, N82 and 808.\n\nNot yet tried on the phone: reports are welcome.\n\nSHA-256 of `RetroYTM-Native-0.2.17.sis` is in `SHA256SUMS.txt`.\n",
-        "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/native-v0.2.17"
+        "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.17"
       },
       {
         "tag": "native-v0.2.16",
         "published": "2026-12-14T15:35:26Z",
         "body": "RetroYTM (native) 0.2.16 for the Nokia 808 and landscape phones.\n\nWhat is new since 0.2.15:\n- **Landscape layout.** The whole app now has a wide-screen layout, including a landscape full player (cover on the left, tabs, seek bar and controls on the right). Made for the **Nokia E6** (640x480), and it also works on the 808 turned sideways.\n- **Screen rotation setting** (Settings > Display > Screen rotation): Auto, Portrait or Landscape. The 808 keeps starting in portrait; landscape phones start in Auto.\n- The layout now scales by the shorter screen side, which fixes the oversized player and overlapping tabs seen on the E6.\n\n## What you need to install\n- A **Nokia 808 PureView** (Symbian Belle). Tested on the 808. A tester reports the app works on the **Nokia E6** (this release adds its landscape layout, feedback welcome). Other Belle/Anna touch phones (700, 701, X7, C7, C6-01, N8) are untested and may work; non-touch phones will not (see the README).\n- **Only this file: `RetroYTM-Native-0.2.16.sis`.** No Python for S60 and no other package is needed (it depends only on the platform, \"S60 3rd Edition\").\n- **Open C (`pips.sis`)** only if an install on a phone other than the 808 complains about a missing component. The 808 has it built in. Download: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/pips.sis\n- It is self-signed: allow installs of all software in App. mgr. settings, then open the file from the file manager. The 808 refuses silent installs from a PC. Updating over an older native version works; if the installer closes right away, restart the phone and try again.\n- A data connection for streaming. Music on the phone works offline.\n- It is a separate app from the PyS60 RetroYTM; both can be installed.\n\nUnofficial hobby client, not made or endorsed by the music service. Source and notes: https://github.com/manojanasuri16/RetroYTM (`native-app/`).\n",
-        "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/native-v0.2.16"
+        "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.16"
       },
       {
         "tag": "native-v0.2.15",
         "published": "2026-12-14T12:39:00Z",
         "body": "RetroYTM (native) 0.2.15 for the Nokia 808.\n\nWhat is new since 0.2.14:\n- **Sort** on song lists and album/playlist pages: Recently liked (Default on other lists), Oldest, Title, Artist, Album, Time. Playback follows the order you see, and your choice is remembered.\n- **Liked music now opens newest-liked first**, like your account, and loads all your likes (not just the first batch).\n- **Select several songs**: long press a song or tap Select, tick songs, then Download, add to Queue or add to a Playlist in one go. \"Download all\" for a whole list.\n- A new card-style header on song lists, a small mark on songs that are downloaded.\n- Playlist and album pages can now load more songs.\n\n## What you need to install\n- A **Nokia 808 PureView** (Symbian Belle). Only the 808 is tested; other Belle/Anna 360x640 touch phones (700, 701, X7, C7, C6-01, N8) are untested and may work, older or non-touch phones will not (see the README).\n- **Open C (`pips.sis`)** only if an install on a phone other than the 808 complains about a missing component. The 808 has it built in. Download: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/pips.sis\n- **Only this file: `RetroYTM-Native-0.2.15.sis`.** No Python for S60 and no other package is needed (it depends only on the platform, \"S60 3rd Edition\").\n- It is self-signed: allow installs of all software in App. mgr. settings, then open the file from the file manager. The 808 refuses silent installs from a PC. Updating over an older native version works; if the installer closes right away, restart the phone and try again.\n- A data connection for streaming. Music on the phone works offline.\n- It is a separate app from the PyS60 RetroYTM; both can be installed.\n\nUnofficial hobby client, not made or endorsed by the music service. Source and notes: https://github.com/manojanasuri16/RetroYTM (`native-app/`).\n",
-        "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/native-v0.2.15"
+        "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.15"
       },
       {
         "tag": "native-v0.2.14",
         "published": "2026-12-14T11:55:52Z",
         "body": "RetroYTM (native) 0.2.14 for the Nokia 808. The app is now simply called \"RetroYTM\" in the menu.\n\nWhat is new since 0.2.3:\n- **On this phone** is split into sections: Shuffle all, All songs, Artists, Albums, Folders and Recently added.\n- Album covers for songs on the phone (from the mp3's own tag), in lists and on the player.\n- A proper app icon.\n- Downloads now go to the folder you chose straight away, also for songs you already played; pending ones are copied at startup.\n- Earbud taps (play/pause, next, previous) work, even when the earbuds drift out of sync with the phone.\n- The app lets go of the network 20 seconds after the last request while music plays.\n- Fixes: a song at its end no longer restarts in a loop; a stuck song is restarted automatically.\n\nInstall the .sis on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python needed. Known limit: with Wi-Fi on, Bluetooth earbuds can have short audio gaps (a phone radio issue); turning Wi-Fi off while listening to phone music avoids it.\n\n## What you need to install\n- A **Nokia 808 PureView** (Symbian Belle). Only the 808 is tested; other Belle/Anna 360x640 touch phones (700, 701, X7, C7, C6-01, N8) are untested and may work, older or non-touch phones will not (see the README).\n- **Open C (`pips.sis`)** only if an install on a phone other than the 808 complains about a missing component. The 808 has it built in. Download: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/pips.sis\n- **Only this file: `RetroYTM-Native-0.2.14.sis`.** No Python for S60 and no other package is needed (it depends only on the platform, \"S60 3rd Edition\"). \n- It is self-signed: allow installs of all software in App. mgr. settings, then open the file from the file manager. The 808 refuses silent installs from a PC.\n- A data connection for streaming. Music on the phone works offline.\n- It is a separate app from the PyS60 RetroYTM; both can be installed. Updating over an older native version works.\n\n## About\nUnofficial hobby client, not made or endorsed by the music service. Source and notes: https://github.com/manojanasuri16/RetroYTM (`native-app/`).\n",
-        "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/native-v0.2.14"
+        "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.14"
       },
       {
         "tag": "native-v0.2.3",
         "published": "2026-12-12T22:12:11Z",
         "body": "Fully native RetroYTM for the Nokia 808 (no Python needed).\n\n- Plays music from the phone (F:\\Music etc.) and streams from YouTube Music, with no relay.\n- Fast, smooth touch UI: kinetic scrolling, cached artwork, mini player and full player.\n- Offline mode: starts on \"On this phone\" when there is no network, resumes the last song and position.\n- Fix: a finished local song now moves on to the next one instead of reopening itself.\n- Fix: no more freeze while loading thumbnails.\n\nSelf-signed. Allow installs of all software in App. mgr. settings. Hobby client, unofficial.\n",
-        "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/native-v0.2.3"
+        "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.3"
       },
       {
         "tag": "v0.2.0",
         "published": "2026-12-11T10:34:56Z",
         "body": "First public release of RetroYTM, an unofficial music client for the Nokia 808 PureView (Python for S60 2.0, touch).\n\n- Search (songs, videos, albums, artists, playlists), home and explore feeds, charts, moods and genres, albums, playlists, artists.\n- Plays whole songs. It streams the audio, saves it as .aac on the card, and starts playing after about 20 s of audio is in. The last 40 songs stay cached.\n- Song radio, play queue (play next, add to queue), next / previous / seek, volume.\n- Local library on the phone: likes, history, own playlists. No account, no sign-in.\n- HTTPS straight from the phone with RetroTLS 0.2.0 (no relay, no PC).\n- The player clients can be changed without a new release: edit E:\\Data\\RetroYTM\\clients.json.\n\nRequires Python for S60 2.0.0 (and Open C): install it first. It is not inside this SIS.\nAt the first start, pick an access point (Wi-Fi works best); the phone's default connection does not start on its own.\nThe SIS is self-signed. Song playback was tested on a real Nokia 808.\n\nUnofficial hobby client for personal use, not affiliated with the music service.\n",
-        "url": "https://github.com/manojanasuri16/RetroYTM/releases/tag/v0.2.0"
+        "url": "https://github.com/RetroSym/RetroYTM/releases/tag/v0.2.0"
       }
     ]
   },
-  "manojanasuri16/RetroClock": {
-    "fetched": "2026-12-15T15:32:18.186Z",
+  "RetroSym/RetroClock": {
+    "fetched": "2026-12-16T06:04:23.987Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroClock 0.2.6: alarms ring with sound, also when locked",
       "published": "2026-12-15T07:20:05Z",
       "body": "Alarms now ring with sound, also with the phone locked, and the volume keys work properly.\n\n- Six sounds come with the app (Chime, Bell, Digital, Beacon, Marimba, Birds). They play from the app itself, so they work on every phone.\n- Songs on the phone and memory card can be chosen as an alarm sound, found by themselves and listed under All songs, Artists, Albums and Folders.\n- The volume keys set an alarm's volume on its sound page and in the alarm editor, and make a ringing alarm or timer louder or quieter. They never start a sound by themselves.\n- Alarms ring with the screen locked, without having to slide the lock first.\n- A sound that is opening no longer freezes the screen or fails on the first tries.\n- Timers go off on time even when RetroClock is closed.\n\nUpdating from 0.2.1 or newer keeps your alarms and settings: install 0.2.6 over it. From 0.2.0 or older: switch the old alarms off, remove the old RetroClock, then install this and set your alarms again.\n\nSelf-signed: allow installs of all software in App. mgr. settings. Nokia 808 (Symbian Belle) only.\n",
-      "url": "https://github.com/manojanasuri16/RetroClock/releases/tag/v0.2.6",
+      "url": "https://github.com/RetroSym/RetroClock/releases/tag/v0.2.6",
       "assets": [
         {
           "name": "RetroClock-0.2.6.sis",
-          "url": "https://github.com/manojanasuri16/RetroClock/releases/download/v0.2.6/RetroClock-0.2.6.sis",
+          "url": "https://github.com/RetroSym/RetroClock/releases/download/v0.2.6/RetroClock-0.2.6.sis",
           "size": 308940,
           "downloads": 1,
           "sha256": "74056c10aa75c9d09d916f2971ea291a92682fed5598707e56ada59490c41fb5"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroClock/releases/download/v0.2.6/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroClock/releases/download/v0.2.6/SHA256SUMS.txt",
           "size": 87,
           "downloads": 1,
           "sha256": "0ee9a6e94b62c04f4a2af0e7f1c9a93163771dd50a0bbbe3c51abbc542e35d2d"
@@ -718,18 +718,18 @@
         "tag": "v0.2.6",
         "published": "2026-12-15T07:20:05Z",
         "body": "Alarms now ring with sound, also with the phone locked, and the volume keys work properly.\n\n- Six sounds come with the app (Chime, Bell, Digital, Beacon, Marimba, Birds). They play from the app itself, so they work on every phone.\n- Songs on the phone and memory card can be chosen as an alarm sound, found by themselves and listed under All songs, Artists, Albums and Folders.\n- The volume keys set an alarm's volume on its sound page and in the alarm editor, and make a ringing alarm or timer louder or quieter. They never start a sound by themselves.\n- Alarms ring with the screen locked, without having to slide the lock first.\n- A sound that is opening no longer freezes the screen or fails on the first tries.\n- Timers go off on time even when RetroClock is closed.\n\nUpdating from 0.2.1 or newer keeps your alarms and settings: install 0.2.6 over it. From 0.2.0 or older: switch the old alarms off, remove the old RetroClock, then install this and set your alarms again.\n\nSelf-signed: allow installs of all software in App. mgr. settings. Nokia 808 (Symbian Belle) only.\n",
-        "url": "https://github.com/manojanasuri16/RetroClock/releases/tag/v0.2.6"
+        "url": "https://github.com/RetroSym/RetroClock/releases/tag/v0.2.6"
       },
       {
         "tag": "v0.2.1",
         "published": "2026-12-15T04:42:25Z",
         "body": "RetroClock rings its own alarms. Since 0.2.0 it shows a full-screen page with Snooze and Stop, instead of using the phone's Clock app, and each alarm has its own sound, volume, rising volume and vibrate.\n\n0.2.1 has new app IDs. Switch the alarms of the old RetroClock off, remove it, then install 0.2.1 and set your alarms again.\n\nAfter a phone restart, open RetroClock once; until then alarms ring as a reminder note a minute late.\n",
-        "url": "https://github.com/manojanasuri16/RetroClock/releases/tag/v0.2.1"
+        "url": "https://github.com/RetroSym/RetroClock/releases/tag/v0.2.1"
       }
     ]
   },
   "manojanasuri16/RetroGallery": {
-    "fetched": "2026-12-15T08:51:48.435Z",
+    "fetched": "2026-12-16T06:04:24.438Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroGallery 0.2.6: new photos fast, Recently Deleted grid",
@@ -762,25 +762,25 @@
       }
     ]
   },
-  "manojanasuri16/RetroTube": {
-    "fetched": "2026-12-15T15:32:18.600Z",
+  "RetroSym/RetroTube": {
+    "fetched": "2026-12-16T06:04:27.313Z",
     "latest": {
       "tag": "v0.4.7",
       "name": "RetroTube 0.4.7: first public release",
       "published": "2026-12-15T06:04:33Z",
       "body": "Native YouTube client for the Nokia 808 PureView (Symbian Belle, 360x640 touch screen).\n\n- Home, explore, search, channels, playlists and comments.\n- Streaming with seeking, and downloads.\n- Optional sign-in with a cookie file: put cookie.txt in E:\\Data\\RetroTube\\.\n\nThe installer is self-signed: allow installs of all software in App. mgr. settings.\n\n0.4.7 moves to a new app ID. Remove RetroTube 0.4.6 or older before installing.\n\nUnofficial hobby client, not made or endorsed by YouTube. 0.4.7 is not tested on a phone yet.\n",
-      "url": "https://github.com/manojanasuri16/RetroTube/releases/tag/v0.4.7",
+      "url": "https://github.com/RetroSym/RetroTube/releases/tag/v0.4.7",
       "assets": [
         {
           "name": "RetroTube-Native-0.4.7.sis",
-          "url": "https://github.com/manojanasuri16/RetroTube/releases/download/v0.4.7/RetroTube-Native-0.4.7.sis",
+          "url": "https://github.com/RetroSym/RetroTube/releases/download/v0.4.7/RetroTube-Native-0.4.7.sis",
           "size": 491832,
           "downloads": 0,
           "sha256": "1a18ad39a3243b14bc50285d54d0994ddbc5a9f367dae18d8074144660a19a46"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroTube/releases/download/v0.4.7/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroTube/releases/download/v0.4.7/SHA256SUMS.txt",
           "size": 93,
           "downloads": 1,
           "sha256": "29f0ff92f685262099c330fb936584b828180664e0852d3e6226d6655d5858ce"
@@ -792,7 +792,7 @@
         "tag": "v0.4.7",
         "published": "2026-12-15T06:04:33Z",
         "body": "Native YouTube client for the Nokia 808 PureView (Symbian Belle, 360x640 touch screen).\n\n- Home, explore, search, channels, playlists and comments.\n- Streaming with seeking, and downloads.\n- Optional sign-in with a cookie file: put cookie.txt in E:\\Data\\RetroTube\\.\n\nThe installer is self-signed: allow installs of all software in App. mgr. settings.\n\n0.4.7 moves to a new app ID. Remove RetroTube 0.4.6 or older before installing.\n\nUnofficial hobby client, not made or endorsed by YouTube. 0.4.7 is not tested on a phone yet.\n",
-        "url": "https://github.com/manojanasuri16/RetroTube/releases/tag/v0.4.7"
+        "url": "https://github.com/RetroSym/RetroTube/releases/tag/v0.4.7"
       }
     ]
   }

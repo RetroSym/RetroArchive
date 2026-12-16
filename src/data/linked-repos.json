@@ -1,6 +1,6 @@
 [
   {
-    "repo": "manojanasuri16/RetroTele",
+    "repo": "RetroSym/RetroTele",
     "kind": "app",
     "linksTo": [
       "RetroSend",
@@ -28,7 +28,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/RetroSend",
+    "repo": "RetroSym/RetroSend",
     "kind": "app",
     "linksTo": [
       "RetroTele",
@@ -51,7 +51,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/RetroTorch",
+    "repo": "RetroSym/RetroTorch",
     "kind": "app",
     "linksTo": [
       "RetroSend",
@@ -112,7 +112,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/symbian-s60v3-toolchain",
+    "repo": "RetroSym/symbian-s60v3-toolchain",
     "kind": "library",
     "linksTo": [
       "RetroSend",
@@ -164,7 +164,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/localsend-py22",
+    "repo": "RetroSym/localsend-py22",
     "kind": "library",
     "linksTo": [
       "RetroSend",
@@ -179,7 +179,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/symbian-torch-pyd",
+    "repo": "RetroSym/symbian-torch-pyd",
     "kind": "library",
     "linksTo": [
       "RetroTorch",
@@ -194,7 +194,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/telegram-call-engine-c",
+    "repo": "RetroSym/telegram-call-engine-c",
     "kind": "library",
     "linksTo": [
       "RetroTele",
@@ -214,7 +214,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/telegram-call7-c",
+    "repo": "RetroSym/telegram-call7-c",
     "kind": "library",
     "linksTo": [
       "RetroTele",
@@ -229,7 +229,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/mtproto-py22",
+    "repo": "RetroSym/mtproto-py22",
     "kind": "library",
     "linksTo": [
       "RetroTele",
@@ -246,7 +246,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/opus-symbian-s60",
+    "repo": "RetroSym/opus-symbian-s60",
     "kind": "library",
     "linksTo": [
       "RetroTele",
@@ -262,7 +262,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/symbian-s60v3-media-notes",
+    "repo": "RetroSym/symbian-s60v3-media-notes",
     "kind": "library",
     "linksTo": [
       "RetroTele",
@@ -280,7 +280,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/pys60-toolbox",
+    "repo": "RetroSym/pys60-toolbox",
     "kind": "library",
     "linksTo": [
       "RetroSend",
@@ -341,7 +341,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/symbian-dev-kit",
+    "repo": "RetroSym/symbian-dev-kit",
     "kind": "library",
     "linksTo": [
       "symbian-s60v3-toolchain"
@@ -364,7 +364,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/s60-http-relay",
+    "repo": "RetroSym/s60-http-relay",
     "kind": "library",
     "linksTo": [
       "RetroStore"
@@ -388,7 +388,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/retrowa-relay",
+    "repo": "RetroSym/retrowa-relay",
     "kind": "library",
     "linksTo": [
       "RetroWA"
@@ -400,7 +400,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/RetroSync",
+    "repo": "RetroSym/RetroSync",
     "kind": "app",
     "linksTo": [
       "rs1-sync-engine",
@@ -412,7 +412,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/rs1-sync-engine",
+    "repo": "RetroSym/rs1-sync-engine",
     "kind": "library",
     "linksTo": [
       "RetroSync",
@@ -425,39 +425,39 @@
     ]
   },
   {
-    "repo": "manojanasuri16/RetroCamKey",
+    "repo": "RetroSym/RetroCamKey",
     "kind": "app",
     "linksTo": [
-      "manojanasuri16/symbian-s60v3-toolchain"
+      "RetroSym/symbian-s60v3-toolchain"
     ],
     "linkedFrom": [
       "src/content/apps/retrocamkey.yaml"
     ]
   },
   {
-    "repo": "manojanasuri16/retrotls-s60",
+    "repo": "RetroSym/retrotls-s60",
     "kind": "library",
     "linksTo": [
       "manojanasuri16/RetroStore",
-      "manojanasuri16/RetroYTM"
+      "RetroSym/RetroYTM"
     ],
     "linkedFrom": [
       "manojanasuri16/RetroStore README.md",
-      "manojanasuri16/RetroYTM README.md",
+      "RetroSym/RetroYTM README.md",
       "src/content/apps/retrostore.yaml",
       "src/content/apps/retroytm.yaml",
       "src/data/opensource.json"
     ]
   },
   {
-    "repo": "manojanasuri16/SymbioLink",
+    "repo": "RetroSym/SymbioLink",
     "kind": "app",
     "linksTo": [
-      "manojanasuri16/symbian-s60v3-toolchain",
+      "RetroSym/symbian-s60v3-toolchain",
       "manojanasuri16/symbian-unlock-guide",
-      "manojanasuri16/RetroSend",
-      "manojanasuri16/RetroTele",
-      "manojanasuri16/localsend-py22",
+      "RetroSym/RetroSend",
+      "RetroSym/RetroTele",
+      "RetroSym/localsend-py22",
       "site:https://manojanasuri16.github.io/RetroArchive/guides/unlock-n79/",
       "pypi:symbiolink"
     ],
@@ -468,10 +468,10 @@
     ]
   },
   {
-    "repo": "manojanasuri16/RetroBuds",
+    "repo": "RetroSym/RetroBuds",
     "kind": "app",
     "linksTo": [
-      "manojanasuri16/pys60-toolbox",
+      "RetroSym/pys60-toolbox",
       "site:https://manojanasuri16.github.io/RetroArchive/devices/808/"
     ],
     "linkedFrom": [
@@ -480,7 +480,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/RetroYTM",
+    "repo": "RetroSym/RetroYTM",
     "kind": "app",
     "linksTo": [
       "retrotls-s60",
@@ -498,19 +498,19 @@
     ]
   },
   {
-    "repo": "manojanasuri16/belle-hswidget-gcce",
+    "repo": "RetroSym/belle-hswidget-gcce",
     "kind": "library",
     "linksTo": [
-      "manojanasuri16/RetroBattery",
-      "manojanasuri16/symbian-dev-kit"
+      "RetroSym/RetroBattery",
+      "RetroSym/symbian-dev-kit"
     ],
     "linkedFrom": [
       "src/data/opensource.json",
-      "manojanasuri16/RetroBattery README.md"
+      "RetroSym/RetroBattery README.md"
     ]
   },
   {
-    "repo": "manojanasuri16/RetroClock",
+    "repo": "RetroSym/RetroClock",
     "kind": "app",
     "linksTo": [
       "/apps/retroclock/"
@@ -531,7 +531,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/gallery-core-cpp",
+    "repo": "RetroSym/gallery-core-cpp",
     "kind": "library",
     "linksTo": [
       "symbian-s60v3-toolchain"
