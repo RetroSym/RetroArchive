@@ -140,7 +140,7 @@ notes: |
 
   - [RetroSend](/apps/retrosend/) 1.4.2 (tested on an 808): touch device hub, full-screen Accept / Decline, memory card `F:` offered as a folder.
   - [RetroSync](/apps/retrosync/) native app 1.0.7: touch home screen with a progress ring, folder tiles and a first-run wizard.
-  - [SymbioLink](/apps/symbiolink/) 0.7.4: **tested on an 808** (firmware 112.020.0311) over USB and Wi-Fi: screenshots, files, taps, swipes, keys, typing, and the touch UI of the PyS60 2.0 build.
+  - [SymbioLink](/apps/symbiolink/) 0.7.7 (details recorded with 0.7.4): **tested on an 808** (firmware 112.020.0311) over USB and Wi-Fi: screenshots, files, taps, swipes, keys, typing, and the touch UI of the PyS60 2.0 build.
   - [RetroBuds](/apps/retrobuds/) 0.9.1: touch UI for the 360x640 screen.
   - [RetroYTM](/apps/retroytm/) 0.2.0 (**808 only**, tested on an 808): unofficial music client that streams and plays whole songs, made for the 808's touch screen and Python for S60 2.0 only (no 1.4.5 build).
 
