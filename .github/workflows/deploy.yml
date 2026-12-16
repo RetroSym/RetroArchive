@@ -22,6 +22,21 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
+  org-profile:
+    # Keeps the RetroSym org profile README in step with the catalogue. Needs a repo secret ORG_PROFILE_TOKEN
+    # (fine-grained token, Contents: write on RetroSym/.github). Skipped when the secret is not set.
+    needs: build
+    runs-on: ubuntu-latest
+    if: github.event_name != 'schedule'
+    env: { GH_TOKEN: '${{ secrets.ORG_PROFILE_TOKEN }}' }
+    steps:
+      - if: env.GH_TOKEN != ''
+        uses: actions/checkout@v4
+      - if: env.GH_TOKEN != ''
+        uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - if: env.GH_TOKEN != ''
+        run: npm ci && npm run profile
   deploy:
     needs: build
     runs-on: ubuntu-latest
