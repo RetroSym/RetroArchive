@@ -62,6 +62,15 @@ Find the code's VERSION constant (for PyS60 apps: `pys60/<app>.py`), the README,
 - Build the .sis (`sh pys60/build_sis.sh`, native parts first if changed) and check the output exists, its size, and that the version inside matches.
 - Commit, tag `vX.Y.Z`, push, then `gh release create vX.Y.Z <sis> [other assets] SHA256SUMS.txt --title "<App> X.Y.Z: <short summary>" --notes-file <notes>`. Only the intended assets go in (no keys, no test files).
 
+### A2b. Keep install and setup text in sync (every release, automatic)
+Whenever a release changes how a user installs, sets up or logs in (a new login method, a removed setup step, a built-in key, new requirements, a changed install drive or dependency), update that text **everywhere** in the same run, without being asked:
+- the app's README install/setup steps and requirements, and the release notes;
+- the site entry `src/content/apps/<slug>.yaml`: `installNotes`, `description`, `summary`, `knownIssues`, `tagline`, `devices`;
+- other site files that repeat it: `grep -rniE "<old wording keywords>" src public` over guides, devices, sdks, news and `src/data/opensource.json`, and fix each hit that is about this app (leave hits that are about a different repo or library and are still true);
+- then the phone catalogue (`dist/catalog.txt` summary), the org profile (`npm run profile`) and any other repo README that links to the app.
+Remove stale instructions instead of adding new ones next to them. Say in the final report which files had their install text changed.
+- **Device wording:** use "S60v3" / "S60 3rd Edition" for apps that run on all S60v3 phones; list tested phones as the owner gives them (for example N79, N82, N95, E72). Never write "N79 only" or "for the N79" unless the app really is N79-only.
+
 ### A3. Write or update the site entry
 Create with `npm run new -- app <slug>` or edit the existing YAML. For own apps use `source: mine`, `repo: RetroSym/<Repo>`, `featured: true`, **no `files:` block** (the sync fills files, version, size, downloads and changelog from the release). Fill from the repo:
 - `tagline` (one line), **`summary`** (required, see "The concise summary" below), `description` (markdown: what it does, feature bullets, requirements), `category`, `runtime` (`pys60`, `native`, `midp`), `requires` (e.g. `[pys60-runtime]`), `signing`, `capabilities` (from the build script), `installNotes`, `knownIssues`.
