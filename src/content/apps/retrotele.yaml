@@ -1,5 +1,5 @@
 name: RetroTele
-tagline: Telegram client for the N79 with voice and video calls
+tagline: Telegram client for S60v3 phones with voice and video calls
 summary: 'A Telegram client with chats, media and voice and video calls, speaking Telegram''s own protocol directly. Needs an unlocked phone (Open4All) for the call helpers, and Python for S60 1.4.5 installed first.'
 kind: app
 source: mine
@@ -9,8 +9,8 @@ category: messaging
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: RetroSym/RetroTele
-version: 0.22.1
-released: 2026-12-10
+version: 0.23.0
+released: 2026-12-18
 added: 2026-11-22
 featured: true
 icon: retrotele/icon.png
@@ -18,6 +18,7 @@ screenshots: [retrotele/1.png, retrotele/2.png, retrotele/3.png, retrotele/4.png
 requires: [pys60-runtime]
 signing: needs-hack
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment]
+devices: [n79, n82]
 tested:
   - device: n79
     status: works
@@ -31,8 +32,8 @@ installNotes:
   - '**Requires Python for S60 1.4.5: install it first** ([Python for S60 1.4.5](/sdks/pys60-runtime/), direct download [PythonForS60_1_4_5_3rdEd.sis](https://github.com/manojanasuri16/RetroArchive-files/releases/download/pys60-1.4.5-runtime/PythonForS60_1_4_5_3rdEd.sis)). It is no longer bundled. If an update over an older bundled install is refused (error -30478 / Update error), uninstall the app first, then install the new package.'
   - '**Needs a hacked phone.** Install the [Easy Hack Kit](/sdks/easyhackkit/) (EasyHackKit 2.0, which installs RomPatcher+) first (see the [unlock guide](/guides/unlock-n79/)), then open RomPatcher+, tick **Open4All rp+** and apply it. Without it the install fails with "Update error" or "requested application access not granted".'
   - 'Install **RetroTele.sis** (the app plus Nokia VoIP Audio Services; Python for S60 1.4.5 must be installed first) and choose phone memory or the memory card. On a hacked phone either works wherever Python is installed. See [memory card installs](/guides/memory-card-installs/).'
-  - 'On a computer, open my.telegram.org, go to **API development tools**, and create an app. Note your own **api_id** and **api_hash** (RetroTele ships none).'
-  - 'Open RetroTele, enter the api_id and api_hash once, choose an access point (Wi-Fi or packet data), then log in.'
+  - 'Open RetroTele and choose an access point (Wi-Fi or packet data). RetroTele has its own built-in Telegram API key; to use your own, create one at my.telegram.org and enter it in Settings > Telegram API key.'
+  - 'Log in with the QR code: on another device open Telegram > Settings > Devices > Link Desktop Device and scan it. Or use your phone number: if the code does not arrive, cancel the prompt and pick SMS, a phone call or QR.'
   - 'The first connection creates a secure key with Telegram. This takes a few seconds of 2048-bit maths on the phone.'
   - 'Two-step verification takes roughly an hour in pure Python on the N79. Either keep RetroTele open on the charger, or use the PC helper `tools/tg2fa.py` from the repository.'
   - 'Data is kept in `E:\RetroTele\`. The log is `E:\retrotele_log.txt`.'
@@ -52,9 +53,9 @@ knownIssues:
   - 'Needs a hacked phone: the call helpers use MultimediaDD, ReadDeviceData and WriteDeviceData, which a self-signed package cannot get on a stock phone.'
   - 'Two-step verification takes about an hour on the phone unless the PC helper is used.'
 description: |
-  > **Needs a hacked phone.** `RetroTele.sis` includes call helpers with the MultimediaDD, ReadDeviceData and WriteDeviceData capabilities, which a self-signed package cannot get on a stock phone. Use the [Easy Hack Kit](/sdks/easyhackkit/) (RomPatcher+ with **Open4All rp+** ticked) before installing. Without it: "Update error" or "requested application access not granted". You enter your own Telegram api_id and api_hash.
+  > **Needs a hacked phone.** `RetroTele.sis` includes call helpers with the MultimediaDD, ReadDeviceData and WriteDeviceData capabilities, which a self-signed package cannot get on a stock phone. Use the [Easy Hack Kit](/sdks/easyhackkit/) (RomPatcher+ with **Open4All rp+** ticked) before installing. Without it: "Update error" or "requested application access not granted".
 
-  **RetroTele** is a small Telegram client for Nokia S60 3rd Edition phones, written and tested for the **Nokia N79**, in Python for S60 1.4.5.
+  **RetroTele** is a small Telegram client for Nokia S60 3rd Edition phones, written for S60v3 phones (tested on the Nokia N79, N82 and E72), in Python for S60 1.4.5.
 
   Modern Telegram apps need Qt Quick, which S60 3rd Edition does not have. RetroTele speaks Telegram's MTProto 2.0 protocol itself, so it needs no PC, bridge or proxy. The crypto is pure Python 2.2, with an optional native module that makes it much faster.
 
