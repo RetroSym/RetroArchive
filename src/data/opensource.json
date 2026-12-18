@@ -1,5 +1,5 @@
 {
-  "intro": "Reusable building blocks extracted from my own N79 apps (RetroTele, RetroSend, RetroTorch, RetroWA) and from the toolchain used to build them. Each repo is public on GitHub. The status line says what was checked on a real Nokia N79 and what was only run on a PC.",
+  "intro": "Reusable building blocks extracted from my own S60v3 apps (RetroTele, RetroSend, RetroTorch, RetroWA) and from the toolchain used to build them. Each repo is public on GitHub. The status line says what was checked on a real Nokia N79 and what was only run on a PC.",
   "owner": "manojanasuri16",
   "repos": [
     {

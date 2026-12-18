@@ -2,7 +2,7 @@
 
 **Live site: https://retrosym.github.io/RetroArchive/**
 
-A static website (Astro 5, no client framework) listing Symbian S60v3 and Java ME software for the Nokia 808 PureView (the main phone), N79 and N82: my apps, a community archive, and SDKs/tools. Works without JavaScript; a tiny vanilla script adds catalog filtering, search and the dark-mode toggle. A separate lite site at `/m/` is built for the N79's own browser.
+A static website (Astro 5, no client framework) listing Symbian S60v3 and Java ME software for the Nokia 808 PureView (the main phone) and S60v3 phones: my apps, a community archive, and SDKs/tools. Works without JavaScript; a tiny vanilla script adds catalog filtering, search and the dark-mode toggle. A separate lite site at `/m/` is built for the N79's own browser.
 
 ## Develop
 

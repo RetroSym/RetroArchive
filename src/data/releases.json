@@ -1,6 +1,6 @@
 {
   "RetroSym/RetroSend": {
-    "fetched": "2026-12-18T01:43:29.141Z",
+    "fetched": "2026-12-18T02:14:51.669Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "RetroSym/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-18T01:43:32.527Z",
+    "fetched": "2026-12-18T02:14:32.413Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -143,7 +143,7 @@
     ]
   },
   "RetroSym/RetroTele": {
-    "fetched": "2026-12-18T01:43:30.212Z",
+    "fetched": "2026-12-18T02:14:51.775Z",
     "latest": {
       "tag": "v0.23.0",
       "name": "RetroTele 0.23.0: QR login and built-in API key",
@@ -155,14 +155,14 @@
           "name": "RetroTele.sis",
           "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.23.0/RetroTele.sis",
           "size": 1604628,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "1356bc43ab8f6e22437a5e262f1109849612566115b4ca11b584b6ffa3aa83e3"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.23.0/SHA256SUMS.txt",
           "size": 80,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "a17949e9b7523de8997f3962fabcc398d68d2c1eb245b3c9257bfe40dcfd08fd"
         }
       ]
@@ -231,7 +231,7 @@
     ]
   },
   "RetroSym/RetroTorch": {
-    "fetched": "2026-12-18T01:43:30.617Z",
+    "fetched": "2026-12-18T02:14:51.810Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -369,7 +369,7 @@
     ]
   },
   "RetroSym/RetroSync": {
-    "fetched": "2026-12-18T01:43:29.849Z",
+    "fetched": "2026-12-18T02:14:51.742Z",
     "latest": {
       "tag": "v1.2.0",
       "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
@@ -446,7 +446,7 @@
     ]
   },
   "RetroSym/RetroCamKey": {
-    "fetched": "2026-12-18T01:43:27.928Z",
+    "fetched": "2026-12-18T02:14:51.451Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -480,7 +480,7 @@
     ]
   },
   "RetroSym/SymbioLink": {
-    "fetched": "2026-12-18T01:43:32.174Z",
+    "fetched": "2026-12-18T02:14:32.051Z",
     "latest": {
       "tag": "v0.7.7",
       "name": "v0.7.7",
@@ -577,7 +577,7 @@
     ]
   },
   "RetroSym/RetroBuds": {
-    "fetched": "2026-12-18T01:43:27.528Z",
+    "fetched": "2026-12-18T02:14:51.414Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -631,7 +631,7 @@
     ]
   },
   "RetroSym/RetroYTM": {
-    "fetched": "2026-12-18T01:43:31.711Z",
+    "fetched": "2026-12-18T02:14:31.641Z",
     "latest": {
       "tag": "native-v0.2.17",
       "name": "RetroYTM native 0.2.17: equaliser and smooth look",
@@ -695,7 +695,7 @@
     ]
   },
   "RetroSym/RetroClock": {
-    "fetched": "2026-12-18T01:43:28.350Z",
+    "fetched": "2026-12-18T02:14:51.485Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroClock 0.2.6: alarms ring with sound, also when locked",
@@ -769,7 +769,7 @@
     ]
   },
   "RetroSym/RetroTube": {
-    "fetched": "2026-12-18T01:43:31.029Z",
+    "fetched": "2026-12-18T02:14:51.842Z",
     "latest": {
       "tag": "v0.4.7",
       "name": "RetroTube 0.4.7: first public release",
