@@ -1,5 +1,5 @@
 ---
-title: Install Python for S60 on the N79
+title: Install Python for S60 on S60v3 phones
 summary: Install the PyS60 1.4.5 runtime once, so Python apps like RetroSend, RetroTele and RetroTorch can run.
 order: 1
 tags: [python, pys60, setup]
@@ -10,7 +10,7 @@ Python for S60 1.4.5 is the runtime behind every app in the My Apps list. Instal
 
 ## What you need
 
-- A Nokia S60 3rd Edition phone. This guide is written for the N79 (S60 3rd Edition FP2).
+- A Nokia S60 3rd Edition phone. It works on all S60v3 phones (FP1 and FP2: N79, N82, N95, E72). The screenshots and menus come from an N79.
 - **`PythonForS60_1_4_5_3rdEd.sis`**. It is in the [RetroSend release](https://github.com/RetroSym/RetroSend/releases/latest) and is also listed in [Python for S60 1.4.5](/sdks/pys60-runtime/).
 - Optional: **`PythonScriptShell_1_4_5_3rdEd.SIS`**. It lets you run a single `.py` file from the Python menu, without installing it as an app. It is useful for seeing errors.
 - A USB cable, Bluetooth, or a card reader to copy the files.

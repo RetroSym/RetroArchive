@@ -3,7 +3,7 @@ import '../styles/global.css';
 import { url } from '../lib/url';
 import { totalDownloads } from '../lib/catalog';
 interface Props { title?: string; description?: string; nav?: string; noindex?: boolean; }
-const { title, description = 'Software for the Nokia 808 PureView, N79 and N82: Symbian S60v3 and Belle apps, Java ME games, SDKs and guides.', nav = '', noindex = false } = Astro.props;
+const { title, description = 'Software for the Nokia 808 PureView and S60v3 phones: Symbian S60v3 and Belle apps, Java ME games, SDKs and guides.', nav = '', noindex = false } = Astro.props;
 const full = title ? `${title} · RetroArchive` : 'RetroArchive · Software for Nokia Symbian phones';
 const links = [
   ['apps', '/apps/', 'Apps'], ['games', '/apps/games/', 'Games'], ['sdks', '/sdks/', 'SDKs'], ['opensource', '/opensource/', 'Open source'],
@@ -68,7 +68,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
           <svg viewBox="0 0 30 30" aria-hidden="true"><rect x="0" y="0" width="22" height="13" fill="#8a8a86" stroke="#111" /><rect x="8" y="16" width="22" height="13" fill="#bdbdb8" stroke="#111" /></svg>
           <span>RetroArchive</span>
         </a>
-        <p>Apps, games, tools and guides for the Nokia 808 PureView, N79 and N82. Tested where it says so, credited always.</p>
+        <p>Apps, games, tools and guides for the Nokia 808 PureView and S60v3 phones. Tested where it says so, credited always.</p>
       </div>
       <nav aria-label="Footer">
         <a href={url('/apps/')}>Apps</a><a href={url('/devices/')}>Devices</a>

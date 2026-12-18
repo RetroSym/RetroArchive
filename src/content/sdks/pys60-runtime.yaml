@@ -34,11 +34,11 @@ files:
     sha256: 77e7e7b04b4c5cddcee27bc06387ee01ce26d2f2a7a92b8232d00374ebaf3c13
     note: Python for S60 1.4.5 documentation (PDF)
 description: |
-  **Python for S60 1.4.5** runs Python 2.2 scripts and apps on Nokia S60 3rd Edition phones, including the **Nokia N79**. Nokia open-sourced the project (PyS60).
+  **Python for S60 1.4.5** runs Python 2.2 scripts and apps on all Nokia S60 3rd Edition (S60v3) phones, FP1 and FP2 (tested on the N79, N82 and E72). Nokia open-sourced the project (PyS60).
 
   Install it once, on the phone. Every PyS60 app in this archive ([RetroSend](/apps/retrosend/), [RetroTele](/apps/retrotele/), [RetroTorch](/apps/retrotorch/), [RetroWA](/apps/retrowa/), [SymbioLink](/apps/symbiolink/) and the Python version of [RetroSync](/apps/retrosync/)). None of them bundle it any more, so install it first needs it.
 
-  For the N79 (S60 3rd Edition FP2) use:
+  For any S60v3 phone use:
 
   - `PythonForS60_1_4_5_3rdEd.sis`: the runtime
   - `PythonScriptShell_1_4_5_3rdEd.SIS`: the Python Script Shell, for running a `.py` file without installing it as an app

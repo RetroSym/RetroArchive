@@ -1,12 +1,12 @@
 ---
-title: Install Java ME apps on the N79
+title: Install Java ME apps on S60v3 phones
 summary: General steps for installing MIDP 2.0 Java apps (.jar with a .jad) by cable, Bluetooth or memory card.
 order: 4
 tags: [java, midp, install]
 updated: 2026-11-22
 ---
 
-The N79 runs Java ME apps written for **MIDP 2.0** and **CLDC 1.1**. Most of them come as two files: a `.jar` (the program) and a `.jad` (a short text descriptor). This is a general guide. Nothing in this archive has been tested with it yet.
+S60v3 phones (N79, N82, N95, E72) run Java ME apps written for **MIDP 2.0** and **CLDC 1.1**. Most of them come as two files: a `.jar` (the program) and a `.jad` (a short text descriptor). This is a general guide. Nothing in this archive has been tested with it yet.
 
 ## Before you start
 
@@ -24,7 +24,7 @@ The N79 runs Java ME apps written for **MIDP 2.0** and **CLDC 1.1**. Most of the
 ## Method 2: send by Bluetooth
 
 1. Turn on Bluetooth on both devices, and pair them.
-2. Send the `.jad` and the `.jar` to the N79 from the other device.
+2. Send the `.jad` and the `.jar` to the phone from the other device.
 3. Accept the files on the phone. They are saved to the Bluetooth inbox.
 4. Open the inbox in **File manager**, select the **.jad**, and install it.
 

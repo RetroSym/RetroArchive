@@ -1,5 +1,5 @@
 name: Symbian S60v3 toolchain
-tagline: "Build native Symbian and PyS60 .pyd modules on modern Linux for the N79 (FP2) and the N82 (FP1)"
+tagline: "Build native Symbian and PyS60 .pyd modules on modern Linux for S60v3 phones (FP2 and FP1)"
 kind: toolchain
 hostOs: [linux]
 author: Manoj Anasuri
