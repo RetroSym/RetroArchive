@@ -59,7 +59,9 @@ ${libs.join('\n')}
 
 ## Support
 
-All of this is free and open source. If you want to help keep it going, support the work on [Patreon](https://www.patreon.com/c/manojanasuri).
+All of this is free and open source. If you want to help keep it going, support the work.
+
+[![Support on Patreon](https://img.shields.io/badge/Support%20on-Patreon-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/c/manojanasuri)
 
 ## Licence
 
