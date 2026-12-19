@@ -57,6 +57,10 @@ Not every app has run on every phone listed. Each repo says what was tested and 
 
 ${libs.join('\n')}
 
+## Support
+
+All of this is free and open source. If you want to help keep it going, support the work on [Patreon](https://www.patreon.com/c/manojanasuri).
+
 ## Licence
 
 Most repos are MIT. Each repo has its own LICENSE file. Apps are unofficial hobby projects, not made or endorsed by the services they connect to.
