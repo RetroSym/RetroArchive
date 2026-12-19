@@ -9,8 +9,8 @@ category: messaging
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: RetroSym/RetroTele
-version: 0.23.0
-released: 2026-12-18
+version: 0.24.1
+released: 2026-12-20
 added: 2026-11-22
 featured: true
 icon: retrotele/icon.png
@@ -74,6 +74,8 @@ description: |
   - **Emoji** are drawn as pictures, because the phone's fonts have none.
   - Live incoming messages with a pop-up banner, read receipts and online status.
   - Search chats and contacts, or open any @username.
+  - **Languages**: Settings > Language offers English, Russian, Ukrainian, German, Spanish, French, Portuguese and Turkish, but only those the phone's font can draw. Translations are machine-made and not yet checked by native speakers.
+  - **Big downloads** have no size limit, and the screen stays on during a download or upload.
   - **Call** a contact's phone number as a normal phone call.
   - **Telegram voice calls** with current official apps (call library 7.0.0, tested with Telegram Desktop 7.2.9) and with older apps (call library 2.7.7): speaker or earpiece (key 2), mic boost, mute.
   - **One app package**: RetroTele.sis bundles Nokia VoIP Audio Services; install Python for S60 1.4.5 first.
