@@ -1,6 +1,6 @@
 {
   "RetroSym/RetroSend": {
-    "fetched": "2026-12-19T23:43:42.874Z",
+    "fetched": "2026-12-23T12:27:57.924Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -12,14 +12,14 @@
           "name": "RetroSend-1.4.2-pys60-2.0.sis",
           "url": "https://github.com/RetroSym/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2-pys60-2.0.sis",
           "size": 57420,
-          "downloads": 7,
+          "downloads": 8,
           "sha256": "41d070469654276ca7c97d6267f6fe4daa00da3231e049803c9b4fdcc4141706"
         },
         {
           "name": "RetroSend-1.4.2.sis",
           "url": "https://github.com/RetroSym/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2.sis",
           "size": 61576,
-          "downloads": 12,
+          "downloads": 14,
           "sha256": "0311b407d3736c9f54f67f80d38533c692526e3deed38fae6175e258f0a45eeb"
         },
         {
@@ -95,7 +95,7 @@
     ]
   },
   "RetroSym/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-19T23:43:43.199Z",
+    "fetched": "2026-12-23T12:28:01.325Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -107,28 +107,28 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 284,
+          "downloads": 406,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 294,
+          "downloads": 419,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
           "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
-          "downloads": 282,
+          "downloads": 398,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
           "name": "SHA256SUMS",
           "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/SHA256SUMS",
           "size": 514,
-          "downloads": 3,
+          "downloads": 4,
           "sha256": "cb69ac02f2e507350c38905d5a5ec73b96eb99c4454a698b2ccd88880f3d2885"
         }
       ]
@@ -143,7 +143,7 @@
     ]
   },
   "RetroSym/RetroTele": {
-    "fetched": "2026-12-19T23:43:42.984Z",
+    "fetched": "2026-12-23T12:27:59.077Z",
     "latest": {
       "tag": "v0.24.1",
       "name": "RetroTele 0.24.1: languages, no 50 MB limit, screen stays on",
@@ -155,14 +155,14 @@
           "name": "RetroTele.sis",
           "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.24.1/RetroTele.sis",
           "size": 1624984,
-          "downloads": 0,
+          "downloads": 7,
           "sha256": "057ef6fb1bc8aa04eada21d9899c48f5c349e3e56ab5c9b6803a5b775cd35eb5"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.24.1/SHA256SUMS.txt",
           "size": 80,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "99a8a8dcffd53ce298fa47375847441324653a4652af9cf43be777f907a9b961"
         }
       ]
@@ -231,7 +231,7 @@
     ]
   },
   "RetroSym/RetroTorch": {
-    "fetched": "2026-12-19T23:43:43.022Z",
+    "fetched": "2026-12-23T12:27:59.448Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -243,7 +243,7 @@
           "name": "RetroTorch.sis",
           "url": "https://github.com/RetroSym/RetroTorch/releases/download/v1.4.1/RetroTorch.sis",
           "size": 40804,
-          "downloads": 14,
+          "downloads": 16,
           "sha256": "1211624fdc4911ade75e4eef16229762abaeadc6555abf59132a6c8c23bee1be"
         },
         {
@@ -283,7 +283,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-18T01:43:07.713Z",
+    "fetched": "2026-12-23T12:27:51.658Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -369,7 +369,7 @@
     ]
   },
   "RetroSym/RetroSync": {
-    "fetched": "2026-12-19T23:43:42.946Z",
+    "fetched": "2026-12-23T12:27:58.692Z",
     "latest": {
       "tag": "v1.2.0",
       "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
@@ -381,7 +381,7 @@
           "name": "RetroSync-1.1.0.sis",
           "url": "https://github.com/RetroSym/RetroSync/releases/download/v1.2.0/RetroSync-1.1.0.sis",
           "size": 134048,
-          "downloads": 6,
+          "downloads": 8,
           "sha256": "2093d5500ec7609d90c4407b70c01e78b90ea10b184a10a7a5b7f2406258a3bb"
         },
         {
@@ -446,7 +446,7 @@
     ]
   },
   "RetroSym/RetroCamKey": {
-    "fetched": "2026-12-19T23:43:42.678Z",
+    "fetched": "2026-12-23T12:27:56.717Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -480,7 +480,7 @@
     ]
   },
   "RetroSym/SymbioLink": {
-    "fetched": "2026-12-19T23:43:43.163Z",
+    "fetched": "2026-12-23T12:28:00.930Z",
     "latest": {
       "tag": "v0.7.7",
       "name": "v0.7.7",
@@ -520,7 +520,7 @@
           "name": "SymbioLink-S60v3.sis",
           "url": "https://github.com/RetroSym/SymbioLink/releases/download/v0.7.7/SymbioLink-S60v3.sis",
           "size": 152204,
-          "downloads": 10,
+          "downloads": 11,
           "sha256": "c4718bf559c09acfd32060da7a82039dbd822b27775263b427ffda3fa98b0053"
         }
       ]
@@ -577,7 +577,7 @@
     ]
   },
   "RetroSym/RetroBuds": {
-    "fetched": "2026-12-19T23:43:42.639Z",
+    "fetched": "2026-12-23T12:27:56.362Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -596,7 +596,7 @@
           "name": "RetroBuds-0.11.1.sis",
           "url": "https://github.com/RetroSym/RetroBuds/releases/download/v0.11.1/RetroBuds-0.11.1.sis",
           "size": 31472,
-          "downloads": 4,
+          "downloads": 5,
           "sha256": "ada2bc1922a84442e1964715c5cdac6668884108635f5c41c28ffa68bfa04250"
         },
         {
@@ -631,31 +631,37 @@
     ]
   },
   "RetroSym/RetroYTM": {
-    "fetched": "2026-12-19T23:43:43.126Z",
+    "fetched": "2026-12-23T12:28:00.509Z",
     "latest": {
-      "tag": "native-v0.2.17",
-      "name": "RetroYTM native 0.2.17: equaliser and smooth look",
-      "published": "2026-12-15T06:01:55Z",
-      "body": "## What's new\n\n- **Equaliser.** The phone's own sound effects: an 8 band equaliser with presets and Custom, bass boost, stereo widening and loudness. Open it with the EQ button on Now Playing or from full screen.\n- **Smooth, polished look.** Rounded cards, pills, sliders, icons and artwork corners now have smooth edges, artists are shown as circles, menu sheets are dark, and there is one amber accent.\n- **Fix:** the app no longer crashes when settings are saved (for example on a volume key press).\n\n## Install\n\nInstall over 0.2.16. Needs S60 3rd Edition (FP1 and FP2), for example Nokia N79, N82 and 808.\n\nNot yet tried on the phone: reports are welcome.\n\nSHA-256 of `RetroYTM-Native-0.2.17.sis` is in `SHA256SUMS.txt`.\n",
-      "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.17",
+      "tag": "native-v0.2.33",
+      "name": "RetroYTM native 0.2.33: hi-res FLAC and headset fix",
+      "published": "2026-12-23T12:27:27Z",
+      "body": "Hi-res listening on the Nokia 808, plus a smoother player.\n\n- FLAC playback through its own player, up to 24-bit 96/192 kHz files (resampled and dithered to what the phone accepts). Seeking uses the FLAC seek table.\n- Hi-res section with spec badges (rate, bit depth) and WebP cover art.\n- Decoding runs ahead in the background, so touch and seek-bar dragging stay smooth with big files; playback keeps going while you touch the screen.\n- Headset fix for CTIA headsets in the 808's OMTP jack: a Settings and player-menu toggle that sums the channels to a fuller mono. Off means a bit-exact bypass.\n- MP3 gets its own decoder while that fix is on (hardware floating point where the phone allows it); otherwise MP3 uses the phone's player.\n\nRequires S60 3rd Edition (works on FP1 and FP2 phones; the hi-res features target the 808). Tested on a Nokia 808 on 2026-12-23.\n",
+      "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.33",
       "assets": [
         {
-          "name": "RetroYTM-Native-0.2.17.sis",
-          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.17/RetroYTM-Native-0.2.17.sis",
-          "size": 406808,
-          "downloads": 37,
-          "sha256": "0d238238476382cab6b2ab4e716dbfa21767219129e088791a9a5ad6088475b0"
+          "name": "RetroYTM-Native-0.2.33.sis",
+          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.33/RetroYTM-Native-0.2.33.sis",
+          "size": 562232,
+          "downloads": 0,
+          "sha256": "1dc588f885083e15a1eb0c88cf9c1826b76fbf502e1502d2b61b37dac080f0d9"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.17/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.33/SHA256SUMS.txt",
           "size": 93,
-          "downloads": 7,
-          "sha256": "167156c0aaa079150eef7e133ea8609a575100dee8041c2a77ee4cc1ed14044e"
+          "downloads": 0,
+          "sha256": "15046f7280dd7441547aff567f470b30cbf9e951fd875862d7ab0cca78fa037a"
         }
       ]
     },
     "history": [
+      {
+        "tag": "native-v0.2.33",
+        "published": "2026-12-23T12:27:27Z",
+        "body": "Hi-res listening on the Nokia 808, plus a smoother player.\n\n- FLAC playback through its own player, up to 24-bit 96/192 kHz files (resampled and dithered to what the phone accepts). Seeking uses the FLAC seek table.\n- Hi-res section with spec badges (rate, bit depth) and WebP cover art.\n- Decoding runs ahead in the background, so touch and seek-bar dragging stay smooth with big files; playback keeps going while you touch the screen.\n- Headset fix for CTIA headsets in the 808's OMTP jack: a Settings and player-menu toggle that sums the channels to a fuller mono. Off means a bit-exact bypass.\n- MP3 gets its own decoder while that fix is on (hardware floating point where the phone allows it); otherwise MP3 uses the phone's player.\n\nRequires S60 3rd Edition (works on FP1 and FP2 phones; the hi-res features target the 808). Tested on a Nokia 808 on 2026-12-23.\n",
+        "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.33"
+      },
       {
         "tag": "native-v0.2.17",
         "published": "2026-12-15T06:01:55Z",
@@ -695,7 +701,7 @@
     ]
   },
   "RetroSym/RetroClock": {
-    "fetched": "2026-12-19T23:43:42.715Z",
+    "fetched": "2026-12-23T12:27:57.058Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroClock 0.2.6: alarms ring with sound, also when locked",
@@ -707,7 +713,7 @@
           "name": "RetroClock-0.2.6.sis",
           "url": "https://github.com/RetroSym/RetroClock/releases/download/v0.2.6/RetroClock-0.2.6.sis",
           "size": 308940,
-          "downloads": 7,
+          "downloads": 9,
           "sha256": "74056c10aa75c9d09d916f2971ea291a92682fed5598707e56ada59490c41fb5"
         },
         {
@@ -735,7 +741,7 @@
     ]
   },
   "manojanasuri16/RetroGallery": {
-    "fetched": "2026-12-18T01:43:06.587Z",
+    "fetched": "2026-12-23T12:27:50.647Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroGallery 0.2.6: new photos fast, Recently Deleted grid",
@@ -769,7 +775,7 @@
     ]
   },
   "RetroSym/RetroTube": {
-    "fetched": "2026-12-19T23:43:43.059Z",
+    "fetched": "2026-12-23T12:27:59.807Z",
     "latest": {
       "tag": "v0.4.7",
       "name": "RetroTube 0.4.7: first public release",
@@ -781,7 +787,7 @@
           "name": "RetroTube-Native-0.4.7.sis",
           "url": "https://github.com/RetroSym/RetroTube/releases/download/v0.4.7/RetroTube-Native-0.4.7.sis",
           "size": 491832,
-          "downloads": 9,
+          "downloads": 16,
           "sha256": "1a18ad39a3243b14bc50285d54d0994ddbc5a9f367dae18d8074144660a19a46"
         },
         {
