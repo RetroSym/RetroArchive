@@ -295,7 +295,7 @@
       "RetroArchive:src/content/apps/retrosend.yaml",
       "RetroArchive:src/content/apps/retrotele.yaml",
       "RetroArchive:src/content/apps/retrotorch.yaml",
-      "RetroArchive:src/content/apps/retroytm.yaml",
+      "RetroArchive:src/content/apps/retroytm-native.yaml",
       "RetroArchive:src/data/opensource.json",
       "RetroSend:README.md",
       "RetroTele:README.md",
@@ -445,7 +445,7 @@
       "manojanasuri16/RetroStore README.md",
       "RetroSym/RetroYTM README.md",
       "src/content/apps/retrostore.yaml",
-      "src/content/apps/retroytm.yaml",
+      "src/content/apps/retroytm-native.yaml",
       "src/data/opensource.json"
     ]
   },
@@ -490,7 +490,6 @@
       "ytm-core-cpp"
     ],
     "linkedFrom": [
-      "RetroArchive:src/content/apps/retroytm.yaml",
       "RetroArchive:src/content/apps/retroytm-native.yaml",
       "RetroArchive:src/content/devices/808.yaml",
       "retrotls-s60:README.md",

@@ -273,7 +273,7 @@
         "retrotele",
         "retrosend",
         "retrotorch",
-        "retroytm"
+        "retroytm-native"
       ],
       "status": [
         {
@@ -363,7 +363,7 @@
       "language": "C, C++ (Symbian), Python 2.2 / 2.5",
       "license": "MIT (BearSSL: MIT)",
       "usedBy": [
-        "retroytm"
+        "retroytm-native"
       ],
       "status": [
         {

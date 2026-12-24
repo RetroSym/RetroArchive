@@ -1,4 +1,4 @@
-name: RetroYTM (native)
+name: RetroYTM
 tagline: 'Fast native music client for the Nokia 808: your phone music plus streaming'
 summary: 'Fully native, smooth music player for the Nokia 808: plays music from the phone offline and streams songs over HTTPS with no relay. Nokia 808 only. No Python needed. Unofficial.'
 kind: app
@@ -25,7 +25,6 @@ tested:
     notes: 'Plays local and streamed songs on a real Nokia 808 (owner''s phone, tested 2026-12-13 to 2026-12-14): next track, seek, pause, playback while backgrounded, hardware volume keys, Bluetooth earbud taps, downloads to a chosen folder, On this phone sections, local covers, sort chips and multi-select download (0.2.15, tested 2026-12-14) and landscape rotation (0.2.16, tested on the 808 on 2026-12-14). Version 0.2.33 (hi-res FLAC, OMTP headset fix) was tested on the 808 by the owner on 2026-12-23 and works.'
 installNotes:
   - 'Install **RetroYTM-Native-0.2.36.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
-  - 'It is a separate app from the Python RetroYTM; both can be installed.'
   - 'Open C (pips.sis) is built into the 808. On another phone, if the install complains about a missing component, install [pips.sis](https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/pips.sis) first (see the [Python for S60 2.0.0 page](/sdks/pys60-2-runtime/)).'
 knownIssues:
   - 'Unofficial hobby client for personal use, not made or endorsed by the music service. It can stop working when the service changes.'
@@ -33,7 +32,7 @@ knownIssues:
   - 'Google sign-in by cookie is not working right now; browse and stream without an account.'
   - 'With Wi-Fi on, Bluetooth earbuds can have short audio gaps (a phone radio issue, not the app). Turn Wi-Fi off while listening to music on the phone.'
 description: |
-  **RetroYTM Native** is the fully native rewrite of [RetroYTM](/apps/retroytm/) for the **Nokia 808 PureView**: C++, no Python, no relay. It is built for speed: kinetic scrolling, cached artwork and an instant-feeling UI.
+  **RetroYTM Native** is a fully native music client for the **Nokia 808 PureView**: C++, no Python, no relay. It is built for speed: kinetic scrolling, cached artwork and an instant-feeling UI.
 
   ### Features
 
