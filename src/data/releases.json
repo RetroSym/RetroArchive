@@ -1,6 +1,6 @@
 {
   "RetroSym/RetroSend": {
-    "fetched": "2026-12-24T15:04:42.786Z",
+    "fetched": "2026-12-24T18:29:23.726Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "RetroSym/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-24T15:04:47.425Z",
+    "fetched": "2026-12-24T18:29:26.997Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -107,21 +107,21 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 436,
+          "downloads": 450,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 445,
+          "downloads": 459,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
           "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
-          "downloads": 422,
+          "downloads": 435,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
@@ -143,7 +143,7 @@
     ]
   },
   "RetroSym/RetroTele": {
-    "fetched": "2026-12-24T15:04:44.282Z",
+    "fetched": "2026-12-24T18:29:24.816Z",
     "latest": {
       "tag": "v0.24.1",
       "name": "RetroTele 0.24.1: languages, no 50 MB limit, screen stays on",
@@ -231,7 +231,7 @@
     ]
   },
   "RetroSym/RetroTorch": {
-    "fetched": "2026-12-24T15:04:44.786Z",
+    "fetched": "2026-12-24T18:29:25.184Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -283,7 +283,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-24T15:04:43.214Z",
+    "fetched": "2026-12-24T18:29:17.679Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -369,7 +369,7 @@
     ]
   },
   "RetroSym/RetroSync": {
-    "fetched": "2026-12-24T15:04:43.704Z",
+    "fetched": "2026-12-24T18:29:24.457Z",
     "latest": {
       "tag": "v1.2.0",
       "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
@@ -446,7 +446,7 @@
     ]
   },
   "RetroSym/RetroCamKey": {
-    "fetched": "2026-12-24T15:04:41.432Z",
+    "fetched": "2026-12-24T18:29:22.555Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -480,7 +480,7 @@
     ]
   },
   "RetroSym/SymbioLink": {
-    "fetched": "2026-12-24T15:04:46.909Z",
+    "fetched": "2026-12-24T18:29:26.645Z",
     "latest": {
       "tag": "v0.7.7",
       "name": "v0.7.7",
@@ -577,7 +577,7 @@
     ]
   },
   "RetroSym/RetroBuds": {
-    "fetched": "2026-12-24T15:04:40.933Z",
+    "fetched": "2026-12-24T18:29:22.207Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -631,35 +631,41 @@
     ]
   },
   "RetroSym/RetroYTM": {
-    "fetched": "2026-12-24T15:04:46.393Z",
+    "fetched": "2026-12-24T18:29:26.244Z",
     "latest": {
-      "tag": "native-v0.2.36",
-      "name": "RetroYTM native 0.2.36: status bar and FLAC seek fix",
-      "published": "2026-12-24T15:04:02Z",
-      "body": "- Status bar stays visible; drag down from the top opens the Belle panel on the 808.\n- FLAC files without a seek table: seek, pause and resume no longer stall (the decoder finds the frame by its header instead of decoding from the start).",
-      "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.36",
+      "tag": "native-v0.2.37",
+      "name": "RetroYTM native 0.2.37: Ogg and Opus, format pill, volume slider",
+      "published": "2026-12-24T18:28:59Z",
+      "body": "## 0.2.37\n**New**\n- Ogg Vorbis (.ogg, .oga) and Opus (.opus) files on the memory card now play, with tags.\n- Now Playing shows a small format pill: file type and quality (for example FLAC 24-bit / 48 kHz) and the source: Streaming, Cached (streamed and kept in the song cache) or Offline (download or file on the phone).\n- Volume slider always on Now Playing, with - and + buttons.\n- Settings: text size (Normal, Large, Larger), Region for Home, status bar shown or hidden, and a Minimize button (also in the app menu).\n- Menus open over the current screen with a blurred backdrop.\n\n**Fixes**\n- Online start is more robust when the phone's network service is busy: it retries, then says so instead of failing silently.\n- Faster start of streamed songs (playback begins after 12 s buffered, the connection is kept between segments) and one automatic retry before \"Cannot play\".\n- Local music lists scroll smoothly: covers are cached and extracted one at a time.\n\nKnown: when YouTube answers \"Sign in to confirm you're not a bot\" for every request, online songs show \"Cannot play\" until it passes; signing in with a cookie helps.\n",
+      "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.37",
       "assets": [
         {
-          "name": "RetroYTM-Native-0.2.36.sis",
-          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.36/RetroYTM-Native-0.2.36.sis",
-          "size": 577192,
+          "name": "RetroYTM-Native-0.2.37.sis",
+          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.37/RetroYTM-Native-0.2.37.sis",
+          "size": 705820,
           "downloads": 0,
-          "sha256": "7f05250852152a4c8b182ac3574148e64bada1756eabda2b96611b59993d596e"
+          "sha256": "95e0e2abbcf16ce300d97be8e3a27900a1a5ab27067d3a7d7360c874b79f3957"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.36/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.37/SHA256SUMS.txt",
           "size": 93,
           "downloads": 0,
-          "sha256": "0544814e01aaf8c117a99876c11ec536595bc579067b8e941506b82344f359da"
+          "sha256": "1695425623eba92b425f9e2cc7834a2e5cb83149553ab306710f588378f769f9"
         }
       ]
     },
     "history": [
       {
+        "tag": "native-v0.2.37",
+        "published": "2026-12-24T18:28:59Z",
+        "body": "## 0.2.37\n**New**\n- Ogg Vorbis (.ogg, .oga) and Opus (.opus) files on the memory card now play, with tags.\n- Now Playing shows a small format pill: file type and quality (for example FLAC 24-bit / 48 kHz) and the source: Streaming, Cached (streamed and kept in the song cache) or Offline (download or file on the phone).\n- Volume slider always on Now Playing, with - and + buttons.\n- Settings: text size (Normal, Large, Larger), Region for Home, status bar shown or hidden, and a Minimize button (also in the app menu).\n- Menus open over the current screen with a blurred backdrop.\n\n**Fixes**\n- Online start is more robust when the phone's network service is busy: it retries, then says so instead of failing silently.\n- Faster start of streamed songs (playback begins after 12 s buffered, the connection is kept between segments) and one automatic retry before \"Cannot play\".\n- Local music lists scroll smoothly: covers are cached and extracted one at a time.\n\nKnown: when YouTube answers \"Sign in to confirm you're not a bot\" for every request, online songs show \"Cannot play\" until it passes; signing in with a cookie helps.\n",
+        "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.37"
+      },
+      {
         "tag": "native-v0.2.36",
         "published": "2026-12-24T15:04:02Z",
-        "body": "- Status bar stays visible; drag down from the top opens the Belle panel on the 808.\n- FLAC files without a seek table: seek, pause and resume no longer stall (the decoder finds the frame by its header instead of decoding from the start).",
+        "body": "## 0.2.36\n- The status bar stays visible. Drag down from the top for Wi-Fi, Bluetooth and USB, as in the phone's own apps.\n- Hi-res FLAC files without a seek table: seeking, pausing and resuming no longer stall. Audio comes back in about a second.\n\n## Also new since 0.2.33 (0.2.35, from tester feedback)\n**Nokia 603 and other phones without an E: drive**\n- Data goes to F:, or to C:\\Data\\RetroYTMN\\ as a last resort. On C: the song cache keeps 3 songs and the cover cache about 60 files.\n\n**Fixes**\n- New Offline mode (Settings > Network): no connection is ever started, no \"no network\" messages, and it starts on \"On this phone\".\n- Search button on \"On this phone\" and Hi-Res pages searches the files on the phone.\n- Exit (Settings > Exit or the player menu) now closes the app fully; it no longer stays in the task list.\n- The phone Gallery no longer shows song covers.\n- Hi-Res artist and album rows now open their songs.\n\n**New**\n- Now Playing: swipe the cover left for the next song, right for the previous one.\n- Library > On this phone > Languages (also under Hi-Res Audio): songs grouped by language (Telugu, Hindi, Tamil and more).\n\n**Speed**\n- Pages like All songs, Artists, Albums and Hi-Res open at once with \"Loading...\" and fill in right after. Groups and counts are built once per scan instead of on every open.\n",
         "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.36"
       },
       {
@@ -707,7 +713,7 @@
     ]
   },
   "RetroSym/RetroClock": {
-    "fetched": "2026-12-24T15:04:41.853Z",
+    "fetched": "2026-12-24T18:29:22.934Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroClock 0.2.6: alarms ring with sound, also when locked",
@@ -747,7 +753,7 @@
     ]
   },
   "manojanasuri16/RetroGallery": {
-    "fetched": "2026-12-24T15:04:42.266Z",
+    "fetched": "2026-12-24T18:29:16.753Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroGallery 0.2.6: new photos fast, Recently Deleted grid",
@@ -781,7 +787,7 @@
     ]
   },
   "RetroSym/RetroTube": {
-    "fetched": "2026-12-24T15:04:45.245Z",
+    "fetched": "2026-12-24T18:29:25.531Z",
     "latest": {
       "tag": "v0.4.7",
       "name": "RetroTube 0.4.7: first public release",

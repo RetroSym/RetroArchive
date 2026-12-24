@@ -10,8 +10,8 @@ author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: RetroSym/RetroYTM
-version: 0.2.36
-catalogVersion: 0.2.36
+version: 0.2.37
+catalogVersion: 0.2.37
 released: 2026-12-24
 added: 2026-12-13
 featured: true
@@ -24,12 +24,13 @@ tested:
     status: works
     notes: 'Plays local and streamed songs on a real Nokia 808 (owner''s phone, tested 2026-12-13 to 2026-12-14): next track, seek, pause, playback while backgrounded, hardware volume keys, Bluetooth earbud taps, downloads to a chosen folder, On this phone sections, local covers, sort chips and multi-select download (0.2.15, tested 2026-12-14) and landscape rotation (0.2.16, tested on the 808 on 2026-12-14). Version 0.2.33 (hi-res FLAC, OMTP headset fix) was tested on the 808 by the owner on 2026-12-23 and works.'
 installNotes:
-  - 'Install **RetroYTM-Native-0.2.36.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
+  - 'Install **RetroYTM-Native-0.2.37.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
   - 'Open C (pips.sis) is built into the 808. On another phone, if the install complains about a missing component, install [pips.sis](https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/pips.sis) first (see the [Python for S60 2.0.0 page](/sdks/pys60-2-runtime/)).'
 knownIssues:
   - 'Unofficial hobby client for personal use, not made or endorsed by the music service. It can stop working when the service changes.'
   - 'Tested on the Nokia 808. A tester reports it works on the Nokia E6 (640x480 landscape; 0.2.16 adds its landscape layout). Other Belle/Anna 360x640 touch phones (700, 701, X7, C7, C6-01, N8) may work but are untested; non-touch phones such as the N79 and N82 cannot use it (the interface needs a touch screen).'
   - 'Google sign-in by cookie is not working right now; browse and stream without an account.'
+  - 'Sometimes the music service answers "Sign in to confirm you''re not a bot" and online songs show Cannot play for a while. Songs already cached or on the phone still play.'
   - 'With Wi-Fi on, Bluetooth earbuds can have short audio gaps (a phone radio issue, not the app). Turn Wi-Fi off while listening to music on the phone.'
 description: |
   **RetroYTM Native** is a fully native music client for the **Nokia 808 PureView**: C++, no Python, no relay. It is built for speed: kinetic scrolling, cached artwork and an instant-feeling UI.
@@ -43,6 +44,8 @@ description: |
   - Swipe the Now Playing cover left for the next song and right for the previous one (0.2.35).
   - Songs by language (0.2.35): Library > On this phone > Languages, also under Hi-Res Audio.
   - Faster lists (0.2.35): All songs, Artists, Albums and Hi-Res open at once with Loading... and fill in right after.
+  - Ogg Vorbis and Opus (0.2.37): .ogg, .oga and .opus files on the memory card play with tags. Now Playing has a format pill (file type, bit depth and sample rate, and Streaming, Cached or Offline), an always-visible volume slider with - and + buttons, and menus open over the current screen with a blurred backdrop. New settings: text size, Region, status bar shown or hidden, Minimize.
+  - Streaming (0.2.37): faster start of streamed songs, a retry before "Cannot play", and a clearer message when the phone's network service is busy.
   - Status bar and seek fix (0.2.36): the status bar stays visible, and you can drag it down from the top for Wi-Fi, Bluetooth and USB. Seeking, pausing and resuming hi-res FLAC files that have no seek table no longer stalls.
   - Headset fix (0.2.33): a Settings and player-menu toggle for CTIA headsets in the 808's OMTP jack that sums the channels to a fuller mono. MP3 uses its own decoder while the fix is on.
   - Equaliser (new in 0.2.17): the phone's own sound effects, with an 8 band equaliser, presets and a Custom preset, bass boost, stereo widening and loudness. Open it from the EQ button on Now Playing as a quick sheet, or full screen.
