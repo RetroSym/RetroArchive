@@ -60,6 +60,7 @@ description: |
   ### Reusable parts of this app
 
   - [ytm-core-cpp](https://github.com/RetroSym/ytm-core-cpp) 0.1.0: the portable C++98 core (API parsers, JSON, HLS, ID3, romanisation).
+  - [audio-decoders-cpp](https://github.com/RetroSym/audio-decoders-cpp) 0.1.0: the FLAC, MP3, Ogg Vorbis and Opus decoders, resampler and tag readers.
   - [retrotls-s60](https://github.com/RetroSym/retrotls-s60): HTTPS/TLS.
 
   Source and build notes are in the [GitHub repository](https://github.com/RetroSym/RetroYTM) (`native-app/`). The screenshots are real captures from the phone, taken on 0.2.16 before the 0.2.17 look. WebP album covers are now supported.

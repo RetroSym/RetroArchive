@@ -487,7 +487,8 @@
       "pys60-toolbox",
       "symbian-s60v3-toolchain",
       "SymbioLink",
-      "ytm-core-cpp"
+      "ytm-core-cpp",
+      "audio-decoders-cpp"
     ],
     "linkedFrom": [
       "RetroArchive:src/content/apps/retroytm-native.yaml",
@@ -539,6 +540,17 @@
       "RetroArchive:src/content/apps/retrogallery.yaml",
       "RetroArchive:src/data/opensource.json",
       "RetroGallery:README.md"
+    ]
+  },
+  {
+    "repo": "RetroSym/audio-decoders-cpp",
+    "kind": "library",
+    "linksTo": [
+      "RetroSym/RetroYTM"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/data/opensource.json",
+      "RetroYTM:README.md"
     ]
   }
 ]

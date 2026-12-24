@@ -448,6 +448,27 @@
           "text": "11 host test suites pass (AddressSanitizer and UBSan)"
         }
       ]
+    },
+    {
+      "name": "audio-decoders-cpp",
+      "repo": "RetroSym/audio-decoders-cpp",
+      "tagline": "Portable C++98 audio decoders: FLAC, MP3, Ogg Vorbis, Opus, resampler",
+      "purpose": "The audio decoders of RetroYTM Native in one repo: FLAC, MP3 (minimp3), Ogg Vorbis (stb_vorbis) and Opus (fixed-point libopus) decoders with tag readers, a resampler with dither and an OMTP mono mix. Plain C++98 that builds on the old Symbian GCC and on a PC.",
+      "language": "C++98",
+      "license": "MIT",
+      "usedBy": [
+        "retroytm-native"
+      ],
+      "status": [
+        {
+          "level": "n79",
+          "text": "FLAC, MP3, Vorbis and Opus playback verified on a real Nokia 808 inside RetroYTM Native 0.2.37"
+        },
+        {
+          "level": "pc",
+          "text": "flac 24, mp3 60, vorbis 23, opus 52 and resampler 20055 host checks pass"
+        }
+      ]
     }
   ]
 }
