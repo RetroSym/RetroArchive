@@ -8,6 +8,7 @@ export default defineConfig({
   output: 'static',
   image: { service: { entrypoint: 'astro/assets/services/noop' } },
   trailingSlash: 'always',
+  redirects: { '/apps/retroytm/': base + 'apps/retroytm-native/' },
   integrations: [sitemap()],
   build: { format: 'directory' },
 });
