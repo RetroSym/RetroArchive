@@ -40,6 +40,10 @@ description: |
   - Plays all music on the phone (memory card folders) offline, with an A-Z scroll bubble on long lists. The On this phone page has sections: Shuffle all, All songs, Artists, Albums, Folders and Recently added, with album covers read from the mp3 tags.
   - Sort song lists (Recently liked, Oldest, Title, Artist, Album, Time) and select several songs to download, queue or add to a playlist at once. Liked music opens newest-liked first.
   - Hi-res FLAC (0.2.33): plays FLAC through its own player, up to 24-bit 96/192 kHz files (resampled and dithered to what the phone accepts), with a Hi-res section and spec badges. Decoding runs ahead in the background so touch and seeking stay smooth.
+  - Fixes from testers (0.2.35): works on phones without an E: drive such as the Nokia 603 (data goes to F:, or to C: as a last resort); Offline mode in Settings > Network (no connection is ever started); search the files on the phone from the On this phone and Hi-Res pages; Exit closes the app fully; no song covers in the phone Gallery; Hi-Res artist and album rows open their songs.
+  - Swipe the Now Playing cover left for the next song and right for the previous one (0.2.35).
+  - Songs by language (0.2.35): Library > On this phone > Languages, also under Hi-Res Audio.
+  - Faster lists (0.2.35): All songs, Artists, Albums and Hi-Res open at once with Loading... and fill in right after.
   - Status bar and seek fix (0.2.36): the status bar stays visible, and you can drag it down from the top for Wi-Fi, Bluetooth and USB. Seeking, pausing and resuming hi-res FLAC files that have no seek table no longer stalls.
   - Headset fix (0.2.33): a Settings and player-menu toggle for CTIA headsets in the 808's OMTP jack that sums the channels to a fuller mono. MP3 uses its own decoder while the fix is on.
   - Equaliser (new in 0.2.17): the phone's own sound effects, with an 8 band equaliser, presets and a Custom preset, bass boost, stereo widening and loudness. Open it from the EQ button on Now Playing as a quick sheet, or full screen.
