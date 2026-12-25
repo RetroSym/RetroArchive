@@ -1,6 +1,6 @@
 name: RetroYTM
-tagline: 'Fast native music client for the Nokia 808: your phone music plus streaming'
-summary: 'Fully native, smooth music player for the Nokia 808: plays music from the phone offline and streams songs over HTTPS with no relay. Nokia 808 only. No Python needed. Unofficial.'
+tagline: 'Fast native music client for the Nokia 808: your phone music, streaming and music videos'
+summary: 'Fully native, smooth music player for the Nokia 808: plays music from the phone offline, streams songs and music videos over HTTPS with no relay. Nokia 808 only. No Python needed. Unofficial.'
 kind: app
 source: mine
 platform: symbian
@@ -10,33 +10,39 @@ author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: RetroSym/RetroYTM
-version: 0.2.38
-catalogVersion: 0.2.38
-released: 2026-12-24
+version: 0.2.45
+catalogVersion: 0.2.45
+released: 2026-12-25
 added: 2026-12-13
 featured: true
 icon: retroytm-native/icon.png
 screenshots: [retroytm-native/1.jpg, retroytm-native/2.jpg, retroytm-native/3.jpg, retroytm-native/4.jpg]
+devices: ['808']
 signing: self-signed
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment, ReadDeviceData, SwEvent]
 tested:
   - device: '808'
     status: works
-    notes: 'Plays local and streamed songs on a real Nokia 808 (owner''s phone, tested 2026-12-13 to 2026-12-14): next track, seek, pause, playback while backgrounded, hardware volume keys, Bluetooth earbud taps, downloads to a chosen folder, On this phone sections, local covers, sort chips and multi-select download (0.2.15, tested 2026-12-14) and landscape rotation (0.2.16, tested on the 808 on 2026-12-14). Version 0.2.33 (hi-res FLAC, OMTP headset fix) was tested on the 808 by the owner on 2026-12-23 and works.'
+    notes: 'Plays local and streamed songs on a real Nokia 808 (owner''s phone, tested 2026-12-13 to 2026-12-14): next track, seek, pause, playback while backgrounded, hardware volume keys, Bluetooth earbud taps, downloads to a chosen folder, On this phone sections, local covers, sort chips and multi-select download (0.2.15, tested 2026-12-14) and landscape rotation (0.2.16, tested on the 808 on 2026-12-14). Version 0.2.33 (hi-res FLAC, OMTP headset fix) was tested on the 808 by the owner on 2026-12-23 and works. Versions 0.2.41 to 0.2.45 on 2026-12-25: the Song / Video switch, videos starting from the beginning, and the video bar that keeps playing and opens again. Not confirmed yet in 0.2.45: dragging the volume slider on the video screen, and the fixes for low volume on video start and blinking covers.'
 installNotes:
-  - 'Install **RetroYTM-Native-0.2.38.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
+  - 'Install **RetroYTM-Native-0.2.45.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
   - 'Open C (pips.sis) is built into the 808. On another phone, if the install complains about a missing component, install [pips.sis](https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/pips.sis) first (see the [Python for S60 2.0.0 page](/sdks/pys60-2-runtime/)).'
 knownIssues:
   - 'Unofficial hobby client for personal use, not made or endorsed by the music service. It can stop working when the service changes.'
   - 'Tested on the Nokia 808. A tester reports it works on the Nokia E6 (640x480 landscape; 0.2.16 adds its landscape layout). Other Belle/Anna 360x640 touch phones (700, 701, X7, C7, C6-01, N8) may work but are untested; non-touch phones such as the N79 and N82 cannot use it (the interface needs a touch screen).'
   - 'Google sign-in by cookie is not working right now; browse and stream without an account.'
-  - 'Sometimes the music service answers "Sign in to confirm you''re not a bot" and online songs show Cannot play for a while. It happens less in 0.2.38 but is not gone: tap the song again. Songs already cached or on the phone still play.'
+  - 'Sometimes the music service answers "Sign in to confirm you''re not a bot" and online songs show Cannot play for a while. It happens less since 0.2.38 but is not gone: tap the song again. Songs already cached or on the phone still play.'
+  - 'Music videos need a connection and work for online songs only, not for music files on the phone. Some songs have no video.'
   - 'With Wi-Fi on, Bluetooth earbuds can have short audio gaps (a phone radio issue, not the app). Turn Wi-Fi off while listening to music on the phone.'
 description: |
   **RetroYTM Native** is a fully native music client for the **Nokia 808 PureView**: C++, no Python, no relay. It is built for speed: kinetic scrolling, cached artwork and an instant-feeling UI.
 
   ### Features
 
+  - Music videos (new since 0.2.40): a Song / Video switch on Now Playing plays the song's music video, 360p by default. It starts from the beginning, or at the song's moment if you choose that in Settings > Playback > Video starts.
+  - Keep watching while you browse (0.2.45): swipe the video down and it keeps playing in a bar above the tabs. Tap the bar to open it again. The video screen has a volume slider too.
+  - Tap a line of synced lyrics to jump to that part of the song (0.2.40).
+  - Quality labels on the songs on your phone, such as FLAC 24-bit / 96 kHz or MP3 320 kbps, and an Online / Offline switch in the top bar (0.2.40).
   - Plays all music on the phone (memory card folders) offline, with an A-Z scroll bubble on long lists. The On this phone page has sections: Shuffle all, All songs, Artists, Albums, Folders and Recently added, with album covers read from the mp3 tags.
   - Sort song lists (Recently liked, Oldest, Title, Artist, Album, Time) and select several songs to download, queue or add to a playlist at once. Liked music opens newest-liked first.
   - Hi-res FLAC (0.2.33): plays FLAC through its own player, up to 24-bit 96/192 kHz files (resampled and dithered to what the phone accepts), with a Hi-res section and spec badges. Decoding runs ahead in the background so touch and seeking stay smooth.
@@ -60,8 +66,8 @@ description: |
 
   ### Reusable parts of this app
 
-  - [ytm-core-cpp](https://github.com/RetroSym/ytm-core-cpp) 0.1.0: the portable C++98 core (API parsers, JSON, HLS, ID3, romanisation).
-  - [audio-decoders-cpp](https://github.com/RetroSym/audio-decoders-cpp) 0.1.0: the FLAC, MP3, Ogg Vorbis and Opus decoders, resampler and tag readers.
+  - [ytm-core-cpp](https://github.com/RetroSym/ytm-core-cpp) 0.3.0: the portable C++98 core (API parsers, song to video matching, MP4 joining, JSON, HLS, ID3, romanisation).
+  - [audio-decoders-cpp](https://github.com/RetroSym/audio-decoders-cpp) 0.2.0: the FLAC, MP3, Ogg Vorbis and Opus decoders, resampler, tag readers and the file quality probe.
   - [retrotls-s60](https://github.com/RetroSym/retrotls-s60): HTTPS/TLS.
 
-  Source and build notes are in the [GitHub repository](https://github.com/RetroSym/RetroYTM) (`native-app/`). The screenshots are real captures from the phone, taken on 0.2.16 before the 0.2.17 look. WebP album covers are now supported.
+  Source and build notes are in the [GitHub repository](https://github.com/RetroSym/RetroYTM) (`native-app/`). The screenshots are real captures from the phone, taken on 0.2.16, before the 0.2.17 look and the video screen. WebP album covers are now supported.

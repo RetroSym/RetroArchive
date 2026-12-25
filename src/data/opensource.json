@@ -6,7 +6,7 @@
       "name": "ytm-core-cpp",
       "repo": "RetroSym/ytm-core-cpp",
       "tagline": "Portable C++98 core for a music client: API parsers, JSON, HLS, ID3, romanisation",
-      "purpose": "The platform-free core of RetroYTM Native: YouTube Music request builders and response parsers, a small JSON library, HLS playlist and ID3 handling, Indic romanisation, and own containers for the old Symbian GCC where the STL does not compile.",
+      "purpose": "The platform-free core of RetroYTM Native: YouTube Music and YouTube request builders and response parsers, matching a song to its music video, joining fragmented MP4, a small JSON library, HLS playlist and ID3 handling, Indic romanisation, and own containers for the old Symbian GCC where the STL does not compile.",
       "language": "C++98",
       "license": "MIT",
       "usedBy": [
@@ -15,11 +15,11 @@
       "status": [
         {
           "level": "n79",
-          "text": "Verified on a real Nokia 808 inside RetroYTM Native 0.2.3"
+          "text": "Verified on a real Nokia 808 inside RetroYTM Native 0.2.45 and RetroTube 0.4.x"
         },
         {
           "level": "pc",
-          "text": "373 host checks pass in both container modes"
+          "text": "630 host checks pass in both container modes; the separate ffmpeg check of joined MP4 files differs in the last audio frame with ffmpeg 9.0.2"
         }
       ]
     },
@@ -453,7 +453,7 @@
       "name": "audio-decoders-cpp",
       "repo": "RetroSym/audio-decoders-cpp",
       "tagline": "Portable C++98 audio decoders: FLAC, MP3, Ogg Vorbis, Opus, resampler",
-      "purpose": "The audio decoders of RetroYTM Native in one repo: FLAC, MP3 (minimp3), Ogg Vorbis (stb_vorbis) and Opus (fixed-point libopus) decoders with tag readers, a resampler with dither and an OMTP mono mix. Plain C++98 that builds on the old Symbian GCC and on a PC.",
+      "purpose": "The audio decoders of RetroYTM Native in one repo: FLAC, MP3 (minimp3), Ogg Vorbis (stb_vorbis) and Opus (fixed-point libopus) decoders with tag readers, a probe that reads codec, sample rate, bit depth and bitrate without decoding, a resampler with dither and an OMTP mono mix. Plain C++98 that builds on the old Symbian GCC and on a PC.",
       "language": "C++98",
       "license": "MIT",
       "usedBy": [
@@ -466,7 +466,7 @@
         },
         {
           "level": "pc",
-          "text": "flac 24, mp3 60, vorbis 23, opus 52 and resampler 20055 host checks pass"
+          "text": "aprobe 23, flac 24, mp3 60, vorbis 23, opus 52 and resampler 20055 host checks pass"
         }
       ]
     }

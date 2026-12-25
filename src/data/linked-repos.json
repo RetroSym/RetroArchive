@@ -549,6 +549,7 @@
       "RetroSym/RetroYTM"
     ],
     "linkedFrom": [
+      "RetroArchive:src/content/apps/retroytm-native.yaml",
       "RetroArchive:src/data/opensource.json",
       "RetroYTM:README.md"
     ]
