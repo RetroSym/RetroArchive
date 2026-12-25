@@ -1,6 +1,6 @@
 name: RetroTele
-tagline: Telegram client for S60v3 phones with voice calls
-summary: 'A Telegram client with chats, media and voice calls, speaking Telegram''s own protocol directly. Needs an unlocked phone (Open4All) for the call helpers, and Python for S60 1.4.5 installed first.'
+tagline: Telegram client for S60v3 phones with voice calls and voice messages
+summary: 'A Telegram client with chats, media, voice messages and voice calls, speaking Telegram''s own protocol directly. Needs an unlocked phone (Open4All) for the call helpers, and Python for S60 1.4.5 installed first.'
 kind: app
 source: mine
 platform: symbian
@@ -9,8 +9,8 @@ category: messaging
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: RetroSym/RetroTele
-version: 0.24.1
-released: 2026-12-20
+version: 0.29.0
+released: 2026-12-25
 added: 2026-11-22
 featured: true
 icon: retrotele/icon.png
@@ -20,6 +20,10 @@ signing: needs-hack
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment]
 devices: [n79, n82]
 tested:
+  - device: n79
+    status: works
+    date: 2026-12-25
+    notes: 'Tested on a real Nokia N79 (0.29.0): recording, listening and sending voice messages, and playing them inside the chat.'
   - device: n79
     status: works
     date: 2026-12-10
@@ -44,8 +48,8 @@ knownIssues:
   - 'If call audio ever stays silent, restart the phone (the Nokia VoIP audio service can get stuck).'
   - 'No secret chats.'
   - 'No playback of GIFs or animated stickers in the app. Stickers show as their emoji; a GIF or movie can be saved and opened with the phone''s own player.'
-  - 'Voice messages use Opus/OGG, which the N79 cannot decode yet; they can be saved, and Play hands the file to the phone''s player.'
-  - 'Voice notes and round video notes are sent from a recording that is already on the phone: Python for S60 1.4.5 has no microphone recording API, so record with the phone''s Recorder first.'
+  - 'Recording and playing voice messages (0.29.0) is not tested on S60 3rd Edition FP1 phones (N95, N82) yet.'
+  - 'Round video notes are sent from a clip that is already on the phone; they are not recorded in the app.'
   - 'Reactions, typing, presence and the new saving layout in 0.19.3 still need a run on the phone; the app logs every reaction, typing and focus event to `E:\retrotele_log.txt`.'
   - 'Needs a hacked phone: the call helpers use MultimediaDD, ReadDeviceData and WriteDeviceData, which a self-signed package cannot get on a stock phone.'
   - 'Two-step verification takes about an hour on the phone unless the PC helper is used.'
@@ -69,8 +73,9 @@ description: |
   - Write messages, reply to a message, **edit**, **delete** (for you or for everyone) and **forward**.
   - **Pictures** show a preview in the chat, and can be viewed full screen.
   - **Music and audio files** (MP3, M4A, AAC, AMR, WAV) can be played with a play/pause button and a position bar.
+  - **Voice messages**: press the centre key on one and it plays inside the chat, with a position bar, while you keep reading. Options > *Record voice message* records your own; listen to it before you send or discard it.
   - **Save any file** (videos, documents, GIFs, voice notes) with progress, a big-file warning and resume. Saves keep the sender's file name and are grouped in `media\Pictures`, `media\Videos`, `media\Sounds` and `media\Files`; a file that is already there is not downloaded again. *Save picture (original)* fetches the largest size of a photo. Saved files open with the phone's own viewer or player.
-  - **Send files** (one or many, with captions) and send a recording or clip already on the phone as a **voice note** or a **round video note**.
+  - **Send files** (one or many, with captions) and send a recording or clip already on the phone as a voice note or a **round video note**.
   - **Emoji** are drawn as pictures, because the phone's fonts have none.
   - Live incoming messages with a pop-up banner, read receipts and online status.
   - Search chats and contacts, or open any @username.
