@@ -1,0 +1,31 @@
+name: Symbian^3 toolchain for Linux
+tagline: "GCC 12.1 with the full C++17 standard library for Symbian^3 phones, on modern Linux"
+kind: toolchain
+hostOs: [linux]
+author: Manoj Anasuri
+license: MIT for the scripts and docs. Files from GCC, GnuPoc and Qt keep their own licences.
+repo: RetroSym/symbian3-toolchain-linux
+homepage: https://github.com/RetroSym/symbian3-toolchain-linux
+added: 2026-12-26
+featured: false
+links:
+  - label: Source code and setup steps (GitHub)
+    url: https://github.com/RetroSym/symbian3-toolchain-linux
+rehostable: true
+description: |
+  Scripts that set up a **modern C++ toolchain for Symbian^3** on x86_64 Linux: GCC 12.1, the host tools and the Symbian^3 SDK v1.0. It is tested on the [Nokia 808 PureView](/devices/808/). The Nokia N8, C7 and E7 run Symbian^3 too, but have not been tried.
+
+  What you can build:
+
+  - native apps and DLLs, with C++98 as the default and C++17 per project
+  - programs that use **GCC's full C++17 standard library**: containers, regex, threads, `std::filesystem`, exceptions. The library is linked into the program, so nothing extra is installed on the phone.
+  - OpenGL ES 2.0 programs
+  - Qt 4.7 apps, including QML
+
+  C++ exceptions and Symbian's own `TRAP` / `User::Leave` work together. The repository has a test app for all of this: its 74 checks pass on a real Nokia 808.
+
+  **To use C++17 in a project:** copy `tests/phone/group/stdcxx.mmh` next to your `.mmp` and add `#include "stdcxx.mmh"` to it.
+
+  The scripts download the Nokia SDK (866 MB) from archive.org; it is not part of the repository and is not hosted here. Building GCC is the slow step.
+
+  For S60 3rd Edition phones such as the N79 and N82, use the [Symbian S60v3 toolchain](/sdks/symbian-s60v3-toolchain/) instead.

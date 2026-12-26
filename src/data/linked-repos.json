@@ -553,5 +553,21 @@
       "RetroArchive:src/data/opensource.json",
       "RetroYTM:README.md"
     ]
+  },
+  {
+    "repo": "RetroSym/symbian3-toolchain-linux",
+    "kind": "library",
+    "linksTo": [
+      "symbian-s60v3-toolchain"
+    ],
+    "linkedFrom": [
+      "src/content/sdks/symbian3-toolchain-linux.yaml",
+      "src/content/sdks/symbian-s60v3-toolchain.yaml",
+      "src/content/devices/808.yaml",
+      "src/content/guides/build-native-on-linux.md",
+      "src/data/opensource.json",
+      "symbian-s60v3-toolchain/README.md",
+      "symbian-dev-kit/README.md"
+    ]
   }
 ]
