@@ -489,6 +489,27 @@
           "text": "Nokia N8, C7 and E7 not tried. For S60 3rd Edition phones use symbian-s60v3-toolchain."
         }
       ]
+    },
+    {
+      "name": "belle-gles2-ui",
+      "repo": "RetroSym/belle-gles2-ui",
+      "tagline": "OpenGL ES 2.0 UI painter and cover flow demo for native Symbian Belle apps",
+      "purpose": "A small painter with one shader for pictures, gradients, rounded corners, shadows and text bitmaps, plus a complete cover flow demo with springs, a worker thread for covers, landscape turning and a frame time log. Built with GCCE 3.4.3 and the S60 3.2 SDK, taking only the GLES 2 files from the Belle SDK.",
+      "language": "C++ (Symbian)",
+      "license": "MIT",
+      "usedBy": [
+        "retroytm-native"
+      ],
+      "status": [
+        {
+          "level": "808",
+          "text": "The demo was built and run on a real Nokia 808: 61 to 66 frames per second while swiping."
+        },
+        {
+          "level": "none",
+          "text": "Not tested on other phones. It has no PC tests."
+        }
+      ]
     }
   ]
 }
