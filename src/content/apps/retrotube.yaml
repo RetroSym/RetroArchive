@@ -1,6 +1,6 @@
 name: RetroTube
-tagline: 'Native YouTube client for the Nokia 808 PureView, laid out like the Android app'
-summary: 'Native YouTube client for the Nokia 808: search, watch with streaming and seeking, comments and downloads, no relay or PC. Needs a 360x640 touch phone. Unofficial.'
+tagline: 'Native YouTube client for the Nokia 808 PureView, drawn by its graphics chip'
+summary: 'Native YouTube client for the Nokia 808: browse without an account, search, watch, read comments and download, no relay or PC. Needs a 360x640 touch phone. Unofficial.'
 kind: app
 source: mine
 platform: symbian
@@ -10,42 +10,50 @@ author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: RetroSym/RetroTube
-version: 0.4.7
-catalogVersion: 0.4.7
-released: 2026-12-15
+version: 0.5.5
+catalogVersion: 0.5.5
+released: 2026-12-26
 added: 2026-12-15
 featured: true
 icon: retrotube/icon.png
+screenshots: [retrotube/1.jpg, retrotube/2.jpg, retrotube/3.jpg, retrotube/4.jpg, retrotube/5.jpg]
+devices: ['808']
 signing: self-signed
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment, ReadDeviceData, SwEvent]
 tested:
   - device: '808'
-    status: partial
-    notes: 'Versions 0.1.0 to 0.4.2 ran on a real Nokia 808 (search, watching, streaming while loading, seeking). 0.4.3 to 0.4.7 are not tested on the phone yet.'
+    status: works
+    notes: '0.5.5 tested on a real Nokia 808 without an account: Home, search, watching, seeking, comments, full screen and downloads in 360p, 480p and 720p. Not tested in the new look: sound-only play, the volume slider and the signed-in pages.'
 installNotes:
-  - 'Install **RetroTube-Native-0.4.7.sis** on the phone. It is self-signed: allow installs of all software in App. mgr. settings.'
-  - '0.4.7 uses a new app ID. Remove RetroTube 0.4.6 or older before installing it.'
-  - 'Optional sign-in: put your browser''s youtube.com cookies in `cookie.txt` (Netscape format) in `E:\Data\RetroTube\`, then open You > Sign in.'
+  - 'Install **RetroTube-0.5.5.sis** on the phone, to E: if it has one. It is self-signed: allow installs of all software in App. mgr. settings.'
+  - 'Remove RetroTube 0.4.6 or older first: the app ID changed in 0.4.7.'
+  - 'No account is needed. Optional sign-in: put your browser''s youtube.com cookies in `cookie.txt` (Netscape format) in `E:\Data\RetroTube\`, then open You > Sign in.'
 knownIssues:
   - 'Unofficial hobby client for personal use, not made or endorsed by YouTube. It can stop working when YouTube changes.'
   - 'Needs a 360x640 touch screen. Non-touch phones such as the N79 and N82 cannot use it.'
   - 'Streaming plays in short pieces, so expect a brief pause when one piece hands over to the next.'
+  - 'The turn to full screen pauses the picture for about 0.7 seconds.'
+  - 'A saved video cannot be downloaded again in another resolution. Emoji and characters such as : | ? * are left out of file names.'
   - 'Logs to E:\retrotube_log.txt to help find problems.'
 description: |
-  **RetroTube** is a fully native YouTube client for the **Nokia 808 PureView**: C++, no Python, no relay server and no PC needed at run time. The layout follows the Android YouTube app, with big 16:9 video cards and round channel pictures.
+  **RetroTube** is a fully native YouTube client for the **Nokia 808 PureView**: C++, no Python, no relay server and no PC needed at run time. Its screens are drawn by the phone's graphics chip, so lists scroll at about 60 frames per second.
 
   ### Features
 
-  - Home, Subscriptions and You tabs, search with suggestions, channels and playlists.
-  - Watch screen: the video on top, title and description, channel row with Subscribe, like and dislike, comments under the video, and Up next with autoplay.
-  - Streams while it loads and seeks while playing. Quality picker (360p first), portrait and full screen landscape playback, sound-only background play with the volume keys, sleep timer.
-  - Downloads videos to the memory card (`F:\YT`).
+  - Works without an account. Home shows this week's most watched videos, with Popular, Music, Trailers, Gaming, News, Sports, Comedy and Tech.
+  - Swipe between Home, Subscriptions and You, with a 16:9 cover flow on top and a small player at the bottom. Search with suggestions, channels and playlists.
+  - Watch screen with Up next, Comments and About under the video, and full screen in landscape.
+  - Streams while it loads and seeks while playing. Quality picker (360p first), sound-only background play, sleep timer.
+  - Downloads to the memory card (`F:\YT`) under the video's name. It asks which resolution you want (up to 720p), shows a progress bar for each download and lets you cancel.
+  - Offline mode, and search in your downloads.
   - Optional sign-in with a `cookie.txt` for your own feeds. The cookie is never written to the log.
   - Picks a working access point by itself, trying each saved connection in turn.
 
+  An empty file `nogpu.txt` in `\Data\RetroTube\` brings back the older screens.
+
   ### Reusable parts of this app
 
-  - [ytm-core-cpp](https://github.com/RetroSym/ytm-core-cpp): the portable C++98 core (JSON, HLS, ID3).
+  - [ytm-core-cpp](https://github.com/RetroSym/ytm-core-cpp): the portable C++98 core (YouTube requests and parsers, MP4 joining, search on the phone, JSON).
   - [retrotls-s60](https://github.com/RetroSym/retrotls-s60): HTTPS/TLS.
 
-  Source and build notes are in the [GitHub repository](https://github.com/RetroSym/RetroTube) (`native-app/`). There are no screenshots yet.
+  Source and build notes are in the [GitHub repository](https://github.com/RetroSym/RetroTube) (`native-app/`). The screenshots are real captures from the phone, taken on 0.5.x.
