@@ -469,6 +469,25 @@
           "text": "aprobe 23, flac 24, mp3 60, vorbis 23, opus 52 and resampler 20055 host checks pass"
         }
       ]
+    },
+    {
+      "name": "symbian3-toolchain-linux",
+      "repo": "RetroSym/symbian3-toolchain-linux",
+      "tagline": "GCC 12.1 and the full C++17 standard library for Symbian^3 on modern Linux",
+      "purpose": "Scripts that build GCC 12.1 and the host tools, set up the Symbian^3 SDK v1.0 and build GCC's C++17 standard library on the phone's own exception runtime, so TRAP, leaves and C++ exceptions work together. Includes a phone test app for the library, DLLs, OpenGL ES 2.0 and Qt 4.7.",
+      "language": "Shell scripts, C++",
+      "license": "MIT for the scripts and docs; files from GCC, GnuPoc and Qt keep their own licences",
+      "usedBy": [],
+      "status": [
+        {
+          "level": "n79",
+          "text": "All 74 checks of the test app pass on a real Nokia 808"
+        },
+        {
+          "level": "none",
+          "text": "Nokia N8, C7 and E7 not tried. For S60 3rd Edition phones use symbian-s60v3-toolchain."
+        }
+      ]
     }
   ]
 }

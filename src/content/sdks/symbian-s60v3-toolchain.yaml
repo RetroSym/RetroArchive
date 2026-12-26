@@ -25,4 +25,6 @@ description: |
 
   Two SDKs install side by side and share one compiler: `s60_32/` for FP2 (`env.sh`, the default) and `s60_31/` for FP1 (`env-fp1.sh`, optional). Build against FP1 when one binary has to run on both phones. The [FP1 SDK](/sdks/s60-3-1-sdk/) is checked with a `.pyd` that contains C code, a plain EXE and an FP1 camera module.
 
+  For Symbian^3 phones such as the Nokia 808, see the [Symbian^3 toolchain for Linux](/sdks/symbian3-toolchain-linux/).
+
   Credits are listed in the repository's `SOURCES.md`. Components are listed separately in this archive: GnuPoc, CodeSourcery GCCE, the Nokia S60 3rd FP2 and FP1 SDKs, the FP2 API Plug-In Pack, Python for S60 1.4.5 and ensymble.

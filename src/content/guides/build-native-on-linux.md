@@ -10,6 +10,8 @@ This guide sets up a Symbian C++ toolchain for **S60 3rd Edition FP2** (the N79)
 
 The toolchain is the one that RetroTorch and RetroTele use.
 
+For the Nokia 808 and other Symbian^3 phones, see the [Symbian^3 toolchain for Linux](/sdks/symbian3-toolchain-linux/).
+
 ## Before you start
 
 - A Linux PC with enough free disk space for the 466 MB Nokia S60 SDK archive and its unpacked files.
