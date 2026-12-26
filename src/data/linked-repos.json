@@ -572,5 +572,16 @@
       "symbian-dev-kit/README.md",
       "RetroArchive:src/content/sdks/symbian3-sdk.yaml"
     ]
+  },
+  {
+    "repo": "RetroSym/RetroTube",
+    "kind": "app",
+    "linksTo": [
+      "ytm-core-cpp",
+      "retrotls-s60"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/content/apps/retrotube.yaml"
+    ]
   }
 ]
