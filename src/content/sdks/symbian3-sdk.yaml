@@ -1,0 +1,31 @@
+name: Nokia Symbian^3 SDK
+tagline: "The Symbian^3 SDK v1.0 (EPOCROOT) for the Nokia N8, C7, E7 and 808"
+kind: sdk
+hostOs: [windows, linux]
+author: Nokia
+license: Nokia SDK licence (proprietary)
+version: "1.0"
+homepage: https://archive.org/details/nokia_sdks_n_dev_tools
+links:
+  - label: Download from archive.org (symbian_3_sdk_v1_0_en.zip)
+    url: https://archive.org/download/nokia_sdks_n_dev_tools/symbian_3_sdk_v1_0_en.zip
+  - label: Collection on archive.org
+    url: https://archive.org/details/nokia_sdks_n_dev_tools
+added: 2026-12-26
+featured: false
+rehostable: true
+files:
+  - name: symbian_3_sdk_v1_0_en.zip
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/symbian3-sdk-1.0/symbian_3_sdk_v1_0_en.zip
+    kind: zip
+    size: 866381862
+    sha256: 8838d687f0f80146338ca851185bb94700200be3bd32127b074201c76824b1d3
+    note: Windows installer, about 826 MB
+description: |
+  The **Nokia Symbian^3 SDK v1.0** is a Windows InstallShield package with the headers, libraries and tools for native Symbian^3 apps. It includes Qt 4.7 headers and OpenGL ES 2.0.
+
+  On Linux, the [Symbian^3 toolchain for Linux](/sdks/symbian3-toolchain-linux/) unpacks it with `unshield` and builds against it with GCC 12.1. To use this copy with the toolchain, put the zip in the toolchain's `downloads/` folder before you run `sh scripts/fetch-sdk.sh`: the script checks the file and does not download it again.
+
+  This copy is mirrored here for preservation. It is byte-for-byte the same as the one the toolchain uses (SHA-1 `dc8ef2abb3107b9ef1f5bee8a7fe1bd5609474e8`).
+
+  For S60 3rd Edition phones, see the [FP2 SDK](/sdks/s60-3-2-sdk/) and the [FP1 SDK](/sdks/s60-3-1-sdk/).

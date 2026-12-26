@@ -322,6 +322,7 @@
       "RetroArchive:src/content/sdks/s60-3-2-sdk.yaml",
       "RetroArchive:src/content/sdks/s60-fp2-api-plugin-pack.yaml",
       "RetroArchive:src/content/sdks/s60-3-1-sdk.yaml",
+      "RetroArchive:src/content/sdks/symbian3-sdk.yaml",
       "RetroArchive:src/content/sdks/pys60-2-runtime.yaml"
     ]
   },
@@ -567,7 +568,8 @@
       "src/content/guides/build-native-on-linux.md",
       "src/data/opensource.json",
       "symbian-s60v3-toolchain/README.md",
-      "symbian-dev-kit/README.md"
+      "symbian-dev-kit/README.md",
+      "RetroArchive:src/content/sdks/symbian3-sdk.yaml"
     ]
   }
 ]
