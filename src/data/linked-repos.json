@@ -490,7 +490,8 @@
       "symbian-s60v3-toolchain",
       "SymbioLink",
       "ytm-core-cpp",
-      "audio-decoders-cpp"
+      "audio-decoders-cpp",
+      "belle-gles2-ui"
     ],
     "linkedFrom": [
       "RetroArchive:src/content/apps/retroytm-native.yaml",
@@ -582,6 +583,19 @@
     ],
     "linkedFrom": [
       "RetroArchive:src/content/apps/retrotube.yaml"
+    ]
+  },
+  {
+    "repo": "RetroSym/belle-gles2-ui",
+    "kind": "library",
+    "linksTo": [
+      "RetroSym/RetroYTM",
+      "RetroSym/symbian-s60v3-toolchain"
+    ],
+    "linkedFrom": [
+      "src/data/opensource.json",
+      "src/content/apps/retroytm-native.yaml",
+      "RetroSym/RetroYTM README.md"
     ]
   }
 ]

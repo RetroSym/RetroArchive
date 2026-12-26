@@ -1,6 +1,6 @@
 {
   "RetroSym/RetroSend": {
-    "fetched": "2026-12-26T09:51:00.018Z",
+    "fetched": "2026-12-26T11:24:37.451Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "RetroSym/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-26T09:51:04.270Z",
+    "fetched": "2026-12-26T11:24:41.304Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -107,14 +107,14 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 561,
+          "downloads": 562,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 570,
+          "downloads": 571,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
@@ -143,7 +143,7 @@
     ]
   },
   "RetroSym/RetroTele": {
-    "fetched": "2026-12-26T09:51:01.403Z",
+    "fetched": "2026-12-26T11:24:38.697Z",
     "latest": {
       "tag": "v0.29.0",
       "name": "RetroTele 0.29.0: record and play voice messages",
@@ -155,7 +155,7 @@
           "name": "RetroTele.sis",
           "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.29.0/RetroTele.sis",
           "size": 1681064,
-          "downloads": 7,
+          "downloads": 8,
           "sha256": "7b7e0ce9986821c679f4b58681ca5213f42a066815cebf699f71f68bc42cf948"
         },
         {
@@ -231,7 +231,7 @@
     ]
   },
   "RetroSym/RetroTorch": {
-    "fetched": "2026-12-26T09:51:01.907Z",
+    "fetched": "2026-12-26T11:24:39.110Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -283,7 +283,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-26T09:51:00.455Z",
+    "fetched": "2026-12-26T11:24:37.839Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -369,7 +369,7 @@
     ]
   },
   "RetroSym/RetroSync": {
-    "fetched": "2026-12-26T09:51:00.926Z",
+    "fetched": "2026-12-26T11:24:38.280Z",
     "latest": {
       "tag": "v1.2.0",
       "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
@@ -446,7 +446,7 @@
     ]
   },
   "RetroSym/RetroCamKey": {
-    "fetched": "2026-12-26T09:50:58.710Z",
+    "fetched": "2026-12-26T11:24:36.045Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -480,7 +480,7 @@
     ]
   },
   "RetroSym/SymbioLink": {
-    "fetched": "2026-12-26T09:51:03.864Z",
+    "fetched": "2026-12-26T11:24:40.896Z",
     "latest": {
       "tag": "v0.7.7",
       "name": "v0.7.7",
@@ -577,7 +577,7 @@
     ]
   },
   "RetroSym/RetroBuds": {
-    "fetched": "2026-12-26T09:50:58.295Z",
+    "fetched": "2026-12-26T11:24:35.656Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -631,31 +631,37 @@
     ]
   },
   "RetroSym/RetroYTM": {
-    "fetched": "2026-12-26T09:51:03.359Z",
+    "fetched": "2026-12-26T11:24:40.464Z",
     "latest": {
-      "tag": "native-v0.2.45",
-      "name": "RetroYTM Native 0.2.45: music videos, tap a lyric to jump, quality labels",
-      "published": "2026-12-25T12:21:51Z",
-      "body": "RetroYTM can now play music videos, and shows more about the songs on your phone.\n\n**New**\n- **Song / Video switch** on Now Playing: tap the video side to watch the song's music video, and switch back to carry on with the song. Videos start from the beginning; Settings > Playback > Video starts can make them start at the song's moment instead. Works for online songs, not for music files on the phone.\n- **Swipe the video down** and it keeps playing in a bar above the tabs. Tap the bar to open it again, or tap the X to close it.\n- **Volume slider** on the video screen, like the one for music.\n- **Tap a lyric line** in synced lyrics to jump to that part of the song.\n- **Quality labels** on the songs on your phone, for example \"FLAC 24-bit / 96 kHz\" or \"MP3 320 kbps\".\n- **Online / Offline switch** in the top bar.\n\n**Fixed**\n- Album covers blinking while a song plays.\n- Some videos starting at a low volume.\n- The Online / Offline label and the quality label on Now Playing now line up properly.\n\n**Good to know**\n- Tested on a Nokia 808: the video switch, starting from the beginning, and the video bar. Dragging the video volume slider and the first two fixes are new in this version and not confirmed on the phone yet.\n- Some online songs can still say \"Cannot play\" because of YouTube's bot check. Tap the song again.\n\n**Install:** copy `RetroYTM-Native-0.2.45.sis` to the phone and open it. It updates over the top of an older native version. Nokia 808 only.\n",
-      "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.45",
+      "tag": "native-v0.4.38",
+      "name": "RetroYTM Native 0.4.38: new look with cover flow, video downloads",
+      "published": "2026-12-26T11:22:46Z",
+      "body": "RetroYTM has a new look: a cover flow, colour-matched album pages and a player that slides up, all drawn by the phone's graphics chip so it moves smoothly.\n\n**New**\n- **Cover flow** is the start page, offline and online. The button at the top switches to a **Library** page of tiles (Songs, Videos, Albums, Artists, Playlists, Hi-Res, Downloads, Folders, Languages) and back.\n- **Offline / Online** switch in the top row. Online shows the music service's Home.\n- **Download videos**: the song, its music video, or both. Choose the resolution first and watch the progress. Videos keep their own title as the file name and play offline.\n- **Video quality** can be changed while watching, full screen shows the whole picture, and a double tap jumps 10 seconds.\n- **Hold next or previous** to seek inside the song. The seek and volume sliders follow your finger.\n- **Landscape** follows the phone's own auto-rotate setting.\n\n**Fixed**\n- Some videos stopped loading partway with \"Download failed (HTTP 403)\". The app now carries on by itself, for downloads and for watching.\n- A failed video download can be started again.\n- Pause pressed while a video loads is no longer missed.\n- The song and its video each remember where you left them.\n\n**Good to know**\n- Tested on a Nokia 808. The new look needs a 360x640 screen; other phones keep the older interface, which was not tested again for this version.\n- Signing in with a cookie may fail (\"not valid any more\"). Everything else works without an account.\n- Some online songs can still say \"Cannot play\" because of YouTube's bot check. Tap the song again.\n\n**Install:** copy `RetroYTM-Native-0.4.38.sis` to the phone and open it. It updates over the top of an older native version. Nokia 808 only.\n",
+      "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.4.38",
       "assets": [
         {
-          "name": "RetroYTM-Native-0.2.45.sis",
-          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.45/RetroYTM-Native-0.2.45.sis",
-          "size": 816700,
-          "downloads": 10,
-          "sha256": "24ad78c83e86f2b3a78e93f5d574118c4d2dd3cb3ed4d1faa242036fe25f8e80"
+          "name": "RetroYTM-Native-0.4.38.sis",
+          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.4.38/RetroYTM-Native-0.4.38.sis",
+          "size": 940248,
+          "downloads": 0,
+          "sha256": "28286160607316a945e22c19181537cee36b3da03567b050247fd5ccb34b8389"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.2.45/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.4.38/SHA256SUMS.txt",
           "size": 93,
-          "downloads": 2,
-          "sha256": "a8ee00e06bd594e40e79f51a0b4fc33629f6fe5304680304d582c5f354442a8b"
+          "downloads": 0,
+          "sha256": "1867df1b23b1258e1a8a82246a256a43792add0759b8e1f405a99e6952efe56e"
         }
       ]
     },
     "history": [
+      {
+        "tag": "native-v0.4.38",
+        "published": "2026-12-26T11:22:46Z",
+        "body": "RetroYTM has a new look: a cover flow, colour-matched album pages and a player that slides up, all drawn by the phone's graphics chip so it moves smoothly.\n\n**New**\n- **Cover flow** is the start page, offline and online. The button at the top switches to a **Library** page of tiles (Songs, Videos, Albums, Artists, Playlists, Hi-Res, Downloads, Folders, Languages) and back.\n- **Offline / Online** switch in the top row. Online shows the music service's Home.\n- **Download videos**: the song, its music video, or both. Choose the resolution first and watch the progress. Videos keep their own title as the file name and play offline.\n- **Video quality** can be changed while watching, full screen shows the whole picture, and a double tap jumps 10 seconds.\n- **Hold next or previous** to seek inside the song. The seek and volume sliders follow your finger.\n- **Landscape** follows the phone's own auto-rotate setting.\n\n**Fixed**\n- Some videos stopped loading partway with \"Download failed (HTTP 403)\". The app now carries on by itself, for downloads and for watching.\n- A failed video download can be started again.\n- Pause pressed while a video loads is no longer missed.\n- The song and its video each remember where you left them.\n\n**Good to know**\n- Tested on a Nokia 808. The new look needs a 360x640 screen; other phones keep the older interface, which was not tested again for this version.\n- Signing in with a cookie may fail (\"not valid any more\"). Everything else works without an account.\n- Some online songs can still say \"Cannot play\" because of YouTube's bot check. Tap the song again.\n\n**Install:** copy `RetroYTM-Native-0.4.38.sis` to the phone and open it. It updates over the top of an older native version. Nokia 808 only.\n",
+        "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.4.38"
+      },
       {
         "tag": "native-v0.2.45",
         "published": "2026-12-25T12:21:51Z",
@@ -709,17 +715,11 @@
         "published": "2026-12-14T11:55:52Z",
         "body": "RetroYTM (native) 0.2.14 for the Nokia 808. The app is now simply called \"RetroYTM\" in the menu.\n\nWhat is new since 0.2.3:\n- **On this phone** is split into sections: Shuffle all, All songs, Artists, Albums, Folders and Recently added.\n- Album covers for songs on the phone (from the mp3's own tag), in lists and on the player.\n- A proper app icon.\n- Downloads now go to the folder you chose straight away, also for songs you already played; pending ones are copied at startup.\n- Earbud taps (play/pause, next, previous) work, even when the earbuds drift out of sync with the phone.\n- The app lets go of the network 20 seconds after the last request while music plays.\n- Fixes: a song at its end no longer restarts in a loop; a stuck song is restarted automatically.\n\nInstall the .sis on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python needed. Known limit: with Wi-Fi on, Bluetooth earbuds can have short audio gaps (a phone radio issue); turning Wi-Fi off while listening to phone music avoids it.\n\n## What you need to install\n- A **Nokia 808 PureView** (Symbian Belle). Only the 808 is tested; other Belle/Anna 360x640 touch phones (700, 701, X7, C7, C6-01, N8) are untested and may work, older or non-touch phones will not (see the README).\n- **Open C (`pips.sis`)** only if an install on a phone other than the 808 complains about a missing component. The 808 has it built in. Download: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/pips.sis\n- **Only this file: `RetroYTM-Native-0.2.14.sis`.** No Python for S60 and no other package is needed (it depends only on the platform, \"S60 3rd Edition\"). \n- It is self-signed: allow installs of all software in App. mgr. settings, then open the file from the file manager. The 808 refuses silent installs from a PC.\n- A data connection for streaming. Music on the phone works offline.\n- It is a separate app from the PyS60 RetroYTM; both can be installed. Updating over an older native version works.\n\n## About\nUnofficial hobby client, not made or endorsed by the music service. Source and notes: https://github.com/manojanasuri16/RetroYTM (`native-app/`).\n",
         "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.14"
-      },
-      {
-        "tag": "native-v0.2.3",
-        "published": "2026-12-12T22:12:11Z",
-        "body": "Fully native RetroYTM for the Nokia 808 (no Python needed).\n\n- Plays music from the phone (F:\\Music etc.) and streams from YouTube Music, with no relay.\n- Fast, smooth touch UI: kinetic scrolling, cached artwork, mini player and full player.\n- Offline mode: starts on \"On this phone\" when there is no network, resumes the last song and position.\n- Fix: a finished local song now moves on to the next one instead of reopening itself.\n- Fix: no more freeze while loading thumbnails.\n\nSelf-signed. Allow installs of all software in App. mgr. settings. Hobby client, unofficial.\n",
-        "url": "https://github.com/RetroSym/RetroYTM/releases/tag/native-v0.2.3"
       }
     ]
   },
   "RetroSym/RetroClock": {
-    "fetched": "2026-12-26T09:50:59.122Z",
+    "fetched": "2026-12-26T11:24:36.507Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroClock 0.2.6: alarms ring with sound, also when locked",
@@ -759,7 +759,7 @@
     ]
   },
   "manojanasuri16/RetroGallery": {
-    "fetched": "2026-12-26T09:50:59.540Z",
+    "fetched": "2026-12-26T11:24:36.950Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroGallery 0.2.6: new photos fast, Recently Deleted grid",
@@ -793,7 +793,7 @@
     ]
   },
   "RetroSym/RetroTube": {
-    "fetched": "2026-12-26T09:51:02.360Z",
+    "fetched": "2026-12-26T11:24:39.504Z",
     "latest": {
       "tag": "v0.5.5",
       "name": "RetroTube 0.5.5: new look, Home without an account",
@@ -805,14 +805,14 @@
           "name": "RetroTube-0.5.5.sis",
           "url": "https://github.com/RetroSym/RetroTube/releases/download/v0.5.5/RetroTube-0.5.5.sis",
           "size": 570464,
-          "downloads": 0,
+          "downloads": 2,
           "sha256": "cac6169fa688591fa4002194a8b15e25d48393102ff77ceb528f9606f80bc08c"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/RetroSym/RetroTube/releases/download/v0.5.5/SHA256SUMS.txt",
           "size": 86,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "1f46f46247c607238eb9702b30b811240ee5c3536420182b1321ad5db57b3edb"
         }
       ]
@@ -833,7 +833,7 @@
     ]
   },
   "RetroSym/symbian3-toolchain-linux": {
-    "fetched": "2026-12-26T09:51:04.688Z",
+    "fetched": "2026-12-26T11:24:41.731Z",
     "latest": {
       "tag": "v1.0.1",
       "name": "Symbian^3 toolchain for Linux 1.0.1: SDK download fallback",
