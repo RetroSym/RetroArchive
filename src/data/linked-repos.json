@@ -323,6 +323,7 @@
       "RetroArchive:src/content/sdks/s60-fp2-api-plugin-pack.yaml",
       "RetroArchive:src/content/sdks/s60-3-1-sdk.yaml",
       "RetroArchive:src/content/sdks/symbian3-sdk.yaml",
+      "RetroArchive:src/content/sdks/nokia-symbian-belle-sdk.yaml",
       "RetroArchive:src/content/sdks/pys60-2-runtime.yaml"
     ]
   },

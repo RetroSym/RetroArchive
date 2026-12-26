@@ -1,5 +1,5 @@
 name: Nokia Symbian Belle SDK v1.0
-tagline: Nokia's SDK for Symbian Belle (the Nokia 808 PureView), link only
+tagline: Nokia's SDK for Symbian Belle (the Nokia 808 PureView)
 kind: sdk
 hostOs: [windows]
 author: Nokia
@@ -13,8 +13,17 @@ links:
     url: https://archive.org/details/nokia_sdks_n_dev_tools
 added: 2026-12-09
 featured: false
-rehostable: false
+rehostable: true
+files:
+  - name: nokia_symbian_belle_v1.0.zip
+    url: https://github.com/manojanasuri16/RetroArchive-vault/releases/download/symbian-belle-sdk-1.0/nokia_symbian_belle_v1.0.zip
+    kind: zip
+    size: 848423310
+    sha256: 460b86348835079ea602d7fc2df5e45007dd302f9705ab47a5f59b9d39138ea5
+    note: Windows installer, about 809 MB
 description: |
   The **Nokia Symbian Belle SDK v1.0** is the SDK for Symbian Belle, the OS of the [Nokia 808 PureView](/devices/808/). Belle is based on Symbian^3, so it is a different target from the S60 3rd Edition SDKs on this site.
 
-  This entry is a pointer only: the file is not hosted on RetroArchive. It is not tested here; the 808 apps in this archive are built with the S60 3rd Edition toolchain and the Python for S60 2.0 runtime, not with this SDK.
+  This copy is mirrored here for preservation. It is byte-for-byte the same as the one on archive.org (SHA-1 `e3af650cbfd88ab9c5cc778841445998c1ed6fda`).
+
+  The SDK is not tested here as a whole; the 808 apps in this archive are built with the S60 3rd Edition toolchain and the Python for S60 2.0 runtime, not with this SDK. For new native C++ apps on Linux, use the [Symbian^3 toolchain for Linux](/sdks/symbian3-toolchain-linux/), which builds against the [Symbian^3 SDK](/sdks/symbian3-sdk/). [belle-hswidget-gcce](https://github.com/RetroSym/belle-hswidget-gcce) shows how to use this SDK's homescreen widget files.
