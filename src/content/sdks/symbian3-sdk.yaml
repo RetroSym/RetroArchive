@@ -24,7 +24,7 @@ files:
 description: |
   The **Nokia Symbian^3 SDK v1.0** is a Windows InstallShield package with the headers, libraries and tools for native Symbian^3 apps. It includes Qt 4.7 headers and OpenGL ES 2.0.
 
-  On Linux, the [Symbian^3 toolchain for Linux](/sdks/symbian3-toolchain-linux/) unpacks it with `unshield` and builds against it with GCC 12.1. To use this copy with the toolchain, put the zip in the toolchain's `downloads/` folder before you run `sh scripts/fetch-sdk.sh`: the script checks the file and does not download it again.
+  On Linux, the [Symbian^3 toolchain for Linux](/sdks/symbian3-toolchain-linux/) unpacks it with `unshield` and builds against it with GCC 12.1. Its `fetch-sdk.sh` script uses this copy when archive.org fails. If you already have the zip, put it in the toolchain's `downloads/` folder: the script checks it and does not download it again.
 
   This copy is mirrored here for preservation. It is byte-for-byte the same as the one the toolchain uses (SHA-1 `dc8ef2abb3107b9ef1f5bee8a7fe1bd5609474e8`).
 
