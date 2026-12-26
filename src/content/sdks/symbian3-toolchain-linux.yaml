@@ -28,7 +28,7 @@ description: |
 
   **To use C++17 in a project:** copy `tests/phone/group/stdcxx.mmh` next to your `.mmp` and add `#include "stdcxx.mmh"` to it.
 
-  The scripts download the Nokia SDK (866 MB) from archive.org; it is not in the download and is not hosted here.
+  The scripts download the Nokia SDK (866 MB) from archive.org; it is not in the toolchain download. A copy is on the [Nokia Symbian^3 SDK](/sdks/symbian3-sdk/) page.
 
   **Set up:** unpack the download, then run `sh scripts/fetch-sdk.sh` and `sh scripts/install-sdk.sh` in its folder. It needs glibc 2.38 or newer and about 4 GB of disk. You can also build everything from source; the README has the steps.
 

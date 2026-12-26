@@ -1,6 +1,6 @@
 {
   "RetroSym/RetroSend": {
-    "fetched": "2026-12-26T06:29:32.668Z",
+    "fetched": "2026-12-26T07:33:20.871Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "RetroSym/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-26T06:29:29.636Z",
+    "fetched": "2026-12-26T07:28:07.635Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -143,7 +143,7 @@
     ]
   },
   "RetroSym/RetroTele": {
-    "fetched": "2026-12-26T06:29:34.001Z",
+    "fetched": "2026-12-26T07:33:22.165Z",
     "latest": {
       "tag": "v0.29.0",
       "name": "RetroTele 0.29.0: record and play voice messages",
@@ -231,7 +231,7 @@
     ]
   },
   "RetroSym/RetroTorch": {
-    "fetched": "2026-12-26T06:29:27.181Z",
+    "fetched": "2026-12-26T07:33:23.127Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -369,7 +369,7 @@
     ]
   },
   "RetroSym/RetroSync": {
-    "fetched": "2026-12-26T06:29:33.618Z",
+    "fetched": "2026-12-26T07:33:21.791Z",
     "latest": {
       "tag": "v1.2.0",
       "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
@@ -446,7 +446,7 @@
     ]
   },
   "RetroSym/RetroCamKey": {
-    "fetched": "2026-12-26T06:29:31.403Z",
+    "fetched": "2026-12-26T07:33:19.263Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -480,7 +480,7 @@
     ]
   },
   "RetroSym/SymbioLink": {
-    "fetched": "2026-12-26T06:29:29.204Z",
+    "fetched": "2026-12-26T07:28:07.280Z",
     "latest": {
       "tag": "v0.7.7",
       "name": "v0.7.7",
@@ -577,7 +577,7 @@
     ]
   },
   "RetroSym/RetroBuds": {
-    "fetched": "2026-12-26T06:29:31.010Z",
+    "fetched": "2026-12-26T07:33:18.838Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -631,7 +631,7 @@
     ]
   },
   "RetroSym/RetroYTM": {
-    "fetched": "2026-12-26T06:29:28.715Z",
+    "fetched": "2026-12-26T07:28:06.811Z",
     "latest": {
       "tag": "native-v0.2.45",
       "name": "RetroYTM Native 0.2.45: music videos, tap a lyric to jump, quality labels",
@@ -719,7 +719,7 @@
     ]
   },
   "RetroSym/RetroClock": {
-    "fetched": "2026-12-26T06:29:31.859Z",
+    "fetched": "2026-12-26T07:33:20.003Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroClock 0.2.6: alarms ring with sound, also when locked",
@@ -793,7 +793,7 @@
     ]
   },
   "RetroSym/RetroTube": {
-    "fetched": "2026-12-26T06:29:27.655Z",
+    "fetched": "2026-12-26T07:28:06.123Z",
     "latest": {
       "tag": "v0.4.7",
       "name": "RetroTube 0.4.7: first public release",
@@ -827,7 +827,7 @@
     ]
   },
   "RetroSym/symbian3-toolchain-linux": {
-    "fetched": "2026-12-26T06:29:30.104Z",
+    "fetched": "2026-12-26T07:28:07.969Z",
     "latest": {
       "tag": "v1.0.0",
       "name": "Symbian^3 toolchain for Linux 1.0.0: ready-built download",
@@ -839,14 +839,14 @@
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/RetroSym/symbian3-toolchain-linux/releases/download/v1.0.0/SHA256SUMS.txt",
           "size": 111,
-          "downloads": 0,
+          "downloads": 1,
           "sha256": "b2b39f177a75d3a8baef48d7c0a44582430f75d905264263c94a2943311e9385"
         },
         {
           "name": "symbian3-toolchain-linux-1.0.0-x86_64.tar.xz",
           "url": "https://github.com/RetroSym/symbian3-toolchain-linux/releases/download/v1.0.0/symbian3-toolchain-linux-1.0.0-x86_64.tar.xz",
           "size": 38806208,
-          "downloads": 0,
+          "downloads": 2,
           "sha256": "736e0587ee70cee0b274055abbb18248a4e39714481f8727ce08e1caec402200"
         }
       ]
