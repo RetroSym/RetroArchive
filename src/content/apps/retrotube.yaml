@@ -10,8 +10,8 @@ author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: RetroSym/RetroTube
-version: 0.5.11
-catalogVersion: 0.5.11
+version: 0.5.12
+catalogVersion: 0.5.12
 released: 2026-12-27
 added: 2026-12-15
 featured: true
@@ -23,9 +23,9 @@ capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, User
 tested:
   - device: '808'
     status: works
-    notes: '0.5.11 on a real Nokia 808: watching a video, turning to full screen and back, and Settings > About. 0.5.10 tested on a real Nokia 808 without an account: Home, scrolling and watching in 360p, also a video that stopped with error -12017 before. Search, seeking, comments, full screen and downloads in 360p, 480p and 720p were tested in 0.5.5. Not tested in the new look: sound-only play, the volume slider and the signed-in pages.'
+    notes: '0.5.12, tried as a pre-release: the screen stays bright while a video plays. 0.5.11 on a real Nokia 808: watching a video, turning to full screen and back, and Settings > About. 0.5.10 tested on a real Nokia 808 without an account: Home, scrolling and watching in 360p, also a video that stopped with error -12017 before. Search, seeking, comments, full screen and downloads in 360p, 480p and 720p were tested in 0.5.5. Not tested in the new look: sound-only play, the volume slider and the signed-in pages.'
 installNotes:
-  - 'Install **RetroTube-0.5.11.sis** on the phone, to E: if it has one. It is self-signed: allow installs of all software in App. mgr. settings.'
+  - 'Install **RetroTube-0.5.12.sis** on the phone, to E: if it has one. It is self-signed: allow installs of all software in App. mgr. settings.'
   - 'Remove RetroTube 0.4.6 or older first: the app ID changed in 0.4.7.'
   - 'No account is needed. Optional sign-in: put your browser''s youtube.com cookies in `cookie.txt` (Netscape format) in `E:\Data\RetroTube\`, then open You > Sign in.'
 knownIssues:
@@ -45,7 +45,7 @@ description: |
 
   - Works without an account. Home shows this week's most watched videos, with Popular, Music, Trailers, Gaming, News, Sports, Comedy and Tech.
   - Swipe between Home, Subscriptions and You, with a 16:9 cover flow on top and a small player at the bottom. Search with suggestions, channels and playlists.
-  - Watch screen with Up next, Comments and About under the video, and full screen in landscape. Hold the phone upright to turn back (0.5.11).
+  - Watch screen with Up next, Comments and About under the video, and full screen in landscape. Hold the phone upright to turn back (0.5.11). The screen stays bright while a video plays (0.5.12).
   - Streams while it loads and seeks while playing. Quality picker (360p first), a lower quality by itself when graphics memory is short, sound-only background play, sleep timer.
   - Downloads to the memory card (`F:\YT`) under the video's name. It asks which resolution you want (up to 720p), shows a progress bar for each download and lets you cancel.
   - Offline mode, and search in your downloads.
