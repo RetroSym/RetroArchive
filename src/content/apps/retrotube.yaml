@@ -23,7 +23,7 @@ capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, User
 tested:
   - device: '808'
     status: works
-    notes: '0.5.12, tried as a pre-release: the screen stays bright while a video plays. 0.5.11 on a real Nokia 808: watching a video, turning to full screen and back, and Settings > About. 0.5.10 tested on a real Nokia 808 without an account: Home, scrolling and watching in 360p, also a video that stopped with error -12017 before. Search, seeking, comments, full screen and downloads in 360p, 480p and 720p were tested in 0.5.5. Not tested in the new look: sound-only play, the volume slider and the signed-in pages.'
+    notes: '0.5.12 on a real Nokia 808: the screen stays bright while a video plays. 0.5.11 on a real Nokia 808: watching a video, turning to full screen and back, and Settings > About. 0.5.10 tested on a real Nokia 808 without an account: Home, scrolling and watching in 360p, also a video that stopped with error -12017 before. Search, seeking, comments, full screen and downloads in 360p, 480p and 720p were tested in 0.5.5. Not tested in the new look: sound-only play, the volume slider and the signed-in pages.'
 installNotes:
   - 'Install **RetroTube-0.5.12.sis** on the phone, to E: if it has one. It is self-signed: allow installs of all software in App. mgr. settings.'
   - 'Remove RetroTube 0.4.6 or older first: the app ID changed in 0.4.7.'
