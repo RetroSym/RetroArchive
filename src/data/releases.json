@@ -1,6 +1,6 @@
 {
   "RetroSym/RetroSend": {
-    "fetched": "2026-12-27T14:10:19.577Z",
+    "fetched": "2026-12-27T15:00:32.652Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "RetroSym/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-27T14:10:23.836Z",
+    "fetched": "2026-12-27T15:00:36.933Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -143,31 +143,37 @@
     ]
   },
   "RetroSym/RetroTele": {
-    "fetched": "2026-12-27T14:10:21.099Z",
+    "fetched": "2026-12-27T15:00:33.969Z",
     "latest": {
-      "tag": "v0.32.1",
-      "name": "RetroTele 0.32.1: Back key label, text size in chats, login fix",
-      "published": "2026-12-27T09:56:01Z",
-      "body": "- **Back instead of Exit:** the right key now says *Back* wherever it goes back, and *Exit* only where it closes RetroTele. In calls it says *Decline* or *Hang up*.\n- **Text size inside a chat:** Options > Text size, as well as in Settings. Sizes are 15 (Normal), 13 (Small), 11 (Tiny), 9 and 8.\n- **About:** shows the version, the developer and the project page, and stays open until you press a key.\n- **Fixed: possible logout at start.** Pressing the centre key during \"Starting...\" opened the login page even when you were logged in, and asking for a new login code there could end your session. The login page now stays closed until RetroTele has started, and while you are logged in.\n\n**Tested on the Nokia N79:** the Back and Exit labels in the chat list, Archived and chats, text size 8, and opening the message box. The call labels passed the PC tests only. Not tried on other phones yet.\n\nRequires a hacked phone (Open4All) and Python for S60 1.4.5: install Python first. \"Update error\" while installing means Open4All is off: apply it in RomPatcher+ and try again. If an update over an older bundled install is refused (-30478), uninstall the app first.\n",
-      "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.32.1",
+      "tag": "v0.32.2",
+      "name": "RetroTele 0.32.2: real phone name in Telegram's device list",
+      "published": "2026-12-27T15:00:15Z",
+      "body": "- **Telegram's device list shows your real phone.** RetroTele told Telegram that every phone was a Nokia N79. It now reads the model from the phone: N79, N82, N95, N95 8GB, E71, 808 and a few others show by name, and any other Nokia shows its product code (for example \"Nokia RM-...\"). The system shows as \"Symbian S60\". If you are already logged in, the name may change only after RetroTele reconnects.\n- The message about recordings that can't be played now says \"this phone\" instead of \"the N79\".\n\nPassed the PC tests, with the firmware texts of the N79, N82 and 808. **Not run on a phone yet.**\n\nRequires a hacked phone (Open4All) and Python for S60 1.4.5: install Python first. \"Update error\" while installing means Open4All is off: apply it in RomPatcher+ and try again. If an update over an older bundled install is refused (-30478), uninstall the app first.\n",
+      "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.32.2",
       "assets": [
         {
           "name": "RetroTele.sis",
-          "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.32.1/RetroTele.sis",
-          "size": 1692584,
-          "downloads": 4,
-          "sha256": "456158307dddcba575d23d99312c225d30d0df1a8cf17d8eca8c812813da810c"
+          "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.32.2/RetroTele.sis",
+          "size": 1692936,
+          "downloads": 0,
+          "sha256": "2f9145ef8f8ba453892e936722d42291bea0a33b3fa595a9bcacfe813111fc7b"
         },
         {
           "name": "SHA256SUMS.txt",
-          "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.32.1/SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.32.2/SHA256SUMS.txt",
           "size": 80,
-          "downloads": 1,
-          "sha256": "d88f3dbb8e8755e7039918f02e66399060e7d7f547f1d542ac1ca4334949f8d1"
+          "downloads": 0,
+          "sha256": "99d8bbcd67d67a62d64421ba47bd4334a8288179364fb717311e490f24c0fbf1"
         }
       ]
     },
     "history": [
+      {
+        "tag": "v0.32.2",
+        "published": "2026-12-27T15:00:15Z",
+        "body": "- **Telegram's device list shows your real phone.** RetroTele told Telegram that every phone was a Nokia N79. It now reads the model from the phone: N79, N82, N95, N95 8GB, E71, 808 and a few others show by name, and any other Nokia shows its product code (for example \"Nokia RM-...\"). The system shows as \"Symbian S60\". If you are already logged in, the name may change only after RetroTele reconnects.\n- The message about recordings that can't be played now says \"this phone\" instead of \"the N79\".\n\nPassed the PC tests, with the firmware texts of the N79, N82 and 808. **Not run on a phone yet.**\n\nRequires a hacked phone (Open4All) and Python for S60 1.4.5: install Python first. \"Update error\" while installing means Open4All is off: apply it in RomPatcher+ and try again. If an update over an older bundled install is refused (-30478), uninstall the app first.\n",
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.32.2"
+      },
       {
         "tag": "v0.32.1",
         "published": "2026-12-27T09:56:01Z",
@@ -221,17 +227,11 @@
         "published": "2026-12-19T23:41:57Z",
         "body": "Language choice, no more 50 MB limit on downloads, and the screen stays on during transfers.\n\n- **Language:** Settings > Language. English, Russian, Ukrainian, German, Spanish, French, Portuguese and Turkish. A language is only offered if the phone's font can draw its letters.\n- **Big downloads:** files are no longer cut off at 50 MB.\n- **Screen stays on** while a file downloads or uploads (backlight and screen saver stay off). No setting needed.\n- Requires Python for S60 1.4.5: install it first. If an update over an older bundled install is refused (-30478), uninstall the app first.\n- Translations are machine-made and not yet checked by native speakers.\n",
         "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.24.1"
-      },
-      {
-        "tag": "v0.23.0",
-        "published": "2026-12-18T01:42:56Z",
-        "body": "What's new for you:\n- **Log in with a QR code.** Open Telegram on another device (Settings > Devices > Link Desktop Device) and scan the code on the phone. No code to type.\n- **No more my.telegram.org.** RetroTele now has its own built-in API key. You can still enter your own in Settings > Telegram API key.\n- **Code not arriving?** Cancel the code prompt for a menu: send the code by SMS or phone call (when Telegram offers it), or switch to QR login.\n\nRequires Python for S60 1.4.5: install it first. If the installer refuses the update (-30478), uninstall RetroTele first (your data is kept), then install again.\n",
-        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.23.0"
       }
     ]
   },
   "RetroSym/RetroTorch": {
-    "fetched": "2026-12-27T14:10:21.568Z",
+    "fetched": "2026-12-27T15:00:34.373Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -283,7 +283,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-27T14:10:20.098Z",
+    "fetched": "2026-12-27T15:00:33.053Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -369,7 +369,7 @@
     ]
   },
   "RetroSym/RetroSync": {
-    "fetched": "2026-12-27T14:10:20.641Z",
+    "fetched": "2026-12-27T15:00:33.470Z",
     "latest": {
       "tag": "v1.2.0",
       "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
@@ -446,7 +446,7 @@
     ]
   },
   "RetroSym/RetroCamKey": {
-    "fetched": "2026-12-27T14:10:18.260Z",
+    "fetched": "2026-12-27T15:00:31.337Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -480,7 +480,7 @@
     ]
   },
   "RetroSym/SymbioLink": {
-    "fetched": "2026-12-27T14:10:23.435Z",
+    "fetched": "2026-12-27T15:00:36.358Z",
     "latest": {
       "tag": "v0.7.7",
       "name": "v0.7.7",
@@ -577,7 +577,7 @@
     ]
   },
   "RetroSym/RetroBuds": {
-    "fetched": "2026-12-27T14:10:17.827Z",
+    "fetched": "2026-12-27T15:00:30.842Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -631,7 +631,7 @@
     ]
   },
   "RetroSym/RetroYTM": {
-    "fetched": "2026-12-27T14:10:22.926Z",
+    "fetched": "2026-12-27T15:00:35.885Z",
     "latest": {
       "tag": "native-v0.4.46",
       "name": "RetroYTM Native 0.4.46: screen stays bright during videos",
@@ -719,7 +719,7 @@
     ]
   },
   "RetroSym/RetroClock": {
-    "fetched": "2026-12-27T14:10:18.680Z",
+    "fetched": "2026-12-27T15:00:31.745Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroClock 0.2.6: alarms ring with sound, also when locked",
@@ -759,7 +759,7 @@
     ]
   },
   "manojanasuri16/RetroGallery": {
-    "fetched": "2026-12-27T14:10:19.063Z",
+    "fetched": "2026-12-27T15:00:32.172Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroGallery 0.2.6: new photos fast, Recently Deleted grid",
@@ -793,7 +793,7 @@
     ]
   },
   "RetroSym/RetroTube": {
-    "fetched": "2026-12-27T14:10:21.995Z",
+    "fetched": "2026-12-27T15:00:34.881Z",
     "latest": {
       "tag": "v0.5.12",
       "name": "RetroTube 0.5.12: screen stays bright during videos",
@@ -851,7 +851,7 @@
     ]
   },
   "RetroSym/symbian3-toolchain-linux": {
-    "fetched": "2026-12-27T14:10:24.250Z",
+    "fetched": "2026-12-27T15:00:37.615Z",
     "latest": {
       "tag": "v1.0.1",
       "name": "Symbian^3 toolchain for Linux 1.0.1: SDK download fallback",

@@ -9,7 +9,7 @@ category: messaging
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: RetroSym/RetroTele
-version: 0.32.1
+version: 0.32.2
 released: 2026-12-27
 added: 2026-11-22
 featured: true
@@ -43,7 +43,7 @@ installNotes:
   - 'Open RetroTele and choose an access point (Wi-Fi or packet data). RetroTele has its own built-in Telegram API key; to use your own, create one at my.telegram.org and enter it in Settings > Telegram API key.'
   - 'Log in with the QR code: on another device open Telegram > Settings > Devices > Link Desktop Device and scan it. Or use your phone number: if the code does not arrive, cancel the prompt and pick SMS, a phone call or QR.'
   - 'The first connection creates a secure key with Telegram. This takes a few seconds of 2048-bit maths on the phone.'
-  - 'Two-step verification takes roughly an hour in pure Python on the N79. Either keep RetroTele open on the charger, or use the PC helper `tools/tg2fa.py` from the repository.'
+  - 'Two-step verification takes roughly an hour in pure Python on the phone. Either keep RetroTele open on the charger, or use the PC helper `tools/tg2fa.py` from the repository.'
   - 'Data is kept in `E:\RetroTele\`. The log is `E:\retrotele_log.txt`.'
 knownIssues:
   - 'Calls are voice only.'

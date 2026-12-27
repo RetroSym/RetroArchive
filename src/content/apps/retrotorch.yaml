@@ -38,7 +38,7 @@ knownIssues:
 description: |
   > **Works on stock phones** (self-signed, only user-grantable capabilities, verified from the built files; tested on a hacked N79 only). A hacked phone ([Easy Hack Kit](/sdks/easyhackkit/), RomPatcher+ with Open4All rp+) is needed only to install on a different drive than Python for S60.
 
-  **RetroTorch** is a torch app for the **Nokia N79**, the **N82** (S60 3rd Edition FP1 and FP2; the package depends on S60 3rd Edition as a whole). On FP1 phones such as the N82 the LED torch is not available, because FP1 has no camera video light; the other lights work. Its main light is the **camera's LED flash as a steady torch**, and it can also use every other light the phone has.
+  **RetroTorch** is a torch app for **Nokia S60v3 phones** (S60 3rd Edition FP1 and FP2, for example the N82 and N79; the package depends on S60 3rd Edition as a whole). On FP1 phones such as the N82 the LED torch is not available, because FP1 has no camera video light; the other lights work. Its main light is the **camera's LED flash as a steady torch**, and it can also use every other light the phone has.
 
   ### Lights
 

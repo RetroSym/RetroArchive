@@ -32,7 +32,7 @@ knownIssues:
   - 'The stock multimedia menu may still open on some phones, because that key can be handled below the window server.'
   - 'The Camera app UID is not confirmed; the app also matches the window caption. Use *Use last app as Camera* if it does not activate.'
 description: |
-  **RetroCamKey** turns the **multimedia key** of the Nokia N79 into a second camera key. The real camera key keeps working as before.
+  **RetroCamKey** turns the **multimedia key** of Nokia S60v3 phones that have one (N79, N82) into a second camera key. The real camera key keeps working as before.
 
   - **Tap** the multimedia key to focus (a half press of the camera key).
   - **Hold** it for about 0.6 s to take the picture (adjustable from 300 to 1500 ms).

@@ -1,6 +1,6 @@
 ---
 title: Send and receive files with RetroSend
-summary: Use the LocalSend app on another device to send photos, music, files and text to and from the N79 over Wi-Fi.
+summary: Use the LocalSend app on another device to send photos, music, files and text to and from your S60v3 phone over Wi-Fi.
 order: 3
 tags: [retrosend, wifi, transfer, localsend]
 updated: 2026-11-22
@@ -70,7 +70,7 @@ To close RetroSend, use **Options > Exit**. On S60 the red key only hides the ap
 | Problem | Fix |
 |---|---|
 | Other device not found | Is LocalSend open? Is encryption off? Are both on the same Wi-Fi? Try **Scan again**, or **Enter IP address**. |
-| The phone is not found by the other device | Add the N79 in LocalSend by hand, with the IP shown on the Receive tab. |
+| The phone is not found by the other device | Add the phone in LocalSend by hand, with the IP shown on the Receive tab. |
 | "Create WLAN connection in offline mode?" | The phone is in the Offline profile. Answer Yes, or switch to the General profile. |
 | The app pauses for 1 or 2 seconds at start | The phone is starting Wi-Fi. This is normal. |
 | "Certificate expired" during install | Set the date to 2009, install, then set the date back. |
