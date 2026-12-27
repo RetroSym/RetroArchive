@@ -523,7 +523,7 @@
     ]
   },
   {
-    "repo": "manojanasuri16/RetroGallery",
+    "repo": "RetroSym/RetroGallery",
     "kind": "app",
     "linksTo": [
       "gallery-core-cpp",

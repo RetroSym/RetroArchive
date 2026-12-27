@@ -9,7 +9,7 @@ category: media
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
-repo: manojanasuri16/RetroGallery
+repo: RetroSym/RetroGallery
 version: 0.2.6
 catalogVersion: 0.2.6
 released: 2026-12-15
@@ -18,10 +18,11 @@ featured: true
 icon: retrogallery/icon.png
 files:
   - name: RetroGallery-0.2.6.sis
-    url: https://github.com/manojanasuri16/RetroGallery/releases/download/v0.2.6/RetroGallery-0.2.6.sis
+    url: https://github.com/RetroSym/RetroGallery/releases/download/v0.2.6/RetroGallery-0.2.6.sis
     kind: sis
     size: 198032
     sha256: ca4b650bdb82e6ff5ae9e0609c061911cb4fb19ef7dd6db38ae43cdec5d598d2
+devices: ['808']
 signing: self-signed
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment, ReadDeviceData, SwEvent]
 tested:
@@ -52,4 +53,4 @@ description: |
 
   - [gallery-core-cpp](https://github.com/RetroSym/gallery-core-cpp) 0.1.0: the portable C++98 core (EXIF, MP4 info, library, thumbnail cache, trash, edit maths, gestures).
 
-  Source and build notes are in the [GitHub repository](https://github.com/manojanasuri16/RetroGallery) (`native-app/`). There are no screenshots yet.
+  Source and build notes are in the [GitHub repository](https://github.com/RetroSym/RetroGallery) (`native-app/`). There are no screenshots yet.

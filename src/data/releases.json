@@ -1,6 +1,6 @@
 {
   "RetroSym/RetroSend": {
-    "fetched": "2026-12-27T17:47:59.939Z",
+    "fetched": "2026-12-27T18:55:55.054Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -95,7 +95,7 @@
     ]
   },
   "RetroSym/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-27T17:48:04.065Z",
+    "fetched": "2026-12-27T18:55:58.748Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -143,7 +143,7 @@
     ]
   },
   "RetroSym/RetroTele": {
-    "fetched": "2026-12-27T17:48:01.279Z",
+    "fetched": "2026-12-27T18:55:56.400Z",
     "latest": {
       "tag": "v0.32.2",
       "name": "RetroTele 0.32.2: real phone name in Telegram's device list",
@@ -155,14 +155,14 @@
           "name": "RetroTele.sis",
           "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.32.2/RetroTele.sis",
           "size": 1692936,
-          "downloads": 1,
+          "downloads": 3,
           "sha256": "2f9145ef8f8ba453892e936722d42291bea0a33b3fa595a9bcacfe813111fc7b"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.32.2/SHA256SUMS.txt",
           "size": 80,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "99d8bbcd67d67a62d64421ba47bd4334a8288179364fb717311e490f24c0fbf1"
         }
       ]
@@ -231,7 +231,7 @@
     ]
   },
   "RetroSym/RetroTorch": {
-    "fetched": "2026-12-27T17:48:01.868Z",
+    "fetched": "2026-12-27T18:55:56.779Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -283,7 +283,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-27T17:48:00.365Z",
+    "fetched": "2026-12-27T18:54:26.002Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -369,7 +369,7 @@
     ]
   },
   "RetroSym/RetroSync": {
-    "fetched": "2026-12-27T17:48:00.819Z",
+    "fetched": "2026-12-27T18:55:55.968Z",
     "latest": {
       "tag": "v1.2.0",
       "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
@@ -446,7 +446,7 @@
     ]
   },
   "RetroSym/RetroCamKey": {
-    "fetched": "2026-12-27T17:47:58.652Z",
+    "fetched": "2026-12-27T18:55:53.784Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -480,7 +480,7 @@
     ]
   },
   "RetroSym/SymbioLink": {
-    "fetched": "2026-12-27T17:48:03.651Z",
+    "fetched": "2026-12-27T18:55:58.378Z",
     "latest": {
       "tag": "v0.7.7",
       "name": "v0.7.7",
@@ -577,7 +577,7 @@
     ]
   },
   "RetroSym/RetroBuds": {
-    "fetched": "2026-12-27T17:47:58.219Z",
+    "fetched": "2026-12-27T18:55:53.360Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -631,7 +631,7 @@
     ]
   },
   "RetroSym/RetroYTM": {
-    "fetched": "2026-12-27T17:48:03.221Z",
+    "fetched": "2026-12-27T18:55:57.920Z",
     "latest": {
       "tag": "native-v0.4.46",
       "name": "RetroYTM Native 0.4.46: screen stays bright during videos",
@@ -643,14 +643,14 @@
           "name": "RetroYTM-Native-0.4.46.sis",
           "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.4.46/RetroYTM-Native-0.4.46.sis",
           "size": 945184,
-          "downloads": 4,
+          "downloads": 8,
           "sha256": "24dd60a869f13d8b6e29692fbee4fd0cf506bfa7f53ea15c83521f5c9cfc52d3"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.4.46/SHA256SUMS.txt",
           "size": 93,
-          "downloads": 2,
+          "downloads": 4,
           "sha256": "2bc9e388796b31078f4c417baf4dc2ed7be0909980c1afc9484dcee7970a5657"
         }
       ]
@@ -719,7 +719,7 @@
     ]
   },
   "RetroSym/RetroClock": {
-    "fetched": "2026-12-27T17:47:59.082Z",
+    "fetched": "2026-12-27T18:55:54.202Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroClock 0.2.6: alarms ring with sound, also when locked",
@@ -758,42 +758,8 @@
       }
     ]
   },
-  "manojanasuri16/RetroGallery": {
-    "fetched": "2026-12-27T17:47:59.489Z",
-    "latest": {
-      "tag": "v0.2.6",
-      "name": "RetroGallery 0.2.6: new photos fast, Recently Deleted grid",
-      "published": "2026-12-15T08:51:25Z",
-      "body": "Fixes for the Nokia 808.\n\n- New photos show within a few seconds of opening the app (a quick look at the camera folders runs before the full scan, which used to take a minute or two).\n- Coming back from another app is instant: the library and the open photo are kept when nothing changed.\n- Recently Deleted is now a thumbnail grid like the main gallery, with the days left on each picture; tap to pick, then Recover or Delete.\n- The options sheet in the viewer dims the open photo behind it.\n- Videos keep a film tile with their length; the phone has no way for apps to grab a video frame.\n\nInstall: open the .sis on the phone (it is self-signed; allow all software). Requires a Nokia 808 PureView. No Python needed.\n",
-      "url": "https://github.com/manojanasuri16/RetroGallery/releases/tag/v0.2.6",
-      "assets": [
-        {
-          "name": "RetroGallery-0.2.6.sis",
-          "url": "https://github.com/manojanasuri16/RetroGallery/releases/download/v0.2.6/RetroGallery-0.2.6.sis",
-          "size": 198032,
-          "downloads": 0,
-          "sha256": "ca4b650bdb82e6ff5ae9e0609c061911cb4fb19ef7dd6db38ae43cdec5d598d2"
-        },
-        {
-          "name": "SHA256SUMS.txt",
-          "url": "https://github.com/manojanasuri16/RetroGallery/releases/download/v0.2.6/SHA256SUMS.txt",
-          "size": 89,
-          "downloads": 0,
-          "sha256": "f8a6a62392996e550a5b808ce6062eb6afa173c7e27335b4e6ba8487bc1e9b0d"
-        }
-      ]
-    },
-    "history": [
-      {
-        "tag": "v0.2.6",
-        "published": "2026-12-15T08:51:25Z",
-        "body": "Fixes for the Nokia 808.\n\n- New photos show within a few seconds of opening the app (a quick look at the camera folders runs before the full scan, which used to take a minute or two).\n- Coming back from another app is instant: the library and the open photo are kept when nothing changed.\n- Recently Deleted is now a thumbnail grid like the main gallery, with the days left on each picture; tap to pick, then Recover or Delete.\n- The options sheet in the viewer dims the open photo behind it.\n- Videos keep a film tile with their length; the phone has no way for apps to grab a video frame.\n\nInstall: open the .sis on the phone (it is self-signed; allow all software). Requires a Nokia 808 PureView. No Python needed.\n",
-        "url": "https://github.com/manojanasuri16/RetroGallery/releases/tag/v0.2.6"
-      }
-    ]
-  },
   "RetroSym/RetroTube": {
-    "fetched": "2026-12-27T17:48:02.293Z",
+    "fetched": "2026-12-27T18:55:57.181Z",
     "latest": {
       "tag": "v0.5.12",
       "name": "RetroTube 0.5.12: screen stays bright during videos",
@@ -805,14 +771,14 @@
           "name": "RetroTube-0.5.12.sis",
           "url": "https://github.com/RetroSym/RetroTube/releases/download/v0.5.12/RetroTube-0.5.12.sis",
           "size": 572612,
-          "downloads": 3,
+          "downloads": 6,
           "sha256": "ce4f808672b5e290ca8fcc7969b6fd24b4038c50f8dd4c42a008c1b70207fe9d"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/RetroSym/RetroTube/releases/download/v0.5.12/SHA256SUMS.txt",
           "size": 87,
-          "downloads": 1,
+          "downloads": 2,
           "sha256": "536b02ce41a01662de727a712c9ad1e5515763f2568a43a08ce61f53ed1b6e3c"
         }
       ]
@@ -851,7 +817,7 @@
     ]
   },
   "RetroSym/symbian3-toolchain-linux": {
-    "fetched": "2026-12-27T17:48:04.495Z",
+    "fetched": "2026-12-27T18:55:59.128Z",
     "latest": {
       "tag": "v1.0.1",
       "name": "Symbian^3 toolchain for Linux 1.0.1: SDK download fallback",
@@ -887,6 +853,40 @@
         "published": "2026-12-26T06:29:02Z",
         "body": "Ready-built toolchain for Symbian^3 phones, for x86_64 Linux. No need to build GCC yourself.\n\n**In the download**\n- GCC 12.1 and binutils 2.35\n- the full C++17 standard library\n- the Symbian host tools (`elf2e32`, `rcomp`, `bmconv`, `mifconv` and others)\n- the setup scripts, example and phone tests\n\n**Not in the download:** Nokia's Symbian^3 SDK. `fetch-sdk.sh` gets it from archive.org (866 MB).\n\n**Set up**\n\n    tar xf symbian3-toolchain-linux-1.0.0-x86_64.tar.xz && cd symbian3-toolchain-linux-1.0.0-x86_64\n    sh scripts/fetch-sdk.sh\n    sh scripts/install-sdk.sh\n\nNeeds glibc 2.38 or newer, about 4 GB of disk, and make, perl, python3, unshield, unzip, curl and patch.\n\nTested on a Nokia 808. The N8, C7 and E7 run Symbian^3 too, but have not been tried. Licences are listed in `THIRD-PARTY.md`; the files from GCC4Symbian are for non-commercial use.\n",
         "url": "https://github.com/RetroSym/symbian3-toolchain-linux/releases/tag/v1.0.0"
+      }
+    ]
+  },
+  "RetroSym/RetroGallery": {
+    "fetched": "2026-12-27T18:55:54.618Z",
+    "latest": {
+      "tag": "v0.2.6",
+      "name": "RetroGallery 0.2.6: new photos fast, Recently Deleted grid",
+      "published": "2026-12-15T08:51:25Z",
+      "body": "Fixes for the Nokia 808.\n\n- New photos show within a few seconds of opening the app (a quick look at the camera folders runs before the full scan, which used to take a minute or two).\n- Coming back from another app is instant: the library and the open photo are kept when nothing changed.\n- Recently Deleted is now a thumbnail grid like the main gallery, with the days left on each picture; tap to pick, then Recover or Delete.\n- The options sheet in the viewer dims the open photo behind it.\n- Videos keep a film tile with their length; the phone has no way for apps to grab a video frame.\n\nInstall: open the .sis on the phone (it is self-signed; allow all software). Requires a Nokia 808 PureView. No Python needed.\n",
+      "url": "https://github.com/RetroSym/RetroGallery/releases/tag/v0.2.6",
+      "assets": [
+        {
+          "name": "RetroGallery-0.2.6.sis",
+          "url": "https://github.com/RetroSym/RetroGallery/releases/download/v0.2.6/RetroGallery-0.2.6.sis",
+          "size": 198032,
+          "downloads": 0,
+          "sha256": "ca4b650bdb82e6ff5ae9e0609c061911cb4fb19ef7dd6db38ae43cdec5d598d2"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroGallery/releases/download/v0.2.6/SHA256SUMS.txt",
+          "size": 89,
+          "downloads": 0,
+          "sha256": "f8a6a62392996e550a5b808ce6062eb6afa173c7e27335b4e6ba8487bc1e9b0d"
+        }
+      ]
+    },
+    "history": [
+      {
+        "tag": "v0.2.6",
+        "published": "2026-12-15T08:51:25Z",
+        "body": "Fixes for the Nokia 808.\n\n- New photos show within a few seconds of opening the app (a quick look at the camera folders runs before the full scan, which used to take a minute or two).\n- Coming back from another app is instant: the library and the open photo are kept when nothing changed.\n- Recently Deleted is now a thumbnail grid like the main gallery, with the days left on each picture; tap to pick, then Recover or Delete.\n- The options sheet in the viewer dims the open photo behind it.\n- Videos keep a film tile with their length; the phone has no way for apps to grab a video frame.\n\nInstall: open the .sis on the phone (it is self-signed; allow all software). Requires a Nokia 808 PureView. No Python needed.\n",
+        "url": "https://github.com/RetroSym/RetroGallery/releases/tag/v0.2.6"
       }
     ]
   }
