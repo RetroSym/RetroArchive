@@ -579,7 +579,8 @@
     "kind": "app",
     "linksTo": [
       "ytm-core-cpp",
-      "retrotls-s60"
+      "retrotls-s60",
+      "belle-gles2-ui"
     ],
     "linkedFrom": [
       "RetroArchive:src/content/apps/retrotube.yaml"
@@ -594,6 +595,7 @@
     ],
     "linkedFrom": [
       "src/data/opensource.json",
+      "src/content/apps/retrotube.yaml",
       "src/content/apps/retroytm-native.yaml",
       "RetroSym/RetroYTM README.md"
     ]
