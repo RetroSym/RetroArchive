@@ -29,7 +29,7 @@ async function fetchRepo(repo) {
   if (!res.ok) throw new Error(`${repo}: HTTP ${res.status}`);
   const list = (await res.json()).filter((r) => !r.draft);
   if (!list.length) return null;
-  const r = list[0];
+  const r = list.find((x) => !x.prerelease) || list[0];     // a pre-release never replaces the stable download
   return {
     fetched: new Date().toISOString(),
     latest: {
