@@ -32,6 +32,7 @@ knownIssues:
   - 'Unofficial hobby client for personal use, not made or endorsed by YouTube. It can stop working when YouTube changes.'
   - 'Needs a 360x640 touch screen. Non-touch phones such as the N79 and N82 cannot use it.'
   - 'Versions before 0.5.10 could stop with "The phone cannot play this video (-12017)" when graphics memory was short. 0.5.10 uses less of it and goes on in a lower quality if a video still does not fit.'
+  - 'If error -12017 comes back, restart the phone. On a Nokia 808 that had been on for about 23 hours, a restart brought graphics memory in use down from 117 MB to 41 MB. What fills it is not known. Downloaded videos cannot switch to a lower quality by themselves.'
   - 'On phones with less than 64 MB of graphics memory it uses smaller pictures. That mode has not been tried on such a phone yet.'
   - 'Streaming plays in short pieces, so expect a brief pause when one piece hands over to the next.'
   - 'The turn to full screen pauses the picture for about 0.7 seconds.'
