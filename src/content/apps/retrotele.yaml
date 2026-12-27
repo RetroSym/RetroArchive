@@ -9,7 +9,7 @@ category: messaging
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: RetroSym/RetroTele
-version: 0.30.0
+version: 0.32.1
 released: 2026-12-27
 added: 2026-11-22
 featured: true
@@ -20,6 +20,10 @@ signing: needs-hack
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment]
 devices: [n79, n82]
 tested:
+  - device: n79
+    status: works
+    date: 2026-12-27
+    notes: 'Tested on a real Nokia N79 (0.32.1): text size 8, the Back and Exit labels in the chat list, Archived and chats, opening the message box inside a chat, and About.'
   - device: n79
     status: works
     date: 2026-12-25
@@ -71,6 +75,7 @@ description: |
   - **Typing indicator** both ways: the other person's typing shows in the chat header and in the chat list row, with labels for recording audio or video and sending files. Message times use the phone's own time zone.
   - **Copy text** from the message menu, then Paste it in the message box.
   - **Type inside the chat**: the conversation stays on screen while you write in the bar at the bottom; the centre key sends.
+  - **Text size**: Settings or Options in a chat > *Text size* sets the message text to 15 (Normal), 13 (Small), 11 (Tiny), 9 or 8, so more of a chat fits on the screen.
   - **Choose your network**: Options > *Connection* sets a first choice (for example Wi-Fi) and a backup (for example SIM internet, which can cost mobile data).
   - Write messages, reply to a message, **edit**, **delete** (for you or for everyone) and **forward**.
   - **Pictures** show a preview in the chat, and can be viewed full screen.
