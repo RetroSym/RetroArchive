@@ -266,8 +266,8 @@
     {
       "name": "pys60-toolbox",
       "repo": "RetroSym/pys60-toolbox",
-      "tagline": "PyS60 toolbox: memory-card install fix, Python 2.2 checkers and Python for S60 2.0 helpers",
-      "purpose": "rscfix, a tiny installer-run program that lets a PyS60 app work when installed on the memory card, two checkers that catch Python 2.2 syntax and integer traps, notes on Python 2.2 and PyS60, and for Python for S60 2.0 (Python 2.5): a JSON module without recursion, a streaming AAC-in-MP4 to ADTS converter with HLS packed-audio helpers, and a Python 2.5 source checker.",
+      "tagline": "PyS60 toolbox: memory-card install fix, Back on the right softkey, Python 2.2 checkers and Python for S60 2.0 helpers",
+      "purpose": "rscfix, a tiny installer-run program that lets a PyS60 app work when installed on the memory card, softkey, a native module that changes the right softkey text (Python for S60 1.4.5 always writes Exit), two checkers that catch Python 2.2 syntax and integer traps, notes on Python 2.2 and PyS60, and for Python for S60 2.0 (Python 2.5): a JSON module without recursion, a streaming AAC-in-MP4 to ADTS converter with HLS packed-audio helpers, and a Python 2.5 source checker.",
       "language": "Symbian C++ and Python",
       "license": "MIT",
       "usedBy": [
@@ -280,6 +280,10 @@
         {
           "level": "n79",
           "text": "rscfix verified on a N79 with the app on the memory card; shipped in RetroSend, RetroTorch and RetroTele. The rebuild from this layout compiles but was not re-installed on a phone."
+        },
+        {
+          "level": "n79",
+          "text": "softkey: the same function shows Back and Exit on a N79 inside RetroTele 0.32.1. The version in this repo compiles with the FP1 and FP2 SDKs but was not loaded on a phone."
         },
         {
           "level": "808",
