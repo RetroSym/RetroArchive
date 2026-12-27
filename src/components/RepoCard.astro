@@ -3,7 +3,7 @@ import { url } from '../lib/url';
 const { r, apps = {} } = Astro.props;
 const lvl: Record<string, string> = { n79: 'On N79', '808': 'On 808', pc: 'On PC', none: 'Limits' };
 ---
-<li class="card repo">
+<li class="card repo" id={r.name}>
   <div class="card-main one">
     <div>
       <h3><a href={`https://github.com/${r.repo}`} rel="noopener">{r.name}</a></h3>
