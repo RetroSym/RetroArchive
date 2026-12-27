@@ -9,8 +9,8 @@ category: messaging
 author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 repo: RetroSym/RetroTele
-version: 0.29.0
-released: 2026-12-25
+version: 0.30.0
+released: 2026-12-27
 added: 2026-11-22
 featured: true
 icon: retrotele/icon.png
@@ -56,7 +56,7 @@ knownIssues:
 description: |
   > **Needs a hacked phone.** `RetroTele.sis` includes call helpers with the MultimediaDD, ReadDeviceData and WriteDeviceData capabilities, which a self-signed package cannot get on a stock phone. Use the [Easy Hack Kit](/sdks/easyhackkit/) (RomPatcher+ with **Open4All rp+** ticked) before installing. Without it: "Update error" or "requested application access not granted".
 
-  **RetroTele** is a small Telegram client for Nokia S60 3rd Edition phones, written for S60v3 phones (tested on the Nokia N79, N82 and E72), in Python for S60 1.4.5.
+  **RetroTele** is a small Telegram client for Nokia S60 3rd Edition phones, written for S60v3 phones (tested on the Nokia N79, N82, E72, E71 and N95), in Python for S60 1.4.5.
 
   Modern Telegram apps need Qt Quick, which S60 3rd Edition does not have. RetroTele speaks Telegram's MTProto 2.0 protocol itself, so it needs no PC, bridge or proxy. The crypto is pure Python 2.2, with an optional native module that makes it much faster.
 
@@ -70,6 +70,8 @@ description: |
   - **Reactions**: select a message > React, scroll the emoji strip with left/right and press Select; the last slot removes your reaction. The chips under the bubble appear at once and update live.
   - **Typing indicator** both ways: the other person's typing shows in the chat header and in the chat list row, with labels for recording audio or video and sending files. Message times use the phone's own time zone.
   - **Copy text** from the message menu, then Paste it in the message box.
+  - **Type inside the chat**: the conversation stays on screen while you write in the bar at the bottom; the centre key sends.
+  - **Choose your network**: Options > *Connection* sets a first choice (for example Wi-Fi) and a backup (for example SIM internet, which can cost mobile data).
   - Write messages, reply to a message, **edit**, **delete** (for you or for everyone) and **forward**.
   - **Pictures** show a preview in the chat, and can be viewed full screen.
   - **Music and audio files** (MP3, M4A, AAC, AMR, WAV) can be played with a play/pause button and a position bar.
