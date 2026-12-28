@@ -77,7 +77,7 @@ description: |
 
   ### Reusable parts of this app
 
-  - [ytm-core-cpp](https://github.com/RetroSym/ytm-core-cpp) 0.4.1: the portable C++98 core (API parsers, song to video matching, MP4 joining, JSON, HLS, ID3, romanisation).
+  - [ytm-core-cpp](https://github.com/RetroSym/ytm-core-cpp) 0.4.2: the portable C++98 core (API parsers, song to video matching, MP4 joining, JSON, HLS, ID3, romanisation).
   - [audio-decoders-cpp](https://github.com/RetroSym/audio-decoders-cpp) 0.2.0: the FLAC, MP3, Ogg Vorbis and Opus decoders, resampler, tag readers and the file quality probe.
   - [belle-gles2-ui](https://github.com/RetroSym/belle-gles2-ui) 0.1.1: the OpenGL ES 2.0 painter behind the new look, with a cover flow demo.
   - [retrotls-s60](https://github.com/RetroSym/retrotls-s60): HTTPS/TLS.
