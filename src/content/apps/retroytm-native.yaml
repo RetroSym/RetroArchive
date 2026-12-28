@@ -1,6 +1,6 @@
 name: RetroYTM
-tagline: 'Music client for the Nokia 808 with a smooth cover flow: your phone music, streaming and music videos'
-summary: 'Native music player for the Nokia 808 with a cover flow: plays phone music offline, streams songs and music videos and can download them. No relay, no Python needed. Nokia 808 only. Unofficial.'
+tagline: 'Music client for the Nokia 808 with a smooth cover flow or a classic Symbian look: your phone music, streaming and music videos'
+summary: 'Native music player for the Nokia 808, with a cover flow or a classic Symbian look: plays phone music offline, streams songs and music videos and can download them. No relay, no Python needed. Nokia 808 only. Unofficial.'
 kind: app
 source: mine
 platform: symbian
@@ -10,22 +10,22 @@ author: Manoj Anasuri
 authorUrl: https://github.com/manojanasuri16
 license: MIT
 repo: RetroSym/RetroYTM
-version: 0.4.46
-catalogVersion: 0.4.46
-released: 2026-12-27
+version: 0.4.59
+catalogVersion: 0.4.59
+released: 2026-12-28
 added: 2026-12-13
 featured: true
 icon: retroytm-native/icon.png
-screenshots: [retroytm-native/1.jpg, retroytm-native/6.jpg, retroytm-native/2.jpg, retroytm-native/3.jpg, retroytm-native/4.jpg, retroytm-native/5.jpg]
+screenshots: [retroytm-native/1.jpg, retroytm-native/6.jpg, retroytm-native/7.jpg, retroytm-native/2.jpg, retroytm-native/3.jpg, retroytm-native/4.jpg, retroytm-native/5.jpg, retroytm-native/8.jpg]
 devices: ['808']
 signing: self-signed
 capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment, ReadDeviceData, SwEvent]
 tested:
   - device: '808'
     status: works
-    notes: 'Plays local and streamed songs on a real Nokia 808 (owner''s phone, tested 2026-12-13 to 2026-12-14): next track, seek, pause, playback while backgrounded, hardware volume keys, Bluetooth earbud taps, downloads to a chosen folder, On this phone sections, local covers, sort chips and multi-select download (0.2.15, tested 2026-12-14) and landscape rotation (0.2.16, tested on the 808 on 2026-12-14). Version 0.2.33 (hi-res FLAC, OMTP headset fix) was tested on the 808 by the owner on 2026-12-23 and works. Versions 0.2.41 to 0.2.45 on 2026-12-25: the Song / Video switch, videos starting from the beginning, and the video bar that keeps playing and opens again. Version 0.4.38 on 2026-12-26: the new look in portrait and landscape, every library tile offline and online, song and video playback, video downloads, saved videos offline, and pausing while a video loads. Version 0.4.41 on 2026-12-27: the Hi-Res button in the cover flow (portrait only), and a saved video after a restart of the phone. Version 0.4.42 on 2026-12-27: the Library button from the Hi-Res cover flow and from the online page. Version 0.4.45 on 2026-12-27: starting with Screen rotation set to Landscape and to Auto, and Settings > About. Version 0.4.46 on 2026-12-27: the screen stays bright while a video plays. The older interface that other screen sizes use was not tested again since 0.4.'
+    notes: 'Plays local and streamed songs on a real Nokia 808 (owner''s phone, tested 2026-12-13 to 2026-12-14): next track, seek, pause, playback while backgrounded, hardware volume keys, Bluetooth earbud taps, downloads to a chosen folder, On this phone sections, local covers, sort chips and multi-select download (0.2.15, tested 2026-12-14) and landscape rotation (0.2.16, tested on the 808 on 2026-12-14). Version 0.2.33 (hi-res FLAC, OMTP headset fix) was tested on the 808 by the owner on 2026-12-23 and works. Versions 0.2.41 to 0.2.45 on 2026-12-25: the Song / Video switch, videos starting from the beginning, and the video bar that keeps playing and opens again. Version 0.4.38 on 2026-12-26: the new look in portrait and landscape, every library tile offline and online, song and video playback, video downloads, saved videos offline, and pausing while a video loads. Version 0.4.41 on 2026-12-27: the Hi-Res button in the cover flow (portrait only), and a saved video after a restart of the phone. Version 0.4.42 on 2026-12-27: the Library button from the Hi-Res cover flow and from the online page. Version 0.4.45 on 2026-12-27: starting with Screen rotation set to Landscape and to Auto, and Settings > About. Version 0.4.46 on 2026-12-27: the screen stays bright while a video plays. Version 0.4.57 on 2026-12-28: the interface question, Symbian Classic on a dark theme upright and in landscape, and a video going on after another app was in front. Version 0.4.59 on 2026-12-28: the full-screen video controls, search keyboard and volume message of Symbian Classic. Not tested in Classic: light themes, an incoming call and headset buttons. The older interface that other screen sizes use was not tested again since 0.4.'
 installNotes:
-  - 'Install **RetroYTM-Native-0.4.46.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
+  - 'Install **RetroYTM-Native-0.4.59.sis** on the phone (the 808 refuses silent installs from a PC). It is self-signed: allow installs of all software in App. mgr. settings. No Python runtime is needed.'
   - 'Open C (pips.sis) is built into the 808. On another phone, if the install complains about a missing component, install [pips.sis](https://github.com/manojanasuri16/RetroArchive-vault/releases/download/pys60-2.0.0-runtime/pips.sis) first (see the [Python for S60 2.0.0 page](/sdks/pys60-2-runtime/)).'
 knownIssues:
   - 'Unofficial hobby client for personal use, not made or endorsed by the music service. It can stop working when the service changes.'
@@ -34,12 +34,16 @@ knownIssues:
   - 'Sometimes the music service answers "Sign in to confirm you''re not a bot" and online songs show Cannot play for a while. It happens less since 0.2.38 but is not gone: tap the song again. Songs already cached or on the phone still play.'
   - 'Music videos need a connection unless you downloaded them, and work for online songs only, not for music files on the phone. Some songs have no video.'
   - 'A video can stop with "Too little graphics memory free (-12017)". Something on the phone fills that memory over many hours of use, and the cause is not known yet. Restart the phone and the video plays again.'
+  - 'A video that was paused when you opened another app is black when you come back, until you press Play.'
   - 'With Wi-Fi on, Bluetooth earbuds can have short audio gaps (a phone radio issue, not the app). Turn Wi-Fi off while listening to music on the phone.'
 description: |
   **RetroYTM Native** is a fully native music client for the **Nokia 808 PureView**: C++, no Python, no relay. It is built for speed: kinetic scrolling, cached artwork and an instant-feeling UI.
 
   ### Features
 
+  - Two interfaces (0.4.57): on first start the app asks for **Modern** (the cover flow look) or **Symbian Classic**, made of the phone's own lists, menus and settings pages in the phone's theme. Both share the same music, downloads, likes and settings. Change it in Settings > Display > Interface.
+  - Symbian Classic has no cover flow, mini player or volume slider (use the volume keys). Tap a full-screen video for pause, a seek bar and the small picture, or double tap a side to jump 10 seconds (0.4.59).
+  - Faster start (0.4.47), and a video goes on after you open another app and come back (0.4.57).
   - New look (0.4): cover flow, album pages in the colours of the cover and a player that slides up, drawn by the phone's graphics chip. Inspired by the Symbian player Overflow.
   - Library button (0.4): one tap from the cover flow to a page of tiles (Songs, Videos, Albums, Artists, Playlists, Hi-Res, Downloads, Folders, Languages) and back. An Offline / Online switch sits next to it.
   - Hi-Res button (0.4.41) in the offline cover flow: it turns gold and the covers change to your hi-res music. An album has one cover, a mix by many artists has one cover per song. Tap it again for all music.
