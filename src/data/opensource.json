@@ -239,6 +239,29 @@
       ]
     },
     {
+      "name": "tremor-symbian-s60",
+      "repo": "RetroSym/tremor-symbian-s60",
+      "tagline": "Tremor (integer Ogg Vorbis decoder) for Symbian S60 3rd Edition",
+      "purpose": "Build scripts that turn unpatched Tremor and libogg into one static library (tremor.lib) with GCC 14.2 or GCCE 3.4.3, a small wrapper that plays an Ogg Vorbis file from memory, a PC test and the raw benchmark logs. Useful for games and players whose music is already Ogg Vorbis.",
+      "language": "C (shell build scripts)",
+      "license": "MIT",
+      "usedBy": [],
+      "status": [
+        {
+          "level": "n79",
+          "text": "Decoding ran on a real N79 with the right output: 44.1 kHz stereo at 91 kbit/s takes about 8 % of the CPU. Live playback through the audio output was not tested."
+        },
+        {
+          "level": "pc",
+          "text": "The host test passes: samples differ from ffmpeg's by at most 1."
+        },
+        {
+          "level": "none",
+          "text": "Other S60 3rd Edition phones untested."
+        }
+      ]
+    },
+    {
       "name": "symbian-s60v3-media-notes",
       "repo": "RetroSym/symbian-s60v3-media-notes",
       "tagline": "Camera, H.264 and VoIP audio findings for the Nokia N79",
