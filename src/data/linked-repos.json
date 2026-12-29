@@ -9,18 +9,21 @@
       "opus-symbian-s60",
       "pys60-toolbox",
       "site:https://retrosym.github.io/RetroArchive/",
+      "sticker-decoder-cpp",
       "symbian-s60v3-media-notes",
       "symbian-unlock-guide",
       "telegram-call-engine-c",
       "telegram-call7-c"
     ],
     "linkedFrom": [
+      "RetroArchive:src/content/apps/retrotele-symbian3.yaml",
       "RetroArchive:src/content/apps/retrotele.yaml",
       "RetroSend:README.md",
       "RetroTorch:README.md",
       "mtproto-py22:README.md",
       "opus-symbian-s60:README.md",
       "pys60-toolbox:README.md",
+      "sticker-decoder-cpp:README.md",
       "symbian-s60v3-media-notes:README.md",
       "symbian-s60v3-toolchain:README.md",
       "telegram-call-engine-c:README.md",
@@ -598,6 +601,19 @@
       "src/content/apps/retrotube.yaml",
       "src/content/apps/retroytm-native.yaml",
       "RetroSym/RetroYTM README.md"
+    ]
+  },
+  {
+    "repo": "RetroSym/sticker-decoder-cpp",
+    "kind": "library",
+    "linksTo": [
+      "RetroTele",
+      "symbian3-toolchain-linux"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/data/opensource.json",
+      "RetroArchive:src/content/apps/retrotele-symbian3.yaml",
+      "RetroTele:README.md"
     ]
   }
 ]

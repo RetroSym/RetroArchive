@@ -537,6 +537,27 @@
           "text": "Not tested on other phones. It has no PC tests."
         }
       ]
+    },
+    {
+      "name": "sticker-decoder-cpp",
+      "repo": "RetroSym/sticker-decoder-cpp",
+      "tagline": "Telegram stickers (WebP, .tgs, .webm) to plain pictures, for Symbian^3 and PC",
+      "purpose": "The sticker converter of RetroTele: one C++ function that turns still, animated and video Telegram stickers into a simple file of pictures that needs no decoder to play. Uses rlottie, libvpx and libwebp. Comes with a PC tool, tests and a Symbian example that converts in a process of its own.",
+      "language": "C++17",
+      "license": "MIT",
+      "usedBy": [
+        "retrotele-symbian3"
+      ],
+      "status": [
+        {
+          "level": "n79",
+          "text": "All three kinds of stickers ran on a real Nokia 808 inside RetroTele 0.38.0"
+        },
+        {
+          "level": "pc",
+          "text": "Conversion tests for WebP, .tgs and .webm pass"
+        }
+      ]
     }
   ]
 }

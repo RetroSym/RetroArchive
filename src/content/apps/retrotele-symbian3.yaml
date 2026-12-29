@@ -58,3 +58,5 @@ description: |
   - The phone's graphics chip draws the screens. Without one the processor draws them.
 
   The source is on [GitHub](https://github.com/RetroSym/RetroTele) (branch s3-android).
+
+  **Reusable parts of this app** (on the [Open source](/opensource/) page): the [sticker converter](https://github.com/RetroSym/sticker-decoder-cpp), the [audio decoders](https://github.com/RetroSym/audio-decoders-cpp) and the [call engine](https://github.com/RetroSym/telegram-call-engine-c).
