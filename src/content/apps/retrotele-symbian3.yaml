@@ -1,0 +1,60 @@
+name: RetroTele for Symbian^3
+tagline: "Telegram for Symbian^3, Anna and Belle touch phones, with the look of Telegram for Android"
+summary: 'A Telegram client for Symbian^3, Anna and Belle touch phones with stickers, media, voice and video calls. Pre-release, tested on the Nokia 808 only. Needs a hacked phone (Open4All) and Python for S60 2.0.0 installed first.'
+kind: app
+source: mine
+platform: symbian
+runtime: pys60
+category: messaging
+author: Manoj Anasuri
+authorUrl: https://github.com/manojanasuri16
+homepage: https://github.com/RetroSym/RetroTele
+version: 0.38.0
+released: 2026-12-29
+added: 2026-12-29
+featured: true
+icon: retrotele/icon.png
+screenshots: [retrotele-symbian3/chat.jpg, retrotele-symbian3/emoji.jpg, retrotele-symbian3/stickers.jpg]
+files:
+  - name: RetroTele-Symbian3-0.38.0.sis
+    url: https://github.com/RetroSym/RetroTele/releases/download/s3-v0.38.0/RetroTele-Symbian3-0.38.0.sis
+    kind: sis
+    size: 4324004
+    sha256: c130412f2c42e48072a7a72835114ea11a316f460bf08969ecfeb0092f461b8e
+requires: [pys60-2-runtime]
+signing: needs-hack
+capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment]
+devices: ['808']
+tested:
+  - device: '808'
+    status: works
+    notes: 'Tested on a real Nokia 808 with 0.38.0: chats, stickers, the in-chat camera, pictures, downloads and the light theme. Lists move at 60 to 61 frames a second. Voice and video calls were last tested in 0.36.1.'
+installNotes:
+  - '**Needs a hacked phone** with **Open4All** on. The call helpers use MultimediaDD, ReadDeviceData and WriteDeviceData, which a self-signed package cannot get otherwise.'
+  - 'Install [Python for S60 2.0.0](/sdks/pys60-2-runtime/) first: pips.sis, then Python_2.0.0.sis.'
+  - 'If *RetroTele S^3* 0.35.0 is installed, uninstall it first. Your login is kept.'
+  - 'Install **RetroTele-Symbian3-0.38.0.sis** on the drive you like.'
+  - 'Sign in with the QR code: on another device open Telegram > Settings > Devices > Link Desktop Device and scan it.'
+knownIssues:
+  - 'Pre-release. Tested on the Nokia 808 only. It is made for the N8, C7, C6-01, E7, E6, X7, 500, 603, 700 and 701 too, but has not run on them yet.'
+  - 'One account.'
+  - 'An animated or video sticker takes one to four seconds the first time.'
+  - 'Without a usable graphics chip, stickers show as their emoji.'
+  - 'Not tested yet: incoming calls, adding or removing sticker packs, saving changes to the profile, privacy, folders or devices, reactions, forum topics.'
+description: |
+  > **Needs a hacked phone** (Open4All on) and [Python for S60 2.0.0](/sdks/pys60-2-runtime/).
+
+  **RetroTele** for touch phones looks and works like Telegram for Android. It speaks Telegram's own protocol, so it needs no PC, bridge or proxy. For S60v3 phones with keys there is the [S60v3 version](/apps/retrotele/).
+
+  ### Features
+
+  - Chat list with folder tabs, badges, a side menu and search. Dark and light theme.
+  - **Stickers**: still, animated and video ones, recent ones, favourites, your packs, trending packs and a search.
+  - A **camera** in the chat for photos and videos, a gallery to pick from, and round video messages.
+  - **Voice and video calls** with the front and rear camera.
+  - Voice messages and music play in the chat: MP3, M4A, AAC, WMA, WAV, FLAC, Ogg Vorbis and Opus. Videos open full screen inside the app.
+  - Picture viewer with zoom, downloads with progress, shared media, reply, edit, forward and polls.
+  - Settings as in Telegram for Android: notifications, privacy, data and storage, folders, devices, language.
+  - The phone's graphics chip draws the screens. Without one the processor draws them.
+
+  The source is on [GitHub](https://github.com/RetroSym/RetroTele) (branch s3-android).
