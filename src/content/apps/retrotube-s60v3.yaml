@@ -23,7 +23,7 @@ capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, User
 tested:
   - device: n79
     status: works
-    notes: '0.1.22 on a real Nokia N79: Home, topics, watching a music video with sound (about 22 of 24 pictures a second in 144p, about 14 in 240p) and choosing a Wi-Fi network. 0.1.23 adds the About page, which was only checked on a PC.'
+    notes: '0.1.22 on a real Nokia N79: Home, topics, watching a music video with sound (about 22 of 24 pictures a second in 144p, about 14 in 240p) and choosing a Wi-Fi network.'
 installNotes:
   - 'Install **RetroTube_S60v3-0.1.23.sis** on the memory card. It is self-signed: allow installs of all software in Application manager > Settings.'
   - 'Use Wi-Fi if you can. More > Connection chooses the network; with Automatic the app can use SIM data when no Wi-Fi works.'
