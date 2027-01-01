@@ -1,6 +1,6 @@
 {
   "RetroSym/RetroSend": {
-    "fetched": "2026-12-29T11:59:47.408Z",
+    "fetched": "2027-01-01T13:50:02.229Z",
     "latest": {
       "tag": "v1.4.2",
       "name": "RetroSend 1.4.2: Nokia 808 UI fixes",
@@ -12,14 +12,14 @@
           "name": "RetroSend-1.4.2-pys60-2.0.sis",
           "url": "https://github.com/RetroSym/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2-pys60-2.0.sis",
           "size": 57420,
-          "downloads": 11,
+          "downloads": 12,
           "sha256": "41d070469654276ca7c97d6267f6fe4daa00da3231e049803c9b4fdcc4141706"
         },
         {
           "name": "RetroSend-1.4.2.sis",
           "url": "https://github.com/RetroSym/RetroSend/releases/download/v1.4.2/RetroSend-1.4.2.sis",
           "size": 61576,
-          "downloads": 16,
+          "downloads": 18,
           "sha256": "0311b407d3736c9f54f67f80d38533c692526e3deed38fae6175e258f0a45eeb"
         },
         {
@@ -95,7 +95,7 @@
     ]
   },
   "RetroSym/symbian-s60v3-toolchain": {
-    "fetched": "2026-12-29T11:59:51.025Z",
+    "fetched": "2027-01-01T13:50:09.008Z",
     "latest": {
       "tag": "archives",
       "name": "Original archives",
@@ -107,21 +107,21 @@
           "name": "gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/gnu-csl-arm-2005Q1C-arm-none-symbianelf-i686-pc-linux-gnu.tar.bz2",
           "size": 10896869,
-          "downloads": 631,
+          "downloads": 823,
           "sha256": "cd80c3068b69d2f7ebd9dc917cdd6353158d465623e8ec4ac244915143ce5ce0"
         },
         {
           "name": "gnupoc-package-1.22.tar.gz",
           "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/gnupoc-package-1.22.tar.gz",
           "size": 9650807,
-          "downloads": 646,
+          "downloads": 840,
           "sha256": "32c9e88eeeff53a5baf02f208e03ab9c42dc28e68991d761059807a28f8058ec"
         },
         {
           "name": "PyS60_1.4.5.zip",
           "url": "https://github.com/RetroSym/symbian-s60v3-toolchain/releases/download/archives/PyS60_1.4.5.zip",
           "size": 27326587,
-          "downloads": 607,
+          "downloads": 790,
           "sha256": "2a091547475ab426cb390cd62bd25443802063714d2dc2de59c49e4fa6103d13"
         },
         {
@@ -143,7 +143,7 @@
     ]
   },
   "RetroSym/RetroTele": {
-    "fetched": "2026-12-29T11:59:48.740Z",
+    "fetched": "2027-01-01T13:50:04.408Z",
     "latest": {
       "tag": "v0.32.2",
       "name": "RetroTele 0.32.2: real phone name in Telegram's device list",
@@ -155,7 +155,7 @@
           "name": "RetroTele.sis",
           "url": "https://github.com/RetroSym/RetroTele/releases/download/v0.32.2/RetroTele.sis",
           "size": 1692936,
-          "downloads": 7,
+          "downloads": 21,
           "sha256": "2f9145ef8f8ba453892e936722d42291bea0a33b3fa595a9bcacfe813111fc7b"
         },
         {
@@ -168,6 +168,18 @@
       ]
     },
     "history": [
+      {
+        "tag": "s3-v0.39.2",
+        "published": "2026-12-30T03:57:45Z",
+        "body": "RetroTele for Symbian^3, Anna and Belle phones: video in normal calls, and profiles from group chats.\n\n**New since 0.39.0**\n- Video can be turned on and off during a normal voice call, in the same call. In 0.39.0 the *Video* button was missing there\n- In a group, tap the picture beside a message to open that person's profile. *Send message* there opens your chat with them\n\n**Tested on a Nokia 808 only:** a voice call to an official Telegram app with video turned on during the call, and opening a profile from a group.\n\n**Known limit:** current Telegram Desktop versions do not support the kind of call that can have video. If the other person answers there, the first call may fail. RetroTele remembers this, and the next call to them should work, voice only. This case has not been tried on a phone.\n\n**Install**\n1. The phone must be hacked, with Open4All on.\n2. Install Python for S60 2.0.0 first (`pips.sis`, then `Python_2.0.0.sis`): https://retrosym.github.io/RetroArchive/\n3. If you have *RetroTele S^3* 0.35.0, uninstall it first. Your login is kept.\n4. Install `RetroTele-Symbian3-0.39.2.sis`. It updates 0.36.0 and later.\n\nStill not tested on a phone: a working proxy, deleting for everyone, clearing a history to the end, a new sign-in.\n\nS60v3 phones (N79, N82, N95, E71, E72): keep using the latest normal release.\n",
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/s3-v0.39.2"
+      },
+      {
+        "tag": "s3-v0.39.0",
+        "published": "2026-12-30T00:25:22Z",
+        "body": "RetroTele for Symbian^3, Anna and Belle phones: proxy support, a much faster camera with flash, and deleting for everyone.\n\n**New**\n- Proxy: MTProto (also `dd` and `ee` secrets) and SOCKS5, with or without a user name and password. It is in *Settings > Connection*, with an on/off switch\n- Proxy links (`t.me/proxy`, `t.me/socks`, `tg://proxy`): tap the message with the link and choose *Use this proxy*. The app asks first\n- If the proxy can't be reached, RetroTele connects directly and tells you. You can turn that off\n- Camera in a chat: the first picture comes in under a second (starting used to take about 4), and switching between front and rear takes about one second\n- Flash for photos (off, auto, on) and a lamp for video, with the button at the top of the camera\n- Delete messages for yourself or for everyone. Hold a message and choose *Select* to delete several at once\n- *Clear history* and *Delete chat* in a chat's menu\n- Captions and channel descriptions can have several lines\n- In a chat, stickers load last, after messages and pictures\n- Yes/no questions and \"pick one\" lists are now the phone's own pop-ups. The rest keeps the Telegram look\n\nCalls do not go through the proxy.\n\n**Tested on a Nokia 808 only.** That covers the proxy settings, a proxy link, going back to a direct connection, the camera with flash, captions of several lines, and selecting and deleting messages in Saved Messages. **A working proxy has not been tried on a phone yet**, only stand-in proxies on a PC. If you use a proxy, please tell us how it goes.\n\n**Install**\n1. The phone must be hacked, with Open4All on.\n2. Install Python for S60 2.0.0 first (`pips.sis`, then `Python_2.0.0.sis`): https://retrosym.github.io/RetroArchive/\n3. If you have *RetroTele S^3* 0.35.0, uninstall it first. Your login is kept.\n4. Install `RetroTele-Symbian3-0.39.0.sis`. It updates 0.36.0 and later.\n\n**Not tested in this version:** deleting for everyone, clearing a history to the end, voice and video calls (they worked in 0.37.0), sending videos and stickers, a new sign-in.\n\nS60v3 phones (N79, N82, N95, E71, E72): keep using the latest normal release.\n",
+        "url": "https://github.com/RetroSym/RetroTele/releases/tag/s3-v0.39.0"
+      },
       {
         "tag": "s3-v0.38.0",
         "published": "2026-12-29T11:58:59Z",
@@ -215,23 +227,11 @@
         "published": "2026-12-27T09:56:01Z",
         "body": "- **Back instead of Exit:** the right key now says *Back* wherever it goes back, and *Exit* only where it closes RetroTele. In calls it says *Decline* or *Hang up*.\n- **Text size inside a chat:** Options > Text size, as well as in Settings. Sizes are 15 (Normal), 13 (Small), 11 (Tiny), 9 and 8.\n- **About:** shows the version, the developer and the project page, and stays open until you press a key.\n- **Fixed: possible logout at start.** Pressing the centre key during \"Starting...\" opened the login page even when you were logged in, and asking for a new login code there could end your session. The login page now stays closed until RetroTele has started, and while you are logged in.\n\n**Tested on the Nokia N79:** the Back and Exit labels in the chat list, Archived and chats, text size 8, and opening the message box. The call labels passed the PC tests only. Not tried on other phones yet.\n\nRequires a hacked phone (Open4All) and Python for S60 1.4.5: install Python first. \"Update error\" while installing means Open4All is off: apply it in RomPatcher+ and try again. If an update over an older bundled install is refused (-30478), uninstall the app first.\n",
         "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.32.1"
-      },
-      {
-        "tag": "v0.32.0",
-        "published": "2026-12-27T09:13:52Z",
-        "body": "Fit more of a chat on the screen, now with two even smaller sizes.\n\n- **Text size:** Settings > Text size sets the message text to 15 (Normal), 13 (Small), 11 (Tiny), 9 or 8. It starts on Normal, so nothing changes until you pick another size. Names, times and the chat list keep their size.\n- 9 and 8 are new since 0.31.0. At those sizes a line with emoji is a little taller, so the emoji don't overlap.\n- **Saved Messages (from 0.30.1):** *React* is hidden there unless your account has Premium, because Telegram refuses it with \"PREMIUM_ACCOUNT_REQUIRED (403)\".\n\n**Good to know**\n- The text sizes pass the PC tests but have not been tried on a phone yet. If a size is hard to read, pick a bigger one.\n- Coming from 0.29.0 or older? [0.30.0](https://github.com/RetroSym/RetroTele/releases/tag/v0.30.0) added typing inside the chat and a first choice and backup network.\n\nRequires a hacked phone (Open4All) and Python for S60 1.4.5: install Python first. If an update over an older bundled install is refused (-30478), uninstall the app first.\n",
-        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.32.0"
-      },
-      {
-        "tag": "v0.31.0",
-        "published": "2026-12-27T09:10:02Z",
-        "body": "Fit more of a chat on the screen.\n\n- **Text size:** Settings > Text size changes message text to *Normal*, *Small* or *Tiny*. It starts on Normal, so nothing changes until you pick another size. Names, times and the chat list keep their size.\n- **Saved Messages (from 0.30.1):** *React* is hidden there unless your account has Premium, because Telegram refuses it with \"PREMIUM_ACCOUNT_REQUIRED (403)\". If Telegram refuses something because it needs Premium, RetroTele now says so in plain words.\n\n**Good to know**\n- The new text sizes pass the PC tests but have not been tried on a phone yet. If Small or Tiny is hard to read, set it back to Normal.\n- Coming from 0.29.0 or older? [0.30.0](https://github.com/RetroSym/RetroTele/releases/tag/v0.30.0) added typing inside the chat and a first choice and backup network.\n\nRequires a hacked phone (Open4All) and Python for S60 1.4.5: install Python first. If an update over an older bundled install is refused (-30478), uninstall the app first.\n",
-        "url": "https://github.com/RetroSym/RetroTele/releases/tag/v0.31.0"
       }
     ]
   },
   "RetroSym/RetroTorch": {
-    "fetched": "2026-12-29T11:59:49.142Z",
+    "fetched": "2027-01-01T13:50:05.344Z",
     "latest": {
       "tag": "v1.4.1",
       "name": "RetroTorch 1.4.1: fix install clash with RetroTele on the N82",
@@ -243,7 +243,7 @@
           "name": "RetroTorch.sis",
           "url": "https://github.com/RetroSym/RetroTorch/releases/download/v1.4.1/RetroTorch.sis",
           "size": 40804,
-          "downloads": 20,
+          "downloads": 21,
           "sha256": "1211624fdc4911ade75e4eef16229762abaeadc6555abf59132a6c8c23bee1be"
         },
         {
@@ -283,7 +283,7 @@
     ]
   },
   "manojanasuri16/RetroStore": {
-    "fetched": "2026-12-29T11:59:40.521Z",
+    "fetched": "2027-01-01T13:50:03.035Z",
     "latest": {
       "tag": "v0.7.0",
       "name": "RetroStore 0.7.0: direct HTTPS, no relay needed",
@@ -369,7 +369,7 @@
     ]
   },
   "RetroSym/RetroSync": {
-    "fetched": "2026-12-29T11:59:48.338Z",
+    "fetched": "2027-01-01T13:50:03.561Z",
     "latest": {
       "tag": "v1.2.0",
       "name": "RetroSync 1.2.0: native app 1.1.0 and Android app 1.1.0, works on any network",
@@ -381,21 +381,21 @@
           "name": "RetroSync-1.1.0.sis",
           "url": "https://github.com/RetroSym/RetroSync/releases/download/v1.2.0/RetroSync-1.1.0.sis",
           "size": 134048,
-          "downloads": 10,
+          "downloads": 11,
           "sha256": "2093d5500ec7609d90c4407b70c01e78b90ea10b184a10a7a5b7f2406258a3bb"
         },
         {
           "name": "RetroSync-Android-1.1.0.apk",
           "url": "https://github.com/RetroSym/RetroSync/releases/download/v1.2.0/RetroSync-Android-1.1.0.apk",
           "size": 1216171,
-          "downloads": 5,
+          "downloads": 6,
           "sha256": "9c87110db6f32f78ab9e00df6d2a4bac50f004a1301a3097f80c14ad5b7743c8"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/RetroSym/RetroSync/releases/download/v1.2.0/SHA256SUMS.txt",
           "size": 180,
-          "downloads": 2,
+          "downloads": 3,
           "sha256": "73297898d2c5c1f6f7a27f2f823ddb220180f6f7420f18cbca069406ab7c24de"
         }
       ]
@@ -446,7 +446,7 @@
     ]
   },
   "RetroSym/RetroCamKey": {
-    "fetched": "2026-12-29T12:00:31.988Z",
+    "fetched": "2027-01-01T13:50:00.253Z",
     "latest": {
       "tag": "v0.1.0",
       "name": "RetroCamKey 0.1.0: multimedia key as camera key",
@@ -480,7 +480,7 @@
     ]
   },
   "RetroSym/SymbioLink": {
-    "fetched": "2026-12-29T11:59:50.639Z",
+    "fetched": "2027-01-01T13:50:08.554Z",
     "latest": {
       "tag": "v0.7.7",
       "name": "v0.7.7",
@@ -513,14 +513,14 @@
           "name": "SymbioLink-Anna-Belle.sis",
           "url": "https://github.com/RetroSym/SymbioLink/releases/download/v0.7.7/SymbioLink-Anna-Belle.sis",
           "size": 152600,
-          "downloads": 17,
+          "downloads": 21,
           "sha256": "17bde8fd417530fecd3eab35d7c2eaf8dca737477973b1c52640b1fb0e064c25"
         },
         {
           "name": "SymbioLink-S60v3.sis",
           "url": "https://github.com/RetroSym/SymbioLink/releases/download/v0.7.7/SymbioLink-S60v3.sis",
           "size": 152204,
-          "downloads": 15,
+          "downloads": 18,
           "sha256": "c4718bf559c09acfd32060da7a82039dbd822b27775263b427ffda3fa98b0053"
         }
       ]
@@ -577,7 +577,7 @@
     ]
   },
   "RetroSym/RetroBuds": {
-    "fetched": "2026-12-29T12:00:31.940Z",
+    "fetched": "2027-01-01T13:50:42.781Z",
     "latest": {
       "tag": "v0.11.1",
       "name": "RetroBuds 0.11.1 + native Nokia 808 app 0.1.3",
@@ -589,14 +589,14 @@
           "name": "RetroBuds-0.11.1-pys60-2.0.sis",
           "url": "https://github.com/RetroSym/RetroBuds/releases/download/v0.11.1/RetroBuds-0.11.1-pys60-2.0.sis",
           "size": 27284,
-          "downloads": 6,
+          "downloads": 8,
           "sha256": "1aa4102580e315910ef6b08f9a4176aa07b043855d6a95ea401b35abdec4a28a"
         },
         {
           "name": "RetroBuds-0.11.1.sis",
           "url": "https://github.com/RetroSym/RetroBuds/releases/download/v0.11.1/RetroBuds-0.11.1.sis",
           "size": 31472,
-          "downloads": 8,
+          "downloads": 10,
           "sha256": "ada2bc1922a84442e1964715c5cdac6668884108635f5c41c28ffa68bfa04250"
         },
         {
@@ -631,7 +631,7 @@
     ]
   },
   "RetroSym/RetroYTM": {
-    "fetched": "2026-12-29T11:59:50.215Z",
+    "fetched": "2027-01-01T13:50:07.870Z",
     "latest": {
       "tag": "native-v0.4.59",
       "name": "RetroYTM Native 0.4.59: choose Modern or Symbian Classic",
@@ -643,14 +643,14 @@
           "name": "RetroYTM-Native-0.4.59.sis",
           "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.4.59/RetroYTM-Native-0.4.59.sis",
           "size": 1005396,
-          "downloads": 12,
+          "downloads": 38,
           "sha256": "76b0e4cca0284d880f727d7af6e9806c63d9e4f26e447a69ba25cd783373537c"
         },
         {
           "name": "SHA256SUMS.txt",
           "url": "https://github.com/RetroSym/RetroYTM/releases/download/native-v0.4.59/SHA256SUMS.txt",
           "size": 93,
-          "downloads": 1,
+          "downloads": 4,
           "sha256": "499089b8b203c34c0c0aea5ea8c59823e6419d713c4a1009dd9c521bd03038c3"
         }
       ]
@@ -719,7 +719,7 @@
     ]
   },
   "RetroSym/RetroClock": {
-    "fetched": "2026-12-29T12:00:32.031Z",
+    "fetched": "2027-01-01T13:50:00.677Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroClock 0.2.6: alarms ring with sound, also when locked",
@@ -759,7 +759,7 @@
     ]
   },
   "RetroSym/RetroTube": {
-    "fetched": "2026-12-29T11:59:49.519Z",
+    "fetched": "2027-01-01T13:50:06.524Z",
     "latest": {
       "tag": "v0.5.12",
       "name": "RetroTube 0.5.12: screen stays bright during videos",
@@ -771,7 +771,7 @@
           "name": "RetroTube-0.5.12.sis",
           "url": "https://github.com/RetroSym/RetroTube/releases/download/v0.5.12/RetroTube-0.5.12.sis",
           "size": 572612,
-          "downloads": 20,
+          "downloads": 25,
           "sha256": "ce4f808672b5e290ca8fcc7969b6fd24b4038c50f8dd4c42a008c1b70207fe9d"
         },
         {
@@ -817,7 +817,7 @@
     ]
   },
   "RetroSym/symbian3-toolchain-linux": {
-    "fetched": "2026-12-29T11:59:51.386Z",
+    "fetched": "2027-01-01T13:50:09.466Z",
     "latest": {
       "tag": "v1.0.1",
       "name": "Symbian^3 toolchain for Linux 1.0.1: SDK download fallback",
@@ -836,7 +836,7 @@
           "name": "symbian3-toolchain-linux-1.0.1-x86_64.tar.xz",
           "url": "https://github.com/RetroSym/symbian3-toolchain-linux/releases/download/v1.0.1/symbian3-toolchain-linux-1.0.1-x86_64.tar.xz",
           "size": 38809700,
-          "downloads": 7,
+          "downloads": 12,
           "sha256": "d0c2d4d87abbda32a90305bfba75e59325c92197d2a76441f9e392ca8188c114"
         }
       ]
@@ -857,7 +857,7 @@
     ]
   },
   "RetroSym/RetroGallery": {
-    "fetched": "2026-12-29T12:00:32.072Z",
+    "fetched": "2027-01-01T13:50:01.659Z",
     "latest": {
       "tag": "v0.2.6",
       "name": "RetroGallery 0.2.6: new photos fast, Recently Deleted grid",
@@ -869,7 +869,7 @@
           "name": "RetroGallery-0.2.6.sis",
           "url": "https://github.com/RetroSym/RetroGallery/releases/download/v0.2.6/RetroGallery-0.2.6.sis",
           "size": 198032,
-          "downloads": 4,
+          "downloads": 6,
           "sha256": "ca4b650bdb82e6ff5ae9e0609c061911cb4fb19ef7dd6db38ae43cdec5d598d2"
         },
         {
@@ -887,6 +887,40 @@
         "published": "2026-12-15T08:51:25Z",
         "body": "Fixes for the Nokia 808.\n\n- New photos show within a few seconds of opening the app (a quick look at the camera folders runs before the full scan, which used to take a minute or two).\n- Coming back from another app is instant: the library and the open photo are kept when nothing changed.\n- Recently Deleted is now a thumbnail grid like the main gallery, with the days left on each picture; tap to pick, then Recover or Delete.\n- The options sheet in the viewer dims the open photo behind it.\n- Videos keep a film tile with their length; the phone has no way for apps to grab a video frame.\n\nInstall: open the .sis on the phone (it is self-signed; allow all software). Requires a Nokia 808 PureView. No Python needed.\n",
         "url": "https://github.com/RetroSym/RetroGallery/releases/tag/v0.2.6"
+      }
+    ]
+  },
+  "RetroSym/RetroTube-S60v3": {
+    "fetched": "2027-01-01T13:50:06.054Z",
+    "latest": {
+      "tag": "v0.1.23",
+      "name": "RetroTube S60v3 0.1.23: first release",
+      "published": "2027-01-01T13:45:58Z",
+      "body": "First public release. YouTube for S60 3rd Edition phones with a keypad or QWERTY keys, no touch screen needed.\n\n- Home with topics, search, channels and playlists, without an account\n- Watch in 144p or 240p with sound, full screen, comments, Up next\n- Downloads to the memory card\n- More, Connection: automatic (Wi-Fi first) or one network, which is then the only one used\n- Laid out for screens from 176x208 to 800x352\n\n**Best in 144p.** On a Nokia N79 a music video runs at about 22 of 24 pictures a second in 144p and about 14 in 240p. 240p is not smooth on that phone.\n\n**Tested:** the same app as 0.1.22 on a Nokia N79. The About page is new in 0.1.23 and was only checked on a PC. Choosing mobile data in More, Connection is not tested. N82 and N95 are not tested.\n\n**Known:** YouTube refuses some connections (\"bot check\"); trying later or on another network can help. Live streams do not play.\n\n**Install:** copy the `.sis` to the phone and open it. It is self-signed: if the phone refuses it, set Application manager > Settings > Software installation to All. Use Wi-Fi: with Automatic the app can use SIM data when no Wi-Fi works.\n",
+      "url": "https://github.com/RetroSym/RetroTube-S60v3/releases/tag/v0.1.23",
+      "assets": [
+        {
+          "name": "RetroTube_S60v3-0.1.23.sis",
+          "url": "https://github.com/RetroSym/RetroTube-S60v3/releases/download/v0.1.23/RetroTube_S60v3-0.1.23.sis",
+          "size": 586716,
+          "downloads": 0,
+          "sha256": "287bd55af270b9bf9fef893ad62d632a91cce292760cf5699478b01805a6772f"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "url": "https://github.com/RetroSym/RetroTube-S60v3/releases/download/v0.1.23/SHA256SUMS.txt",
+          "size": 93,
+          "downloads": 0,
+          "sha256": "f3bc29348ac790c7011ae7ca38ca6192ac37b0c58d4e9e411bbaaab2f4e1680c"
+        }
+      ]
+    },
+    "history": [
+      {
+        "tag": "v0.1.23",
+        "published": "2027-01-01T13:45:58Z",
+        "body": "First public release. YouTube for S60 3rd Edition phones with a keypad or QWERTY keys, no touch screen needed.\n\n- Home with topics, search, channels and playlists, without an account\n- Watch in 144p or 240p with sound, full screen, comments, Up next\n- Downloads to the memory card\n- More, Connection: automatic (Wi-Fi first) or one network, which is then the only one used\n- Laid out for screens from 176x208 to 800x352\n\n**Best in 144p.** On a Nokia N79 a music video runs at about 22 of 24 pictures a second in 144p and about 14 in 240p. 240p is not smooth on that phone.\n\n**Tested:** the same app as 0.1.22 on a Nokia N79. The About page is new in 0.1.23 and was only checked on a PC. Choosing mobile data in More, Connection is not tested. N82 and N95 are not tested.\n\n**Known:** YouTube refuses some connections (\"bot check\"); trying later or on another network can help. Live streams do not play.\n\n**Install:** copy the `.sis` to the phone and open it. It is self-signed: if the phone refuses it, set Application manager > Settings > Software installation to All. Use Wi-Fi: with Automatic the app can use SIM data when no Wi-Fi works.\n",
+        "url": "https://github.com/RetroSym/RetroTube-S60v3/releases/tag/v0.1.23"
       }
     ]
   }

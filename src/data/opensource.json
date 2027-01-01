@@ -558,6 +558,31 @@
           "text": "Conversion tests for WebP, .tgs and .webm pass"
         }
       ]
+    },
+    {
+      "name": "h264-symbian-s60",
+      "repo": "RetroSym/h264-symbian-s60",
+      "tagline": "Software H.264 decoder for Symbian S60 3rd Edition, with ARMv6 routines",
+      "purpose": "Plays H.264 that the phone's own decoder refuses, such as YouTube's Main profile. FFmpeg 0.6.7's decoder behind a small C API, with motion compensation, weighting and deblocking written for ARMv6, a fast conversion to screen pixels, and a 44.1 to 48 kHz sound converter.",
+      "language": "C (Symbian build files)",
+      "license": "LGPL 2.1 (FFmpeg) and MIT",
+      "usedBy": [
+        "retrotube-s60v3"
+      ],
+      "status": [
+        {
+          "level": "n79",
+          "text": "Runs on a real N79 inside RetroTube S60v3: 24 to 27 ms for a 426x240 picture, decoder alone."
+        },
+        {
+          "level": "pc",
+          "text": "Builds from the repo layout, and every ARMv6 routine gives the same results as the C code in an emulator."
+        },
+        {
+          "level": "none",
+          "text": "Not run on a phone from this layout. Other phones untested."
+        }
+      ]
     }
   ]
 }

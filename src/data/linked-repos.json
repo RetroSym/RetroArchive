@@ -615,5 +615,33 @@
       "RetroArchive:src/content/apps/retrotele-symbian3.yaml",
       "RetroTele:README.md"
     ]
+  },
+  {
+    "repo": "RetroSym/RetroTube-S60v3",
+    "kind": "app",
+    "linksTo": [
+      "RetroTube",
+      "symbian-s60v3-toolchain",
+      "retrotls-s60"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/content/apps/retrotube-s60v3.yaml",
+      "h264-symbian-s60:README.md",
+      "RetroTube:README.md"
+    ]
+  },
+  {
+    "repo": "RetroSym/h264-symbian-s60",
+    "kind": "library",
+    "linksTo": [
+      "RetroTube-S60v3",
+      "RetroTele",
+      "symbian-s60v3-toolchain"
+    ],
+    "linkedFrom": [
+      "RetroArchive:src/content/apps/retrotube-s60v3.yaml",
+      "RetroArchive:src/data/opensource.json",
+      "symbian-s60v3-media-notes:docs/FINDINGS.md"
+    ]
   }
 ]

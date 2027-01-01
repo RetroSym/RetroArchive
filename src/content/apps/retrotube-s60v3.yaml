@@ -1,0 +1,55 @@
+name: RetroTube S60v3
+tagline: 'YouTube for S60 3rd Edition phones with a keypad'
+summary: 'YouTube client for S60v3 keypad phones: browse without an account, search, watch in 144p or 240p and download, no relay or PC. Needs Wi-Fi or a data plan. Unofficial.'
+kind: app
+source: mine
+platform: symbian
+runtime: native
+category: media
+author: Manoj Anasuri
+authorUrl: https://github.com/manojanasuri16
+license: MIT
+repo: RetroSym/RetroTube-S60v3
+version: 0.1.23
+catalogVersion: 0.1.23
+released: 2027-01-01
+added: 2027-01-01
+featured: true
+icon: retrotube-s60v3/icon.png
+screenshots: [retrotube-s60v3/1.png, retrotube-s60v3/2.png, retrotube-s60v3/3.png, retrotube-s60v3/4.png]
+devices: [n79, n82]
+signing: self-signed
+capabilities: [NetworkServices, LocalServices, ReadUserData, WriteUserData, UserEnvironment, ReadDeviceData, SwEvent]
+tested:
+  - device: n79
+    status: works
+    notes: '0.1.22 on a real Nokia N79: Home, topics, watching a music video with sound (about 22 of 24 pictures a second in 144p, about 14 in 240p) and choosing a Wi-Fi network. 0.1.23 adds the About page, which was only checked on a PC.'
+installNotes:
+  - 'Install **RetroTube_S60v3-0.1.23.sis** on the memory card. It is self-signed: allow installs of all software in Application manager > Settings.'
+  - 'Use Wi-Fi if you can. More > Connection chooses the network; with Automatic the app can use SIM data when no Wi-Fi works.'
+  - 'No account is needed. Optional sign-in: put a cookies.txt export of your browser as `cookie.txt` in `\Data\RetroTube_S60v3\` on the memory card and start the app again.'
+knownIssues:
+  - 'Unofficial hobby client for personal use, not made or endorsed by YouTube. It can stop working when YouTube changes.'
+  - '240p is not smooth on the N79. Use 144p.'
+  - 'YouTube refuses some connections ("bot check"). Trying later or on another network can help.'
+  - 'Built for FP1 and FP2 phones, but the N82 and N95 have not been tested. Choosing mobile data in Connection is not tested either.'
+  - 'Live streams do not play. Saved videos play in this app; the phone''s own player will probably refuse them.'
+description: |
+  **RetroTube S60v3** brings YouTube to Nokia phones with a keypad or QWERTY keys. No touch screen, relay server or PC is needed. It is the small sister of [RetroTube](/apps/retrotube/) for the Nokia 808.
+
+  ### Features
+
+  - Home with topics, search, channels and playlists without an account.
+  - Watch in 144p or 240p with sound, full screen, with Up next, comments and the description.
+  - Press a number to open that row. The screens fit sizes from 176x208 to 800x352.
+  - Downloads to the memory card.
+  - More > Connection: automatic (Wi-Fi first), or one network that is then the only one used.
+  - Subscriptions, History, Watch later and Liked videos when signed in.
+
+  The pictures on this page are drawn on a PC from the app's own layout; the video titles are samples.
+
+  ### Reusable parts of this app
+
+  - [h264-symbian-s60](https://github.com/RetroSym/h264-symbian-s60): the video decoder, with fast ARMv6 routines.
+  - [ytm-core-cpp](https://github.com/RetroSym/ytm-core-cpp): YouTube requests and parsers.
+  - [retrotls-s60](https://github.com/RetroSym/retrotls-s60): HTTPS/TLS.
